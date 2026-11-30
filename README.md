@@ -41,15 +41,19 @@ so staging goes to `dbt_dev_staging`, and so on. Prod writes to
    cp .env.example .env
    ```
 
-3. Load the variables and check the connection:
+3. Get AWS credentials, load the variables, and check the connection:
 
    ```bash
+   data_login DbtDeveloper
+   export AWS_DEFAULT_REGION=eu-west-1
    set -a; source .env; set +a
    export DBT_PROFILES_DIR="$(pwd)"
    dbt debug
    ```
 
-   `dbt debug` should end with `All checks passed!`.
+   `dbt debug` should end with `All checks passed!`. The dev target logs in with IAM,
+   so there is no password to manage. Credentials expire, so run `data_login` again
+   when they do.
 
 4. Check that the project parses:
 
@@ -81,3 +85,4 @@ the local history.
 - Naming: `stg_<source>__<entity>` for staging, `int_<entity>_<verb>` for intermediate,
   and plain entity names for marts (`customers`, `orders`).
 - Never commit `.env`, `target/`, or `dbt_packages/`.
+- Dev uses IAM login through `data_login`. Prod still uses a password until it is moved to IAM.

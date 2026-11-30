@@ -1,10 +1,12 @@
 # Connection profile for Amazon Redshift.
 #
-# No secrets live in this file. Every value comes from an environment variable,
-# so it is safe to commit. Copy .env.example to .env (git-ignored), fill it in,
-# and load it before running dbt. See README.md.
+# No secrets live in this file. The dev target uses IAM authentication, the same
+# way Hubble does: run `data_login DbtDeveloper` (Lunar's data login tool) to get
+# temporary AWS credentials, and dbt exchanges them for a Redshift login. No
+# password is stored anywhere. The prod target still uses a service-account
+# password from the environment until it is moved to IAM too.
 #
-# dbt looks for this file in DBT_PROFILES_DIR. Point it at the project root:
+# Load the variables from .env (see .env.example), then point dbt at this file:
 #   export DBT_PROFILES_DIR="$(pwd)"
 
 dbt_architecture:
@@ -13,10 +15,11 @@ dbt_architecture:
 
     dev:
       type: redshift
+      method: iam
       host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      cluster_id: "{{ env_var('DBT_REDSHIFT_CLUSTER_ID') }}"
       port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
       user: "{{ env_var('DBT_REDSHIFT_USER') }}"
-      password: "{{ env_var('DBT_REDSHIFT_PASSWORD') }}"
       dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
       # Each developer writes to their own schema so dev runs never clash.
       schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}"
