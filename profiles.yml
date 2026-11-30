@@ -7,7 +7,7 @@
 # dbt looks for this file in DBT_PROFILES_DIR. Point it at the project root:
 #   export DBT_PROFILES_DIR="$(pwd)"
 
-redshift_dbt_project:
+dbt_architecture:
   target: dev
   outputs:
 

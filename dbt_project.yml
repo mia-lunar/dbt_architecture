@@ -1,8 +1,8 @@
-name: "redshift_dbt_project"
+name: "dbt_architecture"
 version: "1.0.0"
 config-version: 2
 
-profile: "redshift_dbt_project"
+profile: "dbt_architecture"
 
 model-paths: ["models"]
 analysis-paths: ["analyses"]
@@ -16,7 +16,7 @@ clean-targets:
   - "dbt_packages"
 
 models:
-  redshift_dbt_project:
+  dbt_architecture:
     +persist_docs:
       relation: true
       columns: true

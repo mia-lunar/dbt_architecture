@@ -1,4 +1,4 @@
-# redshift_dbt_project
+# dbt_architecture
 
 An empty dbt project for Amazon Redshift, set up so the team can connect to the
 warehouse before any models exist. Models, tests, CI, and docs come next.
@@ -64,10 +64,10 @@ To connect it to GitHub:
 
 ```bash
 # Option A: GitHub CLI, creates the empty remote and pushes
-gh repo create <org>/redshift_dbt_project --private --source=. --push
+gh repo create <org>/dbt_architecture --private --source=. --push
 
 # Option B: create an empty repo in the GitHub UI, then
-git remote add origin git@github.com:<org>/redshift_dbt_project.git
+git remote add origin git@github.com:<org>/dbt_architecture.git
 git push -u origin main
 ```
 
