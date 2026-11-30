@@ -1,0 +1,21 @@
+# dbt build artifacts and packages
+target/
+dbt_packages/
+dbt_modules/
+logs/
+
+# Secrets
+.env
+*.env.local
+
+# Python
+.venv/
+__pycache__/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# dbt user settings (anonymous id, written by dbt into the profiles dir)
+.user.yml

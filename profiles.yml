@@ -1,0 +1,39 @@
+# Connection profile for Amazon Redshift.
+#
+# No secrets live in this file. Every value comes from an environment variable,
+# so it is safe to commit. Copy .env.example to .env (git-ignored), fill it in,
+# and load it before running dbt. See README.md.
+#
+# dbt looks for this file in DBT_PROFILES_DIR. Point it at the project root:
+#   export DBT_PROFILES_DIR="$(pwd)"
+
+redshift_dbt_project:
+  target: dev
+  outputs:
+
+    dev:
+      type: redshift
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      user: "{{ env_var('DBT_REDSHIFT_USER') }}"
+      password: "{{ env_var('DBT_REDSHIFT_PASSWORD') }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      # Each developer writes to their own schema so dev runs never clash.
+      schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}"
+      threads: 4
+      connect_timeout: 10
+      sslmode: prefer
+      keepalives_idle: 240
+
+    prod:
+      type: redshift
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      user: "{{ env_var('DBT_REDSHIFT_PROD_USER') }}"
+      password: "{{ env_var('DBT_REDSHIFT_PROD_PASSWORD') }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      schema: "{{ env_var('DBT_REDSHIFT_PROD_SCHEMA', 'analytics') }}"
+      threads: 8
+      connect_timeout: 10
+      sslmode: prefer
+      keepalives_idle: 240
