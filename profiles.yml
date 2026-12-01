@@ -24,7 +24,25 @@ dbt_architecture:
       # Each developer writes to their own schema so dev runs never clash.
       schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}"
       threads: 4
-      connect_timeout: 10
+      sslmode: prefer
+      keepalives_idle: 240
+
+    # Native Iceberg tables in awsdatacatalog (e.g. the integrationevents_iceberg
+    # sources). Uses iam_role, which maps the session to a Redshift IAM role user
+    # (IAMR:DbtProdUser in Hubble), so it needs USAGE on awsdatacatalog. Run Iceberg
+    # models with `dbt run --target iceberg` and keep them out of a command that also
+    # runs legacy Hive/Spectrum models, because dbt uses one target per invocation.
+    # Same as Hubble's dbt_defer_iceberg target; no user is set because iam_role
+    # supplies the identity.
+    iceberg:
+      type: redshift
+      method: iam_role
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      cluster_id: "{{ env_var('DBT_REDSHIFT_CLUSTER_ID') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}"
+      threads: 4
       sslmode: prefer
       keepalives_idle: 240
 
@@ -37,6 +55,5 @@ dbt_architecture:
       dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
       schema: "{{ env_var('DBT_REDSHIFT_PROD_SCHEMA', 'analytics') }}"
       threads: 8
-      connect_timeout: 10
       sslmode: prefer
       keepalives_idle: 240

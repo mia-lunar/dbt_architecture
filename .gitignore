@@ -19,3 +19,6 @@ __pycache__/
 
 # dbt user settings (anonymous id, written by dbt into the profiles dir)
 .user.yml
+
+# Glue catalog column export, regenerate with the aws glue command in the README
+integrationevents_columns.tsv
