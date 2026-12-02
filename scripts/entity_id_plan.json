@@ -1,0 +1,5162 @@
+{
+  "account_management_accountv2_accessremoved": {
+    "raw_values": {
+      "accountv2": 1
+    },
+    "domains": [
+      "account-management"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "account_management_accountv2_accountownershipupdated": {
+    "raw_values": {
+      "accountv2": 1
+    },
+    "domains": [
+      "account-management"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "account_payments_front_domestic_credit_transfer_openbankingpaymentapproved": {
+    "raw_values": {
+      "domestic-credit-transfer": 1
+    },
+    "domains": [
+      "account-payments-front"
+    ],
+    "column": "domestic_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_front_payment_openbankingpaymentapproved": {
+    "raw_values": {
+      "payment": 1
+    },
+    "domains": [
+      "account-payments-front"
+    ],
+    "column": "payment_id",
+    "status": "auto"
+  },
+  "account_payments_incomingcredittransfer_compensatedv3": {
+    "raw_values": {
+      "incomingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "incomingcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_incomingcredittransfer_correctedv3": {
+    "raw_values": {
+      "incomingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "incomingcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_incomingcredittransfer_postedv3": {
+    "raw_values": {
+      "incomingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "incomingcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_incomingcredittransfer_reversedv3": {
+    "raw_values": {
+      "incomingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "incomingcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_internalcredittransfer_failedv3": {
+    "raw_values": {
+      "internalcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "internalcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_internalcredittransfer_postedv3": {
+    "raw_values": {
+      "internalcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "internalcredittransfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoing_credit_transfer_incomingcredittransfertransactionposted": {
+    "raw_values": {
+      "outgoing-credit-transfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoing_credit_transfer_outgoingcredittransfertransactionposted": {
+    "raw_values": {
+      "outgoing-credit-transfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoingcredittransfer_compensatedv3": {
+    "raw_values": {
+      "outgoingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoingcredittransfer_failedv3": {
+    "raw_values": {
+      "outgoingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoingcredittransfer_postedv3": {
+    "raw_values": {
+      "outgoingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "account_payments_outgoingcredittransfer_reversedv3": {
+    "raw_values": {
+      "outgoingcredittransfer": 1
+    },
+    "domains": [
+      "account-payments"
+    ],
+    "column": "outgoing_credit_transfer_id",
+    "status": "auto"
+  },
+  "accounting_posting_bookedv2": {
+    "raw_values": {
+      "posting": 1
+    },
+    "domains": [
+      "accounting"
+    ],
+    "column": "posting_id",
+    "status": "auto"
+  },
+  "accounts_account_createdevent": {
+    "raw_values": {
+      "account": 1
+    },
+    "domains": [
+      "accounts"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "accounts_account_identification_assignedevent": {
+    "raw_values": {
+      "account-identification": 1
+    },
+    "domains": [
+      "accounts"
+    ],
+    "column": "account_identification_id",
+    "status": "auto"
+  },
+  "accounts_account_updatedeventv4": {
+    "raw_values": {
+      "account": 1
+    },
+    "domains": [
+      "accounts"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "accounts_view_account_primaryaccountupdatedforuser": {
+    "raw_values": {
+      "account": 1
+    },
+    "domains": [
+      "accounts-view"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "accounts_view_accounts_view_additionalaccountcreatedv2": {
+    "raw_values": {
+      "accounts-view": 1
+    },
+    "domains": [
+      "accounts-view"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "add_money_topup_topupcompleted": {
+    "raw_values": {
+      "topup": 1
+    },
+    "domains": [
+      "add-money"
+    ],
+    "column": "topup_id",
+    "status": "auto"
+  },
+  "add_money_topup_topupstarted": {
+    "raw_values": {
+      "topup": 1
+    },
+    "domains": [
+      "add-money"
+    ],
+    "column": "topup_id",
+    "status": "auto"
+  },
+  "agreements_subsidiaryagreement_subsidiaryagreementadded": {
+    "raw_values": {
+      "subsidiaryagreement": 1
+    },
+    "domains": [
+      "agreements"
+    ],
+    "column": "subsidiaryagreement_id",
+    "status": "auto"
+  },
+  "agreements_subsidiaryagreement_subsidiaryagreementremovedv2": {
+    "raw_values": {
+      "subsidiaryagreement": 1
+    },
+    "domains": [
+      "agreements"
+    ],
+    "column": "subsidiaryagreement_id",
+    "status": "auto"
+  },
+  "aml_report_aml_report_createdv1": {
+    "raw_values": {
+      "aml-report": 1
+    },
+    "domains": [
+      "aml-report"
+    ],
+    "column": "aml_report_id",
+    "status": "auto"
+  },
+  "authentication_signin_signin": {
+    "raw_values": {
+      "signin": 1
+    },
+    "domains": [
+      "authentication"
+    ],
+    "column": "signin_id",
+    "status": "auto"
+  },
+  "banking_services_currency_exchange_postedv1": {
+    "raw_values": {
+      "currency-exchange": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "currency_exchange_id",
+    "status": "auto"
+  },
+  "banking_services_invoice_item_invoiceitemaddedv1": {
+    "raw_values": {
+      "invoice-item": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "invoice_item_id",
+    "status": "auto"
+  },
+  "banking_services_transfer_merchantnameaddedv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "banking_services_transfer_postedv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "banking_services_transfer_rejectedv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "banking_services_transfer_transferpartiesaddedv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "banking_services_virtual_account_number_activatedv1": {
+    "raw_values": {
+      "virtual-account-number": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "virtual_account_number_id",
+    "status": "auto"
+  },
+  "banking_services_virtual_account_number_removedv1": {
+    "raw_values": {
+      "virtual-account-number": 1
+    },
+    "domains": [
+      "banking-services"
+    ],
+    "column": "virtual_account_number_id",
+    "status": "auto"
+  },
+  "bankingcentralintegration_internationalpayment_outgoingpaymentfundsreservedv1": {
+    "raw_values": {
+      "internationalpayment": 1
+    },
+    "domains": [
+      "bankingcentralintegration"
+    ],
+    "column": "internationalpayment_id",
+    "status": "auto"
+  },
+  "bankingcentralintegration_internationalpayment_outgoingpaymentsanctionlisthitv1": {
+    "raw_values": {
+      "internationalpayment": 1
+    },
+    "domains": [
+      "bankingcentralintegration"
+    ],
+    "column": "internationalpayment_id",
+    "status": "auto"
+  },
+  "bankingcentralintegration_internationalpayment_outgoingpaymenttransactionpostedv1": {
+    "raw_values": {
+      "internationalpayment": 1
+    },
+    "domains": [
+      "bankingcentralintegration"
+    ],
+    "column": "internationalpayment_id",
+    "status": "auto"
+  },
+  "bec_reactivation_bec_reactivation_accountagreementaccepted": {
+    "raw_values": {
+      "bec-reactivation": 1
+    },
+    "domains": [
+      "bec-reactivation"
+    ],
+    "column": "bec_reactivation_id",
+    "status": "auto"
+  },
+  "bec_reactivation_bec_reactivation_reactivationcancelled": {
+    "raw_values": {
+      "bec-reactivation": 1
+    },
+    "domains": [
+      "bec-reactivation"
+    ],
+    "column": "bec_reactivation_id",
+    "status": "auto"
+  },
+  "bec_reactivation_bec_reactivation_reactivationcompleted": {
+    "raw_values": {
+      "bec-reactivation": 1
+    },
+    "domains": [
+      "bec-reactivation"
+    ],
+    "column": "bec_reactivation_id",
+    "status": "auto"
+  },
+  "bec_reactivation_bec_reactivation_reactivationstarted": {
+    "raw_values": {
+      "bec-reactivation": 1
+    },
+    "domains": [
+      "bec-reactivation"
+    ],
+    "column": "bec_reactivation_id",
+    "status": "auto"
+  },
+  "benefits_partner_voucher_claimed": {
+    "raw_values": {
+      "partner-voucher": 1
+    },
+    "domains": [
+      "benefits"
+    ],
+    "column": "partner_voucher_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationcancelledevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationcontractsignedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationdeclinedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationdisbursedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationofferreceivedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanapplicationsubmittedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanonboardingcoapprequestedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanonboardingcoapprequestrejectedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanonboardingcoapprequestsucceededevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanonboardingcompletedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_bnp_integration_loanonboardingsectioncompletedevent": {
+    "raw_values": {
+      "bnp-integration": 1
+    },
+    "domains": [
+      "bnp-integration"
+    ],
+    "column": "bnp_integration_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationcancelledevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationcontractsignedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationdeclinedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationdisbursedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationofferreceivedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanapplicationsubmittedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanonboardingcoapprequestedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanonboardingcoapprequestrejectedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanonboardingcoapprequestsucceededevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanonboardingcompletedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "bnp_integration_se_bnp_integration_se_loanonboardingsectioncompletedevent": {
+    "raw_values": {
+      "bnp-integration-se": 1
+    },
+    "domains": [
+      "bnp-integration-se"
+    ],
+    "column": "bnp_integration_se_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_billy_activity_registered": {
+    "raw_values": {
+      "billy-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "billy_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_billy_activity_unregistered": {
+    "raw_values": {
+      "billy-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "billy_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_dinero_activity_registered": {
+    "raw_values": {
+      "dinero-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "dinero_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_dinero_activity_unregistered": {
+    "raw_values": {
+      "dinero-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "dinero_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_economic_activity_registered": {
+    "raw_values": {
+      "economic-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "economic_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_economic_activity_unregistered": {
+    "raw_values": {
+      "economic-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "economic_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_fortnox_activity_registered": {
+    "raw_values": {
+      "fortnox-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "fortnox_activity_id",
+    "status": "auto"
+  },
+  "business_accounting_integrations_fortnox_activity_unregistered": {
+    "raw_values": {
+      "fortnox-activity": 1
+    },
+    "domains": [
+      "business-accounting-integrations"
+    ],
+    "column": "fortnox_activity_id",
+    "status": "auto"
+  },
+  "business_onboarding_fee_fee_chargedv2": {
+    "raw_values": {
+      "fee": 1
+    },
+    "domains": [
+      "business-onboarding-fee"
+    ],
+    "column": "fee_id",
+    "status": "auto"
+  },
+  "business_team_invitation_invitationapproved": {
+    "raw_values": {
+      "invitation": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "invitation_id",
+    "status": "auto"
+  },
+  "business_team_invitation_invitationcreated": {
+    "raw_values": {
+      "invitation": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "invitation_id",
+    "status": "auto"
+  },
+  "business_team_invitation_invitationdeleted": {
+    "raw_values": {
+      "invitation": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "invitation_id",
+    "status": "auto"
+  },
+  "business_team_invitation_invitationrejected": {
+    "raw_values": {
+      "invitation": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "invitation_id",
+    "status": "auto"
+  },
+  "business_team_invitation_resendinviation": {
+    "raw_values": {
+      "invitation": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "invitation_id",
+    "status": "auto"
+  },
+  "business_team_member_memberapproved": {
+    "raw_values": {
+      "member": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "member_id",
+    "status": "auto"
+  },
+  "business_team_member_memberremoved": {
+    "raw_values": {
+      "member": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "member_id",
+    "status": "auto"
+  },
+  "business_team_onboarding_onboardingcompleted": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "business_team_onboarding_onboardinginitiated": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "business-team"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "card_management_card_blocked": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_closed": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_deactivated": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_issued": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_namechanged": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_replaced": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_card_unblocked": {
+    "raw_values": {
+      "card": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "card_id",
+    "status": "auto"
+  },
+  "card_management_fee_charged": {
+    "raw_values": {
+      "fee": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "fee_id",
+    "status": "auto"
+  },
+  "card_management_renewal_cardrenewalclosed": {
+    "raw_values": {
+      "renewal": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "renewal_id",
+    "status": "auto"
+  },
+  "card_management_renewal_cardrenewalcreated": {
+    "raw_values": {
+      "renewal": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "renewal_id",
+    "status": "auto"
+  },
+  "card_management_renewal_cardrenewaldeclined": {
+    "raw_values": {
+      "renewal": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "renewal_id",
+    "status": "auto"
+  },
+  "card_management_renewal_cardrenewalnetsprocessingregistered": {
+    "raw_values": {
+      "renewal": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "renewal_id",
+    "status": "auto"
+  },
+  "card_management_renewal_cardrenewaloptionset": {
+    "raw_values": {
+      "renewal": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "renewal_id",
+    "status": "auto"
+  },
+  "card_management_tokenization_tokenizationprovisioningsucceeded": {
+    "raw_values": {
+      "tokenization": 1
+    },
+    "domains": [
+      "card-management"
+    ],
+    "column": "tokenization_id",
+    "status": "auto"
+  },
+  "card_payments_card_payment_capturefundsfailed": {
+    "raw_values": {
+      "card-payment": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "card_payment_id",
+    "status": "auto"
+  },
+  "card_payments_card_payment_created": {
+    "raw_values": {
+      "card-payment": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "card_payment_id",
+    "status": "auto"
+  },
+  "card_payments_card_payment_fundsreserved": {
+    "raw_values": {
+      "card-payment": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "card_payment_id",
+    "status": "auto"
+  },
+  "card_payments_credit_authorizationdeclined": {
+    "raw_values": {
+      "credit": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "credit_id",
+    "status": "auto"
+  },
+  "card_payments_credit_authorized": {
+    "raw_values": {
+      "credit": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "credit_id",
+    "status": "auto"
+  },
+  "card_payments_credit_fundsposted": {
+    "raw_values": {
+      "credit": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "credit_id",
+    "status": "auto"
+  },
+  "card_payments_settlement_incomeposted": {
+    "raw_values": {
+      "settlement": 1
+    },
+    "domains": [
+      "card-payments"
+    ],
+    "column": "settlement_id",
+    "status": "auto"
+  },
+  "case_management_case_assignedv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_cancelledv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_completedv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_createdv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_putonholdv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_resumedv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "case_management_case_startedv1": {
+    "raw_values": {
+      "case": 1
+    },
+    "domains": [
+      "case-management"
+    ],
+    "column": "case_id",
+    "status": "auto"
+  },
+  "company_company_companynameupdated": {
+    "raw_values": {
+      "company": 1
+    },
+    "domains": [
+      "company"
+    ],
+    "column": "company_id",
+    "status": "auto"
+  },
+  "company_company_companyowneradded": {
+    "raw_values": {
+      "company": 1
+    },
+    "domains": [
+      "company"
+    ],
+    "column": "company_id",
+    "status": "auto"
+  },
+  "company_company_companyownerremoved": {
+    "raw_values": {
+      "company": 1
+    },
+    "domains": [
+      "company"
+    ],
+    "column": "company_id",
+    "status": "auto"
+  },
+  "consent_consent_consentgiven": {
+    "raw_values": {
+      "consent": 1
+    },
+    "domains": [
+      "consent"
+    ],
+    "column": "consent_id",
+    "status": "auto"
+  },
+  "consent_consent_consentwithdrawn": {
+    "raw_values": {
+      "consent": 1
+    },
+    "domains": [
+      "consent"
+    ],
+    "column": "consent_id",
+    "status": "auto"
+  },
+  "correspondent_banks_reconciliation_bank_statement_transactionextractedv2": {
+    "raw_values": {
+      "bank-statement": 1
+    },
+    "domains": [
+      "correspondent-banks-reconciliation"
+    ],
+    "column": "bank_statement_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_cancelledv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_confirmationassessmentaddedv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_confirmedv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_createdv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_handlingstartedv1": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_matchesregisteredv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_rejectedv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "counterparty_screening_screening_rejectionassessmentaddedv2": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "counterparty-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "coworker_coworker_coworkerapproved": {
+    "raw_values": {
+      "coworker": 1
+    },
+    "domains": [
+      "coworker"
+    ],
+    "column": "coworker_id",
+    "status": "auto"
+  },
+  "coworker_coworker_coworkercreated": {
+    "raw_values": {
+      "coworker": 1
+    },
+    "domains": [
+      "coworker"
+    ],
+    "column": "coworker_id",
+    "status": "auto"
+  },
+  "coworker_coworker_coworkeridentityassigned": {
+    "raw_values": {
+      "coworker": 1
+    },
+    "domains": [
+      "coworker"
+    ],
+    "column": "coworker_id",
+    "status": "auto"
+  },
+  "coworker_coworker_coworkerphonenumberupdated": {
+    "raw_values": {
+      "coworker": 1
+    },
+    "domains": [
+      "coworker"
+    ],
+    "column": "coworker_id",
+    "status": "auto"
+  },
+  "coworker_coworker_coworkerremoved": {
+    "raw_values": {
+      "coworker": 1
+    },
+    "domains": [
+      "coworker"
+    ],
+    "column": "coworker_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditapplicationbudgetdocumentationrequested": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditapplicationelevated": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditengineevent": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditevaluationprocessed": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditlineapplicationapproved": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_creditlineapplicationrejected": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level1applicationapproved": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level1applicationprocessed": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level1applicationrejected": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level2applicationapproved": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level2applicationprocessed": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level2applicationrejected": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level3applicationapproved": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level3applicationprocessed": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_level3applicationrejected": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_loanapplicationapproved": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_loanapplicationoriginationcompleted": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_loanapplicationprocessed": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_loanapplicationrejected": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_loanapplicationrkicompleted": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_engine_credit_worthiness_processingcreditevaluation": {
+    "raw_values": {
+      "credit-worthiness": 1
+    },
+    "domains": [
+      "credit-engine"
+    ],
+    "column": "credit_worthiness_id",
+    "status": "auto"
+  },
+  "credit_line_credit_line_creditlineclosedevent": {
+    "raw_values": {
+      "credit-line": 1
+    },
+    "domains": [
+      "credit-line"
+    ],
+    "column": "credit_line_id",
+    "status": "auto"
+  },
+  "credit_line_credit_line_creditlineofferexpiredevent": {
+    "raw_values": {
+      "credit-line": 1
+    },
+    "domains": [
+      "credit-line"
+    ],
+    "column": "credit_line_id",
+    "status": "auto"
+  },
+  "credit_line_credit_line_creditlineuseracceptedofferevent": {
+    "raw_values": {
+      "credit-line": 1
+    },
+    "domains": [
+      "credit-line"
+    ],
+    "column": "credit_line_id",
+    "status": "auto"
+  },
+  "credit_line_credit_line_creditlineuserrejectedofferevent": {
+    "raw_values": {
+      "credit-line": 1
+    },
+    "domains": [
+      "credit-line"
+    ],
+    "column": "credit_line_id",
+    "status": "auto"
+  },
+  "crypto_coin_coinadded": {
+    "raw_values": {
+      "coin": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "coin_id",
+    "status": "auto"
+  },
+  "crypto_coin_coinupdated": {
+    "raw_values": {
+      "coin": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "coin_id",
+    "status": "auto"
+  },
+  "crypto_management_market_order_marketbuyordercompleted": {
+    "raw_values": {
+      "market-order": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "market_order_id",
+    "status": "auto"
+  },
+  "crypto_management_market_order_marketbuyordercompletedv2": {
+    "raw_values": {
+      "market-order": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "market_order_id",
+    "status": "auto"
+  },
+  "crypto_management_market_order_marketsellordercompleted": {
+    "raw_values": {
+      "market-order": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "market_order_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_kyccompletedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_literacytestcompletedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_manualreviewrequiredv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_onboardingapprovedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_onboardinginitiatedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_onboardingsubmittedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_onboarding_termsacceptedv2": {
+    "raw_values": {
+      "onboarding": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "onboarding_id",
+    "status": "auto"
+  },
+  "crypto_management_quote_quotecompleted": {
+    "raw_values": {
+      "quote": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "quote_id",
+    "status": "auto"
+  },
+  "crypto_management_quote_quoteinitiated": {
+    "raw_values": {
+      "quote": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "quote_id",
+    "status": "auto"
+  },
+  "crypto_management_quote_quoteorderexecutionsucceeded": {
+    "raw_values": {
+      "quote": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "quote_id",
+    "status": "auto"
+  },
+  "crypto_management_recurring_trade_recurringtradedeleted": {
+    "raw_values": {
+      "recurring-trade": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "recurring_trade_id",
+    "status": "auto"
+  },
+  "crypto_management_recurring_trade_recurringtradeordercompleted": {
+    "raw_values": {
+      "recurring-trade": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "recurring_trade_id",
+    "status": "auto"
+  },
+  "crypto_management_recurring_trade_recurringtradepaused": {
+    "raw_values": {
+      "recurring-trade": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "recurring_trade_id",
+    "status": "auto"
+  },
+  "crypto_management_recurring_trade_recurringtradeunpaused": {
+    "raw_values": {
+      "recurring-trade": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "recurring_trade_id",
+    "status": "auto"
+  },
+  "crypto_management_user_onboardinglinked": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "crypto-management"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "crypto_market_order_marketbuyordercompleted": {
+    "raw_values": {
+      "market-order": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "market_order_id",
+    "status": "auto"
+  },
+  "crypto_market_order_marketsellordercompleted": {
+    "raw_values": {
+      "market-order": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "market_order_id",
+    "status": "auto"
+  },
+  "crypto_transaction_transactionenriched": {
+    "raw_values": {
+      "transaction": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "transaction_id",
+    "status": "auto"
+  },
+  "crypto_user_communicationconsentchanged": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "crypto_user_forcesell": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "crypto_user_forcesellv2": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "crypto_user_holdingmanuallyadjusted": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "crypto"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_confirmationassessmentadded": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_confirmed": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_created": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_detailsadded": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_rejected": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_rejectionassessmentadded": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_list_match_reopened": {
+    "raw_values": {
+      "list-match": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "list_match_id",
+    "status": "auto"
+  },
+  "customer_screening_screening_cancelledv3": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "customer_screening_screening_completedv3": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "customer_screening_screening_createdv3": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "customer_screening_screening_handlingstartedv3": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "customer_screening_screening_matchesappendedv3": {
+    "raw_values": {
+      "screening": 1
+    },
+    "domains": [
+      "customer-screening"
+    ],
+    "column": "screening_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_assignedtoagent": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_assignedtoinbox": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_assignedtoqueue": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_classified": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_completed": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_created": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_feedbackadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_messageadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_noteadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_reopened": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_skillrequested": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_summaryadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "customer_support_conversation_transcriptionadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "customer-support"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "direct_debit_mandate_mandatecreaterequested": {
+    "raw_values": {
+      "mandate": 1
+    },
+    "domains": [
+      "direct-debit"
+    ],
+    "column": "mandate_id",
+    "status": "auto"
+  },
+  "direct_debit_move_mandates_from_other_bank_completed": {
+    "raw_values": {
+      "move-mandates-from-other-bank": 1
+    },
+    "domains": [
+      "direct-debit"
+    ],
+    "column": "move_mandates_from_other_bank_id",
+    "status": "auto"
+  },
+  "direct_debit_move_mandates_from_other_bank_failed": {
+    "raw_values": {
+      "move-mandates-from-other-bank": 1
+    },
+    "domains": [
+      "direct-debit"
+    ],
+    "column": "move_mandates_from_other_bank_id",
+    "status": "auto"
+  },
+  "dispute_dispute_cancelled": {
+    "raw_values": {
+      "dispute": 1
+    },
+    "domains": [
+      "dispute"
+    ],
+    "column": "dispute_id",
+    "status": "auto"
+  },
+  "dispute_dispute_completed": {
+    "raw_values": {
+      "dispute": 1
+    },
+    "domains": [
+      "dispute"
+    ],
+    "column": "dispute_id",
+    "status": "auto"
+  },
+  "dispute_dispute_created": {
+    "raw_values": {
+      "dispute": 1
+    },
+    "domains": [
+      "dispute"
+    ],
+    "column": "dispute_id",
+    "status": "auto"
+  },
+  "dispute_dispute_updated": {
+    "raw_values": {
+      "dispute": 1
+    },
+    "domains": [
+      "dispute"
+    ],
+    "column": "dispute_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billcancelledv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billcreatedv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billdeletedv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billpaidv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billpaymentcreatedv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "domestic_payments_bill_management_billscheduledv1": {
+    "raw_values": {
+      "bill-management": 1
+    },
+    "domains": [
+      "domestic-payments"
+    ],
+    "column": "bill_management_id",
+    "status": "auto"
+  },
+  "efaktura_efaktura_invoice_invoiceapproved": {
+    "raw_values": {
+      "efaktura-invoice": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "efaktura_invoice_id",
+    "status": "auto"
+  },
+  "efaktura_efaktura_invoice_invoicepaymentsucceeded": {
+    "raw_values": {
+      "efaktura-invoice": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "efaktura_invoice_id",
+    "status": "auto"
+  },
+  "efaktura_efaktura_invoice_invoicerejected": {
+    "raw_values": {
+      "efaktura-invoice": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "efaktura_invoice_id",
+    "status": "auto"
+  },
+  "efaktura_user_issuerblocked": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "efaktura_user_issuerunblocked": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "efaktura_user_useractived": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "efaktura"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "eurobonus_batch_pointsdeducted": {
+    "raw_values": {
+      "batch": 1
+    },
+    "domains": [
+      "eurobonus"
+    ],
+    "column": "batch_id",
+    "status": "auto"
+  },
+  "eurobonus_member_eurobonusaccountconnected": {
+    "raw_values": {
+      "member": 1
+    },
+    "domains": [
+      "eurobonus"
+    ],
+    "column": "member_id",
+    "status": "auto"
+  },
+  "eurobonus_member_eurobonusaccountdisconnected": {
+    "raw_values": {
+      "member": 1
+    },
+    "domains": [
+      "eurobonus"
+    ],
+    "column": "member_id",
+    "status": "auto"
+  },
+  "external_collection_collection_case_casesubmittedtocollectionv3": {
+    "raw_values": {
+      "collection-case": 1
+    },
+    "domains": [
+      "external-collection"
+    ],
+    "column": "collection_case_id",
+    "status": "auto"
+  },
+  "family_management_kid_created": {
+    "raw_values": {
+      "kid": 1
+    },
+    "domains": [
+      "family-management"
+    ],
+    "column": "kid_id",
+    "status": "auto"
+  },
+  "family_management_kid_offboarded": {
+    "raw_values": {
+      "kid": 1
+    },
+    "domains": [
+      "family-management"
+    ],
+    "column": "kid_id",
+    "status": "auto"
+  },
+  "family_relation_relation_created": {
+    "raw_values": {
+      "relation": 1
+    },
+    "domains": [
+      "family-relation"
+    ],
+    "column": "relation_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_assignedv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_cancelledv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_createdv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_escalatedv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_onholdv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_peerreviewrequestedv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_resumedv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "fcp_due_diligence_fcp_case_returnedv2": {
+    "raw_values": {
+      "fcp-case": 1
+    },
+    "domains": [
+      "fcp-due-diligence"
+    ],
+    "column": "fcp_case_id",
+    "status": "auto"
+  },
+  "financial_copilot_conversation_conversationcreated": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_conversation_messagefeedbackadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_conversation_messagefeedbackremoved": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_conversation_usermessageadded": {
+    "raw_values": {
+      "conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_assignedtoteam": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_conversationclassifiedv2": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_conversationclosed": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_created": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_ratingadded": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "financial_copilot_support_conversation_usermessageadded": {
+    "raw_values": {
+      "support-conversation": 1
+    },
+    "domains": [
+      "financial-copilot"
+    ],
+    "column": "support_conversation_id",
+    "status": "auto"
+  },
+  "friend_friend_friendcreated": {
+    "raw_values": {
+      "friend": 1
+    },
+    "domains": [
+      "friend"
+    ],
+    "column": "friend_id",
+    "status": "auto"
+  },
+  "friend_friend_frienddeleted": {
+    "raw_values": {
+      "friend": 1
+    },
+    "domains": [
+      "friend"
+    ],
+    "column": "friend_id",
+    "status": "auto"
+  },
+  "froda_integration_froda_integration_organisationisonboardedinfrodaevent": {
+    "raw_values": {
+      "froda-integration": 1
+    },
+    "domains": [
+      "froda-integration"
+    ],
+    "column": "froda_integration_id",
+    "status": "auto"
+  },
+  "froda_integration_froda_integration_organisationpartygavedatasharingconsentevent": {
+    "raw_values": {
+      "froda-integration": 1
+    },
+    "domains": [
+      "froda-integration"
+    ],
+    "column": "froda_integration_id",
+    "status": "auto"
+  },
+  "gdpr_deletion_entitydeletion_entitydeleted": {
+    "raw_values": {
+      "entitydeletion": 1
+    },
+    "domains": [
+      "gdpr-deletion"
+    ],
+    "column": "entitydeletion_id",
+    "status": "auto"
+  },
+  "gdpr_deletion_entitydeletion_unfinishedentitydeleted": {
+    "raw_values": {
+      "entitydeletion": 1
+    },
+    "domains": [
+      "gdpr-deletion"
+    ],
+    "column": "entitydeletion_id",
+    "status": "auto"
+  },
+  "houston_task_task_taskapproved": {
+    "raw_values": {
+      "task": 1
+    },
+    "domains": [
+      "houston-task"
+    ],
+    "column": "task_id",
+    "status": "auto"
+  },
+  "houston_task_task_taskcreated": {
+    "raw_values": {
+      "task": 1
+    },
+    "domains": [
+      "houston-task"
+    ],
+    "column": "task_id",
+    "status": "auto"
+  },
+  "houston_task_task_taskredone": {
+    "raw_values": {
+      "task": 1
+    },
+    "domains": [
+      "houston-task"
+    ],
+    "column": "task_id",
+    "status": "auto"
+  },
+  "houston_task_task_taskrejected": {
+    "raw_values": {
+      "task": 1
+    },
+    "domains": [
+      "houston-task"
+    ],
+    "column": "task_id",
+    "status": "auto"
+  },
+  "identity_identity_identityaddressesupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "identity_identity_identitybirthdateupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "identity_identity_identitycreatedv2": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "identity_identity_identitydomesticidentifiersupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "identity_identity_identitygenderupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "identity_identity_identitystatusupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "identity"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "insurance_contact_consent_consentgiven": {
+    "raw_values": {
+      "consent": 1
+    },
+    "domains": [
+      "insurance-contact"
+    ],
+    "column": "consent_id",
+    "status": "auto"
+  },
+  "insurance_contact_consent_consentwithdrawn": {
+    "raw_values": {
+      "consent": 1
+    },
+    "domains": [
+      "insurance-contact"
+    ],
+    "column": "consent_id",
+    "status": "auto"
+  },
+  "international_payments_incoming_bec_transfer_created": {
+    "raw_values": {
+      "incoming-bec-transfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "incoming_bec_transfer_id",
+    "status": "auto"
+  },
+  "international_payments_incoming_transfer_posted": {
+    "raw_values": {
+      "incoming-transfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "incoming_transfer_id",
+    "status": "auto"
+  },
+  "international_payments_incomingtransfer_createdv3": {
+    "raw_values": {
+      "incomingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "incoming_transfer_id",
+    "status": "auto"
+  },
+  "international_payments_incomingtransfer_reconciledv3": {
+    "raw_values": {
+      "incomingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "incoming_transfer_id",
+    "status": "auto"
+  },
+  "international_payments_incomingtransfer_returnedv3": {
+    "raw_values": {
+      "incomingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "incoming_transfer_id",
+    "status": "auto"
+  },
+  "international_payments_outgoingtransfer_createdv2": {
+    "raw_values": {
+      "outgoingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "outgoingtransfer_id",
+    "status": "auto"
+  },
+  "international_payments_outgoingtransfer_postedv5": {
+    "raw_values": {
+      "outgoingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "outgoingtransfer_id",
+    "status": "auto"
+  },
+  "international_payments_outgoingtransfer_returnedv3": {
+    "raw_values": {
+      "outgoingtransfer": 1
+    },
+    "domains": [
+      "international-payments"
+    ],
+    "column": "outgoingtransfer_id",
+    "status": "auto"
+  },
+  "international_transfer_fee_posted": {
+    "raw_values": {
+      "fee": 1
+    },
+    "domains": [
+      "international-transfer"
+    ],
+    "column": "fee_id",
+    "status": "auto"
+  },
+  "invest_eod_invest_eod_event_balancefetched": {
+    "raw_values": {
+      "invest-eod-event": 1
+    },
+    "domains": [
+      "invest-eod"
+    ],
+    "column": "invest_eod_event_id",
+    "status": "auto"
+  },
+  "invest_eod_invest_eod_event_openpositionsfetched": {
+    "raw_values": {
+      "invest-eod-event": 1
+    },
+    "domains": [
+      "invest-eod"
+    ],
+    "column": "invest_eod_event_id",
+    "status": "auto"
+  },
+  "invest_kyc_saxooeddcompleted": {
+    "raw_values": {
+      "kyc": 1
+    },
+    "domains": [
+      "invest"
+    ],
+    "column": "kyc_id",
+    "status": "auto"
+  },
+  "kyc_identity_birthcountryupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "kyc_identity_citizenshipsupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "kyc_identity_kycfilesupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "kyc_identity_taxresidenciesupdated": {
+    "raw_values": {
+      "identity": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "identity_id",
+    "status": "auto"
+  },
+  "kyc_organisation_beneficialownersupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_businessdescriptionupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_couriergoodsweightupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_fatcacrsstatusupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_incominginternationaltransfersupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_industriesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_intendedengagementupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_kycfilesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_numberofemployeesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_onlinepresencesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_paymentoptionsupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_salesoutletsupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_skippedfilecategoriesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_taxresidenciesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisation_whyswitchingbankreasonsupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "kyc_organisationparty_kycfilesupdated": {
+    "raw_values": {
+      "organisationparty": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "kyc_organisationparty_otherincomeupdated": {
+    "raw_values": {
+      "organisationparty": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "kyc_organisationparty_skippedfilecategoriesupdated": {
+    "raw_values": {
+      "organisationparty": 1
+    },
+    "domains": [
+      "kyc"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "ledger_bookkeeping_batch_posting_aggregatedbatchpostinglinkedv1": {
+    "raw_values": {
+      "batch-posting": 1
+    },
+    "domains": [
+      "ledger-bookkeeping"
+    ],
+    "column": "batch_posting_id",
+    "status": "auto"
+  },
+  "ledger_bookkeeping_posted_transaction_notbookedv2": {
+    "raw_values": {
+      "posted-transaction": 1
+    },
+    "domains": [
+      "ledger-bookkeeping"
+    ],
+    "column": "posted_transaction_id",
+    "status": "auto"
+  },
+  "ledger_bookkeeping_posted_transaction_postedv1": {
+    "raw_values": {
+      "posted-transaction": 1
+    },
+    "domains": [
+      "ledger-bookkeeping"
+    ],
+    "column": "posted_transaction_id",
+    "status": "auto"
+  },
+  "ledger_bookkeeping_posted_transaction_postedv2": {
+    "raw_values": {
+      "posted-transaction": 1
+    },
+    "domains": [
+      "ledger-bookkeeping"
+    ],
+    "column": "posted_transaction_id",
+    "status": "auto"
+  },
+  "ledger_transfers_transfer_bookkeepingtypesetv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "ledger-transfers"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "ledger_transfers_transfer_fundstransferredv1": {
+    "raw_values": {
+      "transfer": 1
+    },
+    "domains": [
+      "ledger-transfers"
+    ],
+    "column": "transfer_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_amortizationpaymentcompleted": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_defercreated": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_deferrejected": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_extraordinarypaymentcompleted": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_loanactivated": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_loancancelledbyuser": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_loancompleted": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_oobdeferrejected": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_paylaterexpired": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_reversalpaymentcompleted": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_splitcreated": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_splitrejected": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_useracceptedloan": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "legacy_loan_management_loan_userrejectedloan": {
+    "raw_values": {
+      "loan": 1
+    },
+    "domains": [
+      "legacy-loan-management"
+    ],
+    "column": "loan_id",
+    "status": "auto"
+  },
+  "lunarpay_payment_paymentrefunded": {
+    "raw_values": {
+      "payment": 1
+    },
+    "domains": [
+      "lunarpay"
+    ],
+    "column": "payment_id",
+    "status": "auto"
+  },
+  "lunarpay_payment_paymentrequestnotmatched": {
+    "raw_values": {
+      "payment": 1
+    },
+    "domains": [
+      "lunarpay"
+    ],
+    "column": "payment_id",
+    "status": "auto"
+  },
+  "noitso_budget_eskatdatacollected": {
+    "raw_values": {
+      "budget": 1
+    },
+    "domains": [
+      "noitso"
+    ],
+    "column": "budget_id",
+    "status": "auto"
+  },
+  "oedd_audit_auditapproved": {
+    "raw_values": {
+      "audit": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "audit_id",
+    "status": "auto"
+  },
+  "oedd_audit_auditcancelled": {
+    "raw_values": {
+      "audit": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "audit_id",
+    "status": "auto"
+  },
+  "oedd_audit_auditcreated": {
+    "raw_values": {
+      "audit": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "audit_id",
+    "status": "auto"
+  },
+  "oedd_gatekeeper_gatekeepercancelled": {
+    "raw_values": {
+      "gatekeeper": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "gatekeeper_id",
+    "status": "auto"
+  },
+  "oedd_gatekeeper_schedulecancelled": {
+    "raw_values": {
+      "gatekeeper": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "gatekeeper_id",
+    "status": "auto"
+  },
+  "oedd_gatekeeper_scheduleupdated": {
+    "raw_values": {
+      "gatekeeper": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "gatekeeper_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalcancelled": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalcreated": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalfailed": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalstarted": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalsubmitted": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_informationretrieval_informationretrievalsucceeded": {
+    "raw_values": {
+      "informationretrieval": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "informationretrieval_id",
+    "status": "auto"
+  },
+  "oedd_reminder_remindercancelled": {
+    "raw_values": {
+      "reminder": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "reminder_id",
+    "status": "auto"
+  },
+  "oedd_reminder_remindercompleted": {
+    "raw_values": {
+      "reminder": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "reminder_id",
+    "status": "auto"
+  },
+  "oedd_reminder_remindercreated": {
+    "raw_values": {
+      "reminder": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "reminder_id",
+    "status": "auto"
+  },
+  "oedd_reminder_reminderstopped": {
+    "raw_values": {
+      "reminder": 1
+    },
+    "domains": [
+      "oedd"
+    ],
+    "column": "reminder_id",
+    "status": "auto"
+  },
+  "onboarding_events_consumer_onboarding_consumeronboardingapprovedevent": {
+    "raw_values": {
+      "consumer-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "consumer_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_consumer_onboarding_consumeronboardingredoevent": {
+    "raw_values": {
+      "consumer-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "consumer_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_consumer_onboarding_consumeronboardingsubmittedevent": {
+    "raw_values": {
+      "consumer-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "consumer_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_consumer_onboarding_productplanselectionupdatedevent": {
+    "raw_values": {
+      "consumer-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "consumer_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_bankcertificateonboardingdepositapprovedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_bankcertificateonboardingiddapprovedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_liquiditycertificateonboardingdepositapprovedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_liquiditycertificateonboardingiddapprovedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_liquiditycertificatepartnerselectedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_onboardingfilestouploadevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_organisationonboardingapprovedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_organisationonboardingredoevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_organisationonboardingrejectevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_events_organisation_onboarding_organisationonboardingsubmittedevent": {
+    "raw_values": {
+      "organisation-onboarding": 1
+    },
+    "domains": [
+      "onboarding-events"
+    ],
+    "column": "organisation_onboarding_id",
+    "status": "auto"
+  },
+  "onboarding_journey_application_approvedv1": {
+    "raw_values": {
+      "application": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "application_id",
+    "status": "auto"
+  },
+  "onboarding_journey_application_rejectedv2": {
+    "raw_values": {
+      "application": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "application_id",
+    "status": "auto"
+  },
+  "onboarding_journey_application_startedv1": {
+    "raw_values": {
+      "application": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "application_id",
+    "status": "auto"
+  },
+  "onboarding_journey_application_submittedv1": {
+    "raw_values": {
+      "application": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "application_id",
+    "status": "auto"
+  },
+  "onboarding_journey_businessapplication_approvedv1": {
+    "raw_values": {
+      "businessapplication": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "businessapplication_id",
+    "status": "auto"
+  },
+  "onboarding_journey_businessapplication_rejectedv1": {
+    "raw_values": {
+      "businessapplication": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "businessapplication_id",
+    "status": "auto"
+  },
+  "onboarding_journey_businessapplication_startedv1": {
+    "raw_values": {
+      "businessapplication": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "businessapplication_id",
+    "status": "auto"
+  },
+  "onboarding_journey_businessapplication_submittedv1": {
+    "raw_values": {
+      "businessapplication": 1
+    },
+    "domains": [
+      "onboarding-journey"
+    ],
+    "column": "businessapplication_id",
+    "status": "auto"
+  },
+  "online_payments_enrollment_enrollmentcompleted": {
+    "raw_values": {
+      "enrollment": 1
+    },
+    "domains": [
+      "online-payments"
+    ],
+    "column": "enrollment_id",
+    "status": "auto"
+  },
+  "online_payments_kyc_process_kycprocessstarted": {
+    "raw_values": {
+      "kyc-process": 1
+    },
+    "domains": [
+      "online-payments"
+    ],
+    "column": "kyc_process_id",
+    "status": "auto"
+  },
+  "online_payments_kyc_process_kycstateupdated": {
+    "raw_values": {
+      "kyc-process": 1
+    },
+    "domains": [
+      "online-payments"
+    ],
+    "column": "kyc_process_id",
+    "status": "auto"
+  },
+  "online_payments_merchant_created_merchantcreated": {
+    "raw_values": {
+      "merchant-created": 1
+    },
+    "domains": [
+      "online-payments"
+    ],
+    "column": "merchant_created_id",
+    "status": "auto"
+  },
+  "online_payments_standalone_enrollment_standaloneenrollmentcompleted": {
+    "raw_values": {
+      "standalone-enrollment": 1
+    },
+    "domains": [
+      "online-payments"
+    ],
+    "column": "standalone_enrollment_id",
+    "status": "auto"
+  },
+  "open_banking_account_accountconnectiondeletedv2": {
+    "raw_values": {
+      "account": 1
+    },
+    "domains": [
+      "open-banking"
+    ],
+    "column": "account_id",
+    "status": "auto"
+  },
+  "open_banking_openbanking_user_activity_openbankingnewconnectionv1": {
+    "raw_values": {
+      "openbanking-user-activity": 1
+    },
+    "domains": [
+      "open-banking"
+    ],
+    "column": "openbanking_user_activity_id",
+    "status": "auto"
+  },
+  "open_banking_openbanking_user_activity_openbankinguseractivityupdatedv1": {
+    "raw_values": {
+      "openbanking-user-activity": 1
+    },
+    "domains": [
+      "open-banking"
+    ],
+    "column": "openbanking_user_activity_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationestablisheddateset": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationmigrated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationpartyadded": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationpartyremoved": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationprimaryindustrycodeupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationregistrationdateset": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationsecondaryindustrycodesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationstatusesupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_organisationtypeupdated": {
+    "raw_values": {
+      "organisation": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_id",
+    "status": "auto"
+  },
+  "organisation_organisation_party_organisationpartyactivated": {
+    "raw_values": {
+      "organisation-party": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "organisation_organisation_party_organisationpartyclosed": {
+    "raw_values": {
+      "organisation-party": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "organisation_organisation_party_organisationpartycreated": {
+    "raw_values": {
+      "organisation-party": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "organisation_organisation_party_organisationpartymigrated": {
+    "raw_values": {
+      "organisation-party": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "organisation_organisation_party_organisationpartysignedup": {
+    "raw_values": {
+      "organisation-party": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "organisation_party_id",
+    "status": "auto"
+  },
+  "organisation_stakeholders_identified": {
+    "raw_values": {
+      "stakeholders": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "stakeholders_id",
+    "status": "auto"
+  },
+  "organisation_stakeholders_removed": {
+    "raw_values": {
+      "stakeholders": 1
+    },
+    "domains": [
+      "organisation"
+    ],
+    "column": "stakeholders_id",
+    "status": "auto"
+  },
+  "overdraft_debtcollection_debtcollectioncreated": {
+    "raw_values": {
+      "debtcollection": 1
+    },
+    "domains": [
+      "overdraft"
+    ],
+    "column": "debtcollection_id",
+    "status": "auto"
+  },
+  "paylater_credit_paylater_oobpaylatercompleted": {
+    "raw_values": {
+      "credit-paylater": 1
+    },
+    "domains": [
+      "paylater"
+    ],
+    "column": "credit_paylater_id",
+    "status": "auto"
+  },
+  "payment_documentation_payment_documentation_approvedv2": {
+    "raw_values": {
+      "payment-documentation": 1
+    },
+    "domains": [
+      "payment-documentation"
+    ],
+    "column": "payment_documentation_id",
+    "status": "auto"
+  },
+  "payment_documentation_payment_documentation_cancelledv2": {
+    "raw_values": {
+      "payment-documentation": 1
+    },
+    "domains": [
+      "payment-documentation"
+    ],
+    "column": "payment_documentation_id",
+    "status": "auto"
+  },
+  "payment_documentation_payment_documentation_createdv2": {
+    "raw_values": {
+      "payment-documentation": 1
+    },
+    "domains": [
+      "payment-documentation"
+    ],
+    "column": "payment_documentation_id",
+    "status": "auto"
+  },
+  "payment_documentation_payment_documentation_rejectedv2": {
+    "raw_values": {
+      "payment-documentation": 1
+    },
+    "domains": [
+      "payment-documentation"
+    ],
+    "column": "payment_documentation_id",
+    "status": "auto"
+  },
+  "payment_products_incoming_bg_payments_postedv2": {
+    "raw_values": {
+      "incoming-bg-payments": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "incoming_bg_payments_id",
+    "status": "auto"
+  },
+  "payment_products_outgoing_bg_payments_failedv2": {
+    "raw_values": {
+      "outgoing-bg-payments": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "outgoing_bg_payments_id",
+    "status": "auto"
+  },
+  "payment_products_outgoing_bg_payments_postedv2": {
+    "raw_values": {
+      "outgoing-bg-payments": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "outgoing_bg_payments_id",
+    "status": "auto"
+  },
+  "payment_products_payment_fee_postedv1": {
+    "raw_values": {
+      "payment-fee": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "payment_fee_id",
+    "status": "auto"
+  },
+  "payment_products_plusgirot_payment_cancelledv2": {
+    "raw_values": {
+      "plusgirot-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "plusgirot_payment_id",
+    "status": "auto"
+  },
+  "payment_products_plusgirot_payment_completedv2": {
+    "raw_values": {
+      "plusgirot-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "plusgirot_payment_id",
+    "status": "auto"
+  },
+  "payment_products_plusgirot_payment_failedv2": {
+    "raw_values": {
+      "plusgirot-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "plusgirot_payment_id",
+    "status": "auto"
+  },
+  "payment_products_se_efaktura_invoice_invoicepaidv2": {
+    "raw_values": {
+      "se-efaktura-invoice": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_efaktura_invoice_id",
+    "status": "auto"
+  },
+  "payment_products_se_efaktura_invoice_receiver_offboarded": {
+    "raw_values": {
+      "se-efaktura-invoice-receiver": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_efaktura_invoice_receiver_id",
+    "status": "auto"
+  },
+  "payment_products_se_efaktura_invoice_receiver_onboarded": {
+    "raw_values": {
+      "se-efaktura-invoice-receiver": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_efaktura_invoice_receiver_id",
+    "status": "auto"
+  },
+  "payment_products_se_swish_credit_payment_postedv2": {
+    "raw_values": {
+      "se-swish-credit-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_swish_credit_payment_id",
+    "status": "auto"
+  },
+  "payment_products_se_swish_credit_payment_topuppostedv2": {
+    "raw_values": {
+      "se-swish-credit-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_swish_credit_payment_id",
+    "status": "auto"
+  },
+  "payment_products_se_swish_debit_payment_postedv2": {
+    "raw_values": {
+      "se-swish-debit-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_swish_debit_payment_id",
+    "status": "auto"
+  },
+  "payment_products_se_swish_debit_payment_settlementcancelledv5": {
+    "raw_values": {
+      "se-swish-debit-payment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "se_swish_debit_payment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentaccountsupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentcreatedv3": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentlegalnameupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentnameupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentproductsupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_businessenrollmentterminated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_userenrollmentaccountsupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_userenrollmentcreated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_userenrollmentownerlegalnameupdated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "payment_products_swish_enrollment_userenrollmentterminated": {
+    "raw_values": {
+      "swish-enrollment": 1
+    },
+    "domains": [
+      "payment-products"
+    ],
+    "column": "swish_enrollment_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_business_user_offboardingcancelled": {
+    "raw_values": {
+      "business-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "business_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_business_user_offboardinginprogress": {
+    "raw_values": {
+      "business-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "business_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_business_user_offboardingrequested": {
+    "raw_values": {
+      "business-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "business_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_business_user_offboardingsucceeded": {
+    "raw_values": {
+      "business-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "business_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_private_user_offboardingcancelled": {
+    "raw_values": {
+      "private-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "private_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_private_user_offboardinginprogress": {
+    "raw_values": {
+      "private-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "private_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_private_user_offboardingrequested": {
+    "raw_values": {
+      "private-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "private_user_id",
+    "status": "auto"
+  },
+  "personal_bank_on_off_boarding_private_user_offboardingsucceeded": {
+    "raw_values": {
+      "private-user": 1
+    },
+    "domains": [
+      "personal-bank-on-off-boarding"
+    ],
+    "column": "private_user_id",
+    "status": "auto"
+  },
+  "premium_downgrade_downgradereasonssubmitted": {
+    "raw_values": {
+      "downgrade": 1
+    },
+    "domains": [
+      "premium"
+    ],
+    "column": "downgrade_id",
+    "status": "auto"
+  },
+  "premium_plan_plancancelledv2": {
+    "raw_values": {
+      "plan": 1
+    },
+    "domains": [
+      "premium"
+    ],
+    "column": "plan_id",
+    "status": "auto"
+  },
+  "premium_plan_planchangedv2": {
+    "raw_values": {
+      "plan": 1
+    },
+    "domains": [
+      "premium"
+    ],
+    "column": "plan_id",
+    "status": "auto"
+  },
+  "premium_plan_planresumedv2": {
+    "raw_values": {
+      "plan": 1
+    },
+    "domains": [
+      "premium"
+    ],
+    "column": "plan_id",
+    "status": "auto"
+  },
+  "privateparty_privateparty_privatepartycreated": {
+    "raw_values": {
+      "privateparty": 1
+    },
+    "domains": [
+      "privateparty"
+    ],
+    "column": "privateparty_id",
+    "status": "auto"
+  },
+  "privateparty_privateparty_privatepartymigratedfromlegacy": {
+    "raw_values": {
+      "privateparty": 1
+    },
+    "domains": [
+      "privateparty"
+    ],
+    "column": "privateparty_id",
+    "status": "auto"
+  },
+  "privateparty_privateparty_privatepartysuspensionstateupdated": {
+    "raw_values": {
+      "privateparty": 1
+    },
+    "domains": [
+      "privateparty"
+    ],
+    "column": "privateparty_id",
+    "status": "auto"
+  },
+  "referral_referral_redeemeractivityregistered": {
+    "raw_values": {
+      "referral": 1
+    },
+    "domains": [
+      "referral"
+    ],
+    "column": "referral_id",
+    "status": "auto"
+  },
+  "referral_referral_referralcodeverified": {
+    "raw_values": {
+      "referral": 1
+    },
+    "domains": [
+      "referral"
+    ],
+    "column": "referral_id",
+    "status": "auto"
+  },
+  "rewards_beneficiary_beneficiarycreated": {
+    "raw_values": {
+      "beneficiary": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "beneficiary_id",
+    "status": "auto"
+  },
+  "rewards_beneficiary_beneficiaryrewardprogramactivated": {
+    "raw_values": {
+      "beneficiary": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "beneficiary_id",
+    "status": "auto"
+  },
+  "rewards_beneficiary_beneficiaryrewardprogramdeactivated": {
+    "raw_values": {
+      "beneficiary": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "beneficiary_id",
+    "status": "auto"
+  },
+  "rewards_beneficiary_beneficiaryrewardprogramresumed": {
+    "raw_values": {
+      "beneficiary": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "beneficiary_id",
+    "status": "auto"
+  },
+  "rewards_reward_card_rewardcardactivated": {
+    "raw_values": {
+      "reward-card": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "reward_card_id",
+    "status": "auto"
+  },
+  "rewards_reward_card_rewardcarddeactivated": {
+    "raw_values": {
+      "reward-card": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "reward_card_id",
+    "status": "auto"
+  },
+  "rewards_reward_rewardadjusted": {
+    "raw_values": {
+      "reward": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "reward_id",
+    "status": "auto"
+  },
+  "rewards_reward_rewardcommitted": {
+    "raw_values": {
+      "reward": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "reward_id",
+    "status": "auto"
+  },
+  "rewards_reward_rewardinitiated": {
+    "raw_values": {
+      "reward": 1
+    },
+    "domains": [
+      "rewards"
+    ],
+    "column": "reward_id",
+    "status": "auto"
+  },
+  "riskprofile_riskprofile_profileaddedtorisksegment": {
+    "raw_values": {
+      "riskprofile": 1
+    },
+    "domains": [
+      "riskprofile"
+    ],
+    "column": "riskprofile_id",
+    "status": "auto"
+  },
+  "riskprofile_riskprofile_profileremovedfromrisksegment": {
+    "raw_values": {
+      "riskprofile": 1
+    },
+    "domains": [
+      "riskprofile"
+    ],
+    "column": "riskprofile_id",
+    "status": "auto"
+  },
+  "riskprofile_riskprofilev2_profileaddedtorisksegment": {
+    "raw_values": {
+      "riskprofilev2": 1
+    },
+    "domains": [
+      "riskprofile"
+    ],
+    "column": "riskprofile_id",
+    "status": "auto"
+  },
+  "riskprofile_riskprofilev2_profileremovedfromrisksegment": {
+    "raw_values": {
+      "riskprofilev2": 1
+    },
+    "domains": [
+      "riskprofile"
+    ],
+    "column": "riskprofile_id",
+    "status": "auto"
+  },
+  "riskprofile_riskprofilev2_riskscoreupdated": {
+    "raw_values": {
+      "riskprofilev2": 1
+    },
+    "domains": [
+      "riskprofile"
+    ],
+    "column": "riskprofile_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_evaluationcase_closedv1": {
+    "raw_values": {
+      "evaluationcase": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "evaluationcase_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_evaluationcase_createdv1": {
+    "raw_values": {
+      "evaluationcase": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "evaluationcase_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_evaluationcase_settoinprogressv1": {
+    "raw_values": {
+      "evaluationcase": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "evaluationcase_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_ruledefinition_addedtogroup": {
+    "raw_values": {
+      "ruledefinition": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "ruledefinition_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_ruledefinition_registeredv1": {
+    "raw_values": {
+      "ruledefinition": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "ruledefinition_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_ruledefinition_removedfromgroup": {
+    "raw_values": {
+      "ruledefinition": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "ruledefinition_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_ruledefinition_statuschangedv1": {
+    "raw_values": {
+      "ruledefinition": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "ruledefinition_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_rulehit_actionappliedv1": {
+    "raw_values": {
+      "rulehit": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "rulehit_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_rulehit_actionfailedv1": {
+    "raw_values": {
+      "rulehit": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "rulehit_id",
+    "status": "auto"
+  },
+  "ruleorchestrator_rulehit_evaluatedv1": {
+    "raw_values": {
+      "rulehit": 1
+    },
+    "domains": [
+      "ruleorchestrator"
+    ],
+    "column": "rulehit_id",
+    "status": "auto"
+  },
+  "savings_goal_goalcashedoutv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_goal_goalcreatedv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_goal_goaldeletedv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_goal_goaldepositv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_goal_goalupdatedv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_goal_goalwithdrawv1": {
+    "raw_values": {
+      "goal": 1
+    },
+    "domains": [
+      "savings"
+    ],
+    "column": "goal_id",
+    "status": "auto"
+  },
+  "savings_overview_savings_account_savingsaccountadded": {
+    "raw_values": {
+      "savings-account": 1
+    },
+    "domains": [
+      "savings-overview"
+    ],
+    "column": "savings_account_id",
+    "status": "auto"
+  },
+  "savings_overview_savings_account_savingsaccountremoved": {
+    "raw_values": {
+      "savings-account": 1
+    },
+    "domains": [
+      "savings-overview"
+    ],
+    "column": "savings_account_id",
+    "status": "auto"
+  },
+  "share_it_group_groupexpensecreated": {
+    "raw_values": {
+      "group": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "group_id",
+    "status": "auto"
+  },
+  "share_it_group_groupexpensedeleted": {
+    "raw_values": {
+      "group": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "group_id",
+    "status": "auto"
+  },
+  "share_it_group_grouppaymentcreated": {
+    "raw_values": {
+      "group": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "group_id",
+    "status": "auto"
+  },
+  "share_it_group_wesharegroupimported": {
+    "raw_values": {
+      "group": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "group_id",
+    "status": "auto"
+  },
+  "share_it_payout_settlementcreated": {
+    "raw_values": {
+      "payout": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "payout_id",
+    "status": "auto"
+  },
+  "share_it_user_phonenumberinvited": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "share_it_user_userdeleted": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "share_it_user_useridentityvalidated": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "share_it_user_userjoinedgroup": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "share_it_user_useronboarded": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "share-it"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "standingorder_agreement_standingorderagreementcreated": {
+    "raw_values": {
+      "agreement": 1
+    },
+    "domains": [
+      "standingorder"
+    ],
+    "column": "agreement_id",
+    "status": "auto"
+  },
+  "standingorder_agreement_standingorderagreementdeleted": {
+    "raw_values": {
+      "agreement": 1
+    },
+    "domains": [
+      "standingorder"
+    ],
+    "column": "agreement_id",
+    "status": "auto"
+  },
+  "standingorder_agreement_standingorderpaymentcompleted": {
+    "raw_values": {
+      "agreement": 1
+    },
+    "domains": [
+      "standingorder"
+    ],
+    "column": "agreement_id",
+    "status": "auto"
+  },
+  "subaio_payment_paymentcreated": {
+    "raw_values": {
+      "payment": 1
+    },
+    "domains": [
+      "subaio"
+    ],
+    "column": "payment_id",
+    "status": "auto"
+  },
+  "subaio_upcoming_payment_upcomingpaymentupdated": {
+    "raw_values": {
+      "upcoming-payment": 1
+    },
+    "domains": [
+      "subaio"
+    ],
+    "column": "upcoming_payment_id",
+    "status": "auto"
+  },
+  "subscription_invoice_invoicepaid": {
+    "raw_values": {
+      "invoice": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "invoice_id",
+    "status": "auto"
+  },
+  "subscription_subscription_discountapplied": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptioncanceled": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptionchanged": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptioncreatedv2": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptionended": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptiononhold": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptionresumed": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptionscheduledswitchcanceled": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "subscription_subscription_subscriptionswitchscheduled": {
+    "raw_values": {
+      "subscription": 1
+    },
+    "domains": [
+      "subscription"
+    ],
+    "column": "subscription_id",
+    "status": "auto"
+  },
+  "suspension_userrelationsuspension_userrelationsuspended": {
+    "raw_values": {
+      "userrelationsuspension": 1
+    },
+    "domains": [
+      "suspension"
+    ],
+    "column": "userrelationsuspension_id",
+    "status": "auto"
+  },
+  "suspension_userrelationsuspension_userrelationunsuspended": {
+    "raw_values": {
+      "userrelationsuspension": 1
+    },
+    "domains": [
+      "suspension"
+    ],
+    "column": "userrelationsuspension_id",
+    "status": "auto"
+  },
+  "term_deposit_savings_account_savingsaccountclosed": {
+    "raw_values": {
+      "savings-account": 1
+    },
+    "domains": [
+      "term-deposit"
+    ],
+    "column": "savings_account_id",
+    "status": "auto"
+  },
+  "term_deposit_savings_account_savingsaccountcreated": {
+    "raw_values": {
+      "savings-account": 1
+    },
+    "domains": [
+      "term-deposit"
+    ],
+    "column": "savings_account_id",
+    "status": "auto"
+  },
+  "term_deposit_savings_account_savingsaccountlocked": {
+    "raw_values": {
+      "savings-account": 1
+    },
+    "domains": [
+      "term-deposit"
+    ],
+    "column": "savings_account_id",
+    "status": "auto"
+  },
+  "transaction_overview_account_automations_createdv2": {
+    "raw_values": {
+      "account-automations": 1
+    },
+    "domains": [
+      "transaction-overview"
+    ],
+    "column": "account_automations_id",
+    "status": "auto"
+  },
+  "transaction_overview_account_automations_deletedv1": {
+    "raw_values": {
+      "account-automations": 1
+    },
+    "domains": [
+      "transaction-overview"
+    ],
+    "column": "account_automations_id",
+    "status": "auto"
+  },
+  "transaction_overview_account_automations_executedv2": {
+    "raw_values": {
+      "account-automations": 1
+    },
+    "domains": [
+      "transaction-overview"
+    ],
+    "column": "account_automations_id",
+    "status": "auto"
+  },
+  "transaction_overview_brand_brandedv1": {
+    "raw_values": {
+      "brand": 1
+    },
+    "domains": [
+      "transaction-overview"
+    ],
+    "column": "brand_id",
+    "status": "auto"
+  },
+  "transaction_overview_category_labelledv1": {
+    "raw_values": {
+      "category": 1
+    },
+    "domains": [
+      "transaction-overview"
+    ],
+    "column": "category_id",
+    "status": "auto"
+  },
+  "transfer_fee_transfer_fee_transferfeefeecollected": {
+    "raw_values": {
+      "transfer-fee": 1
+    },
+    "domains": [
+      "transfer-fee"
+    ],
+    "column": "transfer_fee_id",
+    "status": "auto"
+  },
+  "treasury_instruments_foreignexchangeratev2": {
+    "raw_values": {
+      "instruments": 1
+    },
+    "domains": [
+      "treasury"
+    ],
+    "column": "instruments_id",
+    "status": "auto"
+  },
+  "treasury_instruments_foreignexchangeratev3": {
+    "raw_values": {
+      "instruments": 1
+    },
+    "domains": [
+      "treasury"
+    ],
+    "column": "instruments_id",
+    "status": "auto"
+  },
+  "user_user_deletedevent": {
+    "raw_values": {
+      "user": 1
+    },
+    "domains": [
+      "user"
+    ],
+    "column": "user_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationactivatedv3": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationclosedv3": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationcreatedv3": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationdeleted": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationinactivated": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationsignedupv3": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "userrelation_userrelation_userrelationtypeupdated": {
+    "raw_values": {
+      "userrelation": 1
+    },
+    "domains": [
+      "userrelation"
+    ],
+    "column": "userrelation_id",
+    "status": "auto"
+  },
+  "vault_payment_account_interest_interest_posting_postingcreated": {
+    "raw_values": {
+      "interest-posting": 1
+    },
+    "domains": [
+      "vault-payment-account-interest"
+    ],
+    "column": "interest_posting_id",
+    "status": "auto"
+  },
+  "vaultuser_vaultuser_vaultmappingcreatedevent": {
+    "raw_values": {
+      "vaultuser": 1
+    },
+    "domains": [
+      "vaultuser"
+    ],
+    "column": "vaultuser_id",
+    "status": "auto"
+  }
+}

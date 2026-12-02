@@ -11,6 +11,7 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as incoming_bec_transfer_id,
     _domain,
     _entitytype,
     _eventname,

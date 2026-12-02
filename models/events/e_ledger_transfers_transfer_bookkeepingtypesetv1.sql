@@ -11,13 +11,14 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as transfer_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('origin.domain') }} as origin_domain,
     {{ clean_string('origin.entity_type') }} as origin_entity_type,
     {{ clean_string('origin.entity_id') }} as origin_entity_id,
-    {{ clean_string('transfer_id') }} as transfer_id,
+    -- {{ clean_string('transfer_id') }} as transfer_id,
     {{ clean_string('bookkeeping_type') }} as bookkeeping_type,
     {{ clean_string('"from".id') }} as from_id,
     {{ clean_string('"from"."type"') }} as from_type,

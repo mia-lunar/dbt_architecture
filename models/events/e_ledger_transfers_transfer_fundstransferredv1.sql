@@ -11,6 +11,7 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as transfer_id,
     _domain,
     _entitytype,
     _eventname,
@@ -18,7 +19,7 @@ select
     {{ clean_string('origin.entity_type') }} as origin_entity_type,
     {{ clean_string('origin.entity_id') }} as origin_entity_id,
     {{ clean_string('ledger_system') }} as ledger_system,
-    {{ clean_string('transfer_id') }} as transfer_id,
+    -- {{ clean_string('transfer_id') }} as transfer_id,
     {{ clean_string('"from".id') }} as from_id,
     {{ clean_string('"from"."type"') }} as from_type,
     {{ clean_string('"to".id') }} as to_id,

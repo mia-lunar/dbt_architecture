@@ -11,11 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as account_identification_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('account_id') }} as account_id,
-    {{ clean_string('account_identification.id') }} as account_identification_id,
+    -- {{ clean_string('account_identification.id') }} as account_identification_id,
     {{ clean_string('account_identification.domestic_account_number') }} as account_identification_domestic_account_number,
     {{ clean_string('account_identification.bban') }} as account_identification_bban,
     {{ clean_string('account_identification.iban') }} as account_identification_iban,

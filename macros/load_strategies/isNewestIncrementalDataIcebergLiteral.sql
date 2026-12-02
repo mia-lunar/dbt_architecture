@@ -31,4 +31,13 @@
     and {{ load_column }} >= {{ dbt.dateadd('day', -lag_days, "cast('" ~ last_day ~ "' as date)") }}
         {%- endif -%}
     {%- endif -%}
+
+    {#- Optional date window for quick builds. Off unless you pass recent_days, e.g.
+        dbt build --target iceberg --vars '{recent_days: 7}' --select <model>
+        A windowed run leaves the table without older history, so do a full run
+        without the var before relying on the table. -#}
+    {%- set recent_days = var('recent_days', none) -%}
+    {%- if recent_days is not none %}
+    and {{ load_column }} >= current_date - {{ recent_days | int }}
+    {%- endif -%}
 {%- endmacro -%}

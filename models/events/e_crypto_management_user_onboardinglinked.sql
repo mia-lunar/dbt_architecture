@@ -11,11 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as user_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('happened_at') }} as payload_happened_at,
-    {{ clean_string('user_id') }} as user_id,
+    -- {{ clean_string('user_id') }} as user_id,
     {{ clean_string('onboarding_id') }} as onboarding_id,
     _sequence,
     _timestamp,

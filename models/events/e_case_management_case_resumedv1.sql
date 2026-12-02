@@ -11,10 +11,11 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as case_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('case_id') }} as case_id,
+    -- {{ clean_string('case_id') }} as case_id,
     {{ clean_string('case_type') }} as case_type,
     {{ clean_string('subject.id') }} as subject_id,
     {{ clean_string('subject.subject_type') }} as subject_subject_type,

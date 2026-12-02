@@ -11,11 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as loan_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('application_id') }} as application_id,
-    {{ clean_string('loan_id') }} as loan_id,
+    -- {{ clean_string('loan_id') }} as loan_id,
     {{ clean_string('user_id') }} as user_id,
     timestamp as timestamp,
     _sequence,

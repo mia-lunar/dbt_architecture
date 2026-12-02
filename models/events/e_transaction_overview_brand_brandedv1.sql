@@ -11,10 +11,11 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as brand_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('brand_id') }} as brand_id,
+    -- {{ clean_string('brand_id') }} as brand_id,
     {{ clean_string('brand_name') }} as brand_name,
     {{ clean_string('brand_icon_url') }} as brand_icon_url,
     {{ clean_string('brand_color') }} as brand_color,

@@ -11,11 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as goal_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('"type"') }} as "type",
-    {{ clean_string('goal.id') }} as goal_id,
+    -- {{ clean_string('goal.id') }} as goal_id,
     {{ clean_string('goal.template_id') }} as goal_template_id,
     {{ clean_string('goal.template_internal_name') }} as goal_template_internal_name,
     {{ clean_string('goal.user_id') }} as goal_user_id,

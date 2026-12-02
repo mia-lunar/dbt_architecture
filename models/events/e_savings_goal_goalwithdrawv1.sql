@@ -11,6 +11,7 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as goal_id,
     _domain,
     _entitytype,
     _eventname,
@@ -18,7 +19,7 @@ select
     created as created,
     updated as updated,
     {{ clean_string('user_id') }} as user_id,
-    {{ clean_string('goal_id') }} as goal_id,
+    -- {{ clean_string('goal_id') }} as goal_id,
     {{ clean_string('amount.currency') }} as amount_currency,
     {{ clean_string('amount.amount') }} as amount_amount,
     {{ clean_string('"type"') }} as "type",

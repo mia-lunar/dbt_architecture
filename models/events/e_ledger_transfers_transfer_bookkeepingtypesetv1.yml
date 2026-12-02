@@ -30,6 +30,11 @@ models:
       - name: origin_entity_id
 
       - name: transfer_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
 
       - name: bookkeeping_type
 

@@ -22,3 +22,7 @@ __pycache__/
 
 # Glue catalog column export, regenerate with the aws glue command in the README
 integrationevents_columns.tsv
+
+# Output of the source_row_counts and domain_values run-operations
+row_counts.csv
+domain_values.csv

@@ -24,6 +24,11 @@ models:
       - name: _eventname
 
       - name: account_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
 
       - name: origin_country_code
 

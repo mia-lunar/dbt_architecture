@@ -11,10 +11,11 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
+    _entityid as invoice_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('invoice_id') }} as invoice_id,
+    -- {{ clean_string('invoice_id') }} as invoice_id,
     {{ clean_string('subscription_id') }} as subscription_id,
     {{ clean_string('transaction_id') }} as transaction_id,
     invoice_lines as invoice_lines,  -- array
