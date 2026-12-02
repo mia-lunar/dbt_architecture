@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: s_identity
+    description: |
+      Current state of an identity, one row per identity. The entity list comes from IdentityCreatedV2, and each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence). Identities that never had an attribute event get null for it. Addresses, domestic identifiers and statuses are lists and belong in separate unnested models.
+
+    columns:
+      - name: identity_id
+        description: "ID of the identity in the identity service. Grain of the model."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: created_at
+        description: "Time the identity was created, in Europe/Copenhagen time. From IdentityCreatedV2."
+        data_tests:
+          - not_null
+
+      - name: birthdate
+        description: "Latest birthdate of the identity, as a string in the format YYYY-MM-DD. Null if no birthdate event exists."
+        config:
+          meta:
+            pii: true
+
+      - name: gender
+        description: "Latest gender of the identity. One of Male, Female or Unknown. Null if no gender event exists."
+        config:
+          meta:
+            pii: true
