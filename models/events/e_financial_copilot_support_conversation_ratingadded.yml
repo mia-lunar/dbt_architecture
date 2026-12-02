@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: e_financial_copilot_support_conversation_ratingadded
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: payload_id
+
+      - name: payload_happened_at
+
+      - name: rating
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

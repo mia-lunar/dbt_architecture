@@ -1,0 +1,86 @@
+version: 2
+
+models:
+  - name: e_card_payments_credit_authorizationdeclined
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: creditid
+
+      - name: cardid
+
+      - name: cardscheme
+
+      - name: accountid
+
+      - name: issuerprocessor
+
+      - name: merchant_id
+
+      - name: merchant_name
+
+      - name: merchant_city
+
+      - name: merchant_country
+
+      - name: merchant_categorycode
+
+      - name: acquirerbin
+
+      - name: businessapplicationidentifier
+
+      - name: postingid
+
+      - name: credittype
+
+      - name: authorizationamount_value
+
+      - name: authorizationamount_currency
+
+      - name: transactionamount_value
+
+      - name: transactionamount_currency
+
+      - name: conversionrate
+
+      - name: estimatedfees_value
+
+      - name: estimatedfees_currency
+
+      - name: schemereference
+
+      - name: entrymode_panmode
+
+      - name: entrymode_pinmode
+
+      - name: reason
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

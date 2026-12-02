@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: e_counterparty_screening_screening_confirmedv2
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: screening_account_owner_id
+
+      - name: screening_transfer_id
+
+      - name: screening_screening_type
+
+      - name: screening_origin_domain
+
+      - name: screening_origin_entity_type
+
+      - name: screening_origin_entity_id
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

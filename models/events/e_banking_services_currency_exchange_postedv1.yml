@@ -1,0 +1,76 @@
+version: 2
+
+models:
+  - name: e_banking_services_currency_exchange_postedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: payload_id
+
+      - name: external_id
+
+      - name: organization_id
+
+      - name: amount
+
+      - name: fixed_side
+
+      - name: source_account_transfer_account_id
+
+      - name: source_account_transfer_account_number
+
+      - name: source_account_transfer_currency
+
+      - name: source_account_transfer_amount
+
+      - name: source_account_transfer_transfer_id
+
+      - name: target_account_transfer_account_id
+
+      - name: target_account_transfer_account_number
+
+      - name: target_account_transfer_currency
+
+      - name: target_account_transfer_amount
+
+      - name: target_account_transfer_transfer_id
+
+      - name: rate
+
+      - name: market_rate
+
+      - name: markup_amount
+
+      - name: markup_transfer_id
+
+      - name: markup_currency
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

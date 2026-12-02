@@ -33,6 +33,11 @@ select
     posting_time,
     {{ clean_string("reason") }} as reason,
     {{ clean_string("reason_code") }} as reason_code,
+    payment.long_receiver_message as payment_long_receiver_message,  -- array
+    payment.sender_postal_address."name" as payment_sender_postal_address_name,  -- array
+    payment.sender_postal_address.street_name as payment_sender_postal_address_street_name,  -- array
+    payment.sender_postal_address_unstructured as payment_sender_postal_address_unstructured,  -- array
+    payment.details as payment_details,  -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

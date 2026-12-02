@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: e_payment_products_payment_fee_postedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: account_id
+
+      - name: fee_id
+
+      - name: payment_date
+
+      - name: payment_id
+
+      - name: payment_type
+
+      - name: amount_value
+
+      - name: amount_currency
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

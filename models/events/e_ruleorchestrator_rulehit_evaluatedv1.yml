@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: e_ruleorchestrator_rulehit_evaluatedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: hit_id
+
+      - name: hit_received_at
+
+      - name: hit_rule_definition_id
+
+      - name: hit_rule_version
+
+      - name: hit_hit_version_status
+
+      - name: hit_data_user_id
+
+      - name: hit_data_account_id
+
+      - name: hit_data_payment_id
+
+      - name: hit_data_transaction_ids
+
+      - name: hit_rule_definition_group_ids
+
+      - name: evaluation
+
+      - name: description
+
+      - name: evaluated_by
+
+      - name: report_id
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

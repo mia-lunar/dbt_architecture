@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: e_vault_payment_account_interest_interest_posting_postingcreated
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: accountid
+
+      - name: amount
+
+      - name: iscredit
+
+      - name: currency
+
+      - name: type
+
+      - name: insertiontime
+
+      - name: valuetime
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

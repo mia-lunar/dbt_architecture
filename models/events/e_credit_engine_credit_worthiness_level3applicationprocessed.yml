@@ -1,0 +1,124 @@
+version: 2
+
+models:
+  - name: e_credit_engine_credit_worthiness_level3applicationprocessed
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: application_id
+
+      - name: user_id
+
+      - name: amount_currency
+
+      - name: amount_amount
+
+      - name: no_go_previous_loss_or_provision
+
+      - name: no_go_in_rki
+
+      - name: no_go_disposable_income
+
+      - name: no_go_death
+
+      - name: no_go_unauthorized_or_under_guardianship
+
+      - name: no_go_age
+
+      - name: no_go_eos_citizenship
+
+      - name: no_go_debt_factor
+
+      - name: no_go_address
+
+      - name: no_go_public_debt
+
+      - name: no_go_bankrupt
+
+      - name: no_go_risk_class
+
+      - name: no_go_credit_override
+
+      - name: no_go_warning_rejection
+
+      - name: no_go_credit_warning
+
+      - name: no_go_expenses_debt_collection
+
+      - name: no_go_fortune
+
+      - name: processed_at
+
+      - name: event_timestamp
+
+      - name: credit_score
+
+      - name: credit_score_applicant_age
+
+      - name: credit_score_total_debt_burden
+
+      - name: credit_score_residential_status
+
+      - name: credit_score_salary_account
+
+      - name: credit_score_location
+
+      - name: credit_score_time_on_books
+
+      - name: credit_score_marital_status
+
+      - name: credit_score_employment_type
+
+      - name: credit_score_number_of_children
+
+      - name: credit_score_nationality
+
+      - name: disposable_income
+
+      - name: risk_class
+
+      - name: depreciation_rate
+
+      - name: interest_rate
+
+      - name: apr
+
+      - name: terms_per_year
+
+      - name: debt_factor
+
+      - name: cause
+
+      - name: timestamp
+
+      - name: is_elevated
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

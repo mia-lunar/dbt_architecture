@@ -42,6 +42,8 @@ select
     sender_posting_time,
     receiver_value_time,
     receiver_posting_time,
+    payment.long_receiver_message as payment_long_receiver_message,  -- array
+    payment.details as payment_details,  -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

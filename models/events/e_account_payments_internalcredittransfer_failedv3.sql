@@ -38,6 +38,9 @@ select
     {{ clean_string("reason") }} as reason,
     {{ clean_string("denied_by_screening_reason.localize_key") }} as denied_by_screening_reason_localize_key,
     {{ clean_string("denied_by_screening_reason_code") }} as denied_by_screening_reason_code,
+    payment.long_receiver_message as payment_long_receiver_message,  -- array
+    payment.details as payment_details,  -- array
+    denied_by_screening_reason.args as denied_by_screening_reason_args,  -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

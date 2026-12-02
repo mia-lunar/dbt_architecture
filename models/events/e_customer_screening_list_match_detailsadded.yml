@@ -1,0 +1,74 @@
+version: 2
+
+models:
+  - name: e_customer_screening_list_match_detailsadded
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: list_category
+
+      - name: rank_score
+
+      - name: rank_string
+
+      - name: category
+
+      - name: category_description
+
+      - name: source_lists
+
+      - name: names_first_name
+
+      - name: names_last_name
+
+      - name: names_aliases
+
+      - name: date_of_births
+
+      - name: generated_date_of_birth
+
+      - name: place_of_birth
+
+      - name: further_information
+
+      - name: locations
+
+      - name: citizenships
+
+      - name: companies
+
+      - name: links
+
+      - name: external_sources
+
+      - name: identifications
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

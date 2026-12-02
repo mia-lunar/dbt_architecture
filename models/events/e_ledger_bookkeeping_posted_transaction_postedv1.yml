@@ -1,0 +1,90 @@
+version: 2
+
+models:
+  - name: e_ledger_bookkeeping_posted_transaction_postedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: erp_external_document_number
+
+      - name: journal_id
+
+      - name: posting_id
+
+      - name: source_id
+
+      - name: source_entity_type
+
+      - name: origin_domain
+
+      - name: erp_account_number
+
+      - name: posting_amount
+
+      - name: posting_amount_lcy
+
+      - name: posting_currency
+
+      - name: direction
+
+      - name: book_date
+
+      - name: posting_time
+
+      - name: erp_cost_center
+
+      - name: erp_inter_company
+
+      - name: erp_country
+
+      - name: erp_customer_segment
+
+      - name: erp_permanent_establishment
+
+      - name: erp_product
+
+      - name: erp_shortcut_dimension_7
+
+      - name: erp_shortcut_dimension_8
+
+      - name: ledger_erp_mapping_id
+
+      - name: erp_description
+
+      - name: erp_amount
+
+      - name: erp_amount_lcy
+
+      - name: erp_posting_date
+
+      - name: erp_document_date
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

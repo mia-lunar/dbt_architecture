@@ -61,6 +61,16 @@ models:
 
       - name: reason
 
+      - name: payment_long_receiver_message
+
+      - name: payment_sender_postal_address_name
+
+      - name: payment_sender_postal_address_street_name
+
+      - name: payment_sender_postal_address_unstructured
+
+      - name: payment_details
+
       - name: _sequence
 
       - name: _timestamp

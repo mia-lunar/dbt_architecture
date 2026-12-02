@@ -1,0 +1,66 @@
+version: 2
+
+models:
+  - name: e_banking_services_transfer_rejectedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: payload_id
+
+      - name: transfer_type
+
+      - name: external_transfer_id
+
+      - name: organization_id
+
+      - name: sender_account_id
+
+      - name: sender_account_number
+
+      - name: receiver_account_number
+
+      - name: sender_message
+
+      - name: short_receiver_message
+
+      - name: long_receiver_message
+
+      - name: amount_value
+
+      - name: amount_currency
+
+      - name: violations
+
+      - name: violation_reasons
+
+      - name: receiver_bankgiro_number
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

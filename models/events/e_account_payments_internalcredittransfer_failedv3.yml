@@ -71,6 +71,12 @@ models:
 
       - name: denied_by_screening_reason_code
 
+      - name: payment_long_receiver_message
+
+      - name: payment_details
+
+      - name: denied_by_screening_reason_args
+
       - name: _sequence
 
       - name: _timestamp

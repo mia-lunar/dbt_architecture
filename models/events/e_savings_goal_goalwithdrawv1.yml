@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: e_savings_goal_goalwithdrawv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: payload_id
+
+      - name: created
+
+      - name: updated
+
+      - name: user_id
+
+      - name: goal_id
+
+      - name: amount_currency
+
+      - name: amount_amount
+
+      - name: type
+
+      - name: account_account_id
+
+      - name: account_account_type
+
+      - name: goal_balance_after_currency
+
+      - name: goal_balance_after_amount
+
+      - name: account_goal_balance_after_currency
+
+      - name: account_goal_balance_after_amount
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

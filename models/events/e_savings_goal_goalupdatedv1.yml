@@ -1,0 +1,70 @@
+version: 2
+
+models:
+  - name: e_savings_goal_goalupdatedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: type
+
+      - name: goal_id
+
+      - name: goal_template_id
+
+      - name: goal_template_internal_name
+
+      - name: goal_user_id
+
+      - name: goal_title
+
+      - name: goal_target_currency
+
+      - name: goal_target_amount
+
+      - name: goal_created
+
+      - name: goal_updated
+
+      - name: goal_deleted
+
+      - name: goal_achieved
+
+      - name: goal_cashed_out
+
+      - name: goal_read_only
+
+      - name: goal_balance_currency
+
+      - name: goal_balance_amount
+
+      - name: goal_fields
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

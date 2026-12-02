@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: e_onboarding_events_organisation_onboarding_organisationonboardingrejectevent
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: organisationparty_organisationpartyid
+
+      - name: organisationparty_identityid
+
+      - name: organisationparty_role
+
+      - name: organisationid
+
+      - name: countrycode
+
+      - name: initiationtype
+
+      - name: rejectedby
+
+      - name: message
+
+      - name: reason
+
+      - name: internalreason
+
+      - name: internalmessage
+
+      - name: flowid
+
+      - name: flowtype
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

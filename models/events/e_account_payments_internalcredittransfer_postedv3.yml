@@ -79,6 +79,10 @@ models:
 
       - name: receiver_posting_time
 
+      - name: payment_long_receiver_message
+
+      - name: payment_details
+
       - name: _sequence
 
       - name: _timestamp

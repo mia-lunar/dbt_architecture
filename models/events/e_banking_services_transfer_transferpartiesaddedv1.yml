@@ -1,0 +1,112 @@
+version: 2
+
+models:
+  - name: e_banking_services_transfer_transferpartiesaddedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: sender_private_person_first_name
+
+      - name: sender_private_person_middle_names
+
+      - name: sender_private_person_last_name
+
+      - name: sender_private_person_date_of_birth
+
+      - name: sender_private_person_address_country
+
+      - name: sender_private_person_address_lines
+
+      - name: sender_private_person_address_city
+
+      - name: sender_private_person_address_postal_code
+
+      - name: sender_private_person_address_state_or_province
+
+      - name: sender_private_person_account_number
+
+      - name: sender_business_name
+
+      - name: sender_business_registration_number
+
+      - name: sender_business_address_country
+
+      - name: sender_business_address_lines
+
+      - name: sender_business_address_city
+
+      - name: sender_business_address_postal_code
+
+      - name: sender_business_address_state_or_province
+
+      - name: sender_business_registration_date
+
+      - name: sender_business_account_number
+
+      - name: receiver_private_person_first_name
+
+      - name: receiver_private_person_middle_names
+
+      - name: receiver_private_person_last_name
+
+      - name: receiver_private_person_date_of_birth
+
+      - name: receiver_private_person_address_country
+
+      - name: receiver_private_person_address_lines
+
+      - name: receiver_private_person_address_city
+
+      - name: receiver_private_person_address_postal_code
+
+      - name: receiver_private_person_address_state_or_province
+
+      - name: receiver_private_person_account_number
+
+      - name: receiver_business_name
+
+      - name: receiver_business_registration_number
+
+      - name: receiver_business_address_country
+
+      - name: receiver_business_address_lines
+
+      - name: receiver_business_address_city
+
+      - name: receiver_business_address_postal_code
+
+      - name: receiver_business_address_state_or_province
+
+      - name: receiver_business_registration_date
+
+      - name: receiver_business_account_number
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

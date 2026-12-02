@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: e_ledger_bookkeeping_posted_transaction_notbookedv2
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: journal_id
+
+      - name: posting_id
+
+      - name: source_id
+
+      - name: source_entity_type
+
+      - name: origin_domain
+
+      - name: ledger_erp_mapping_id
+
+      - name: posting_amount
+
+      - name: posting_amount_lcy
+
+      - name: posting_currency
+
+      - name: direction
+
+      - name: book_date
+
+      - name: posting_time
+
+      - name: erp_account_number
+
+      - name: reason
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

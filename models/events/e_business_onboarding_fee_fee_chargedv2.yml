@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: e_business_onboarding_fee_fee_chargedv2
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: account_owner_id
+
+      - name: account_id
+
+      - name: amount
+
+      - name: currency
+
+      - name: fee_type
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

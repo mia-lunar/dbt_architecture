@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: e_case_management_case_createdv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: case_id
+
+      - name: case_type
+
+      - name: definition_id
+
+      - name: definition_version
+
+      - name: subject_id
+
+      - name: subject_subject_type
+
+      - name: origin_domain
+
+      - name: origin_entity_type
+
+      - name: origin_entity_id
+
+      - name: actor_id
+
+      - name: actor_type
+
+      - name: request_id
+
+      - name: event_time
+
+      - name: event_sequence
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

@@ -1,0 +1,56 @@
+version: 2
+
+models:
+  - name: e_domestic_payments_bill_management_billpaymentcreatedv1
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: bill_id
+
+      - name: bill_type
+
+      - name: owner_id
+
+      - name: owner_type
+
+      - name: actor_id
+
+      - name: payment_id
+
+      - name: transaction_id
+
+      - name: challenge_id
+
+      - name: country_code
+
+      - name: created_at
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

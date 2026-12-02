@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: e_fcp_due_diligence_fcp_case_cancelledv2
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: subject_id
+
+      - name: subject_subject_type
+
+      - name: case_type
+
+      - name: flow_id
+
+      - name: reason
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

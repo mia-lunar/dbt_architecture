@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: e_business_team_invitation_invitationrejected
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: reason
+
+      - name: rejectedby_id
+
+      - name: rejectedby_type
+
+      - name: rejectedby_email
+
+      - name: membertype
+
+      - name: organisationpartyid
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

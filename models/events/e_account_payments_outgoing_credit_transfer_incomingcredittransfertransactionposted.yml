@@ -1,0 +1,80 @@
+version: 2
+
+models:
+  - name: e_account_payments_outgoing_credit_transfer_incomingcredittransfertransactionposted
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: paymentid
+
+      - name: initiatingactor_actorid
+
+      - name: initiatingactor_actortype
+
+      - name: initiatingactor_description
+
+      - name: amount
+
+      - name: currency
+
+      - name: receiveraccountid
+
+      - name: receiveraccountownerid
+
+      - name: receivertitle
+
+      - name: longdescription
+
+      - name: paymentorigin
+
+      - name: paymentoriginid
+
+      - name: receivertransactionid
+
+      - name: transfertype
+
+      - name: immediate
+
+      - name: paymentdate
+
+      - name: internalsenderinfo_senderaccountid
+
+      - name: internalsenderinfo_senderaccountcountrycode
+
+      - name: internalsenderinfo_senderaccountowneruserid
+
+      - name: internalsenderinfo_sendertransactionid
+
+      - name: internalsenderinfo_paymentorigin
+
+      - name: internalsenderinfo_paymentoriginid
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: e_online_payments_kyc_process_kycstateupdated
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: kycprocessid
+
+      - name: state_processstartedtime
+
+      - name: state_submittedtime
+
+      - name: state_paylikeapplicationcreatedtime
+
+      - name: state_paylikeapplicationupdatedtime
+
+      - name: state_externalapplicationstate
+
+      - name: state_alertstate_cancapture
+
+      - name: state_alertstate_canauthorize
+
+      - name: state_alertstate_alert
+
+      - name: state_actionrequiredstate_web
+
+      - name: state_actionrequiredstate_manual
+
+      - name: state_actionrequiredstate_changesrequested
+
+      - name: state_userkeystate
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

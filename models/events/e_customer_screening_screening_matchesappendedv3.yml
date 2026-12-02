@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: e_customer_screening_screening_matchesappendedv3
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: subject_id
+
+      - name: subject_relation_type
+
+      - name: subject_relation_id
+
+      - name: list_matches
+
+      - name: match_types
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

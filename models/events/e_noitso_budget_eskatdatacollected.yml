@@ -1,0 +1,86 @@
+version: 2
+
+models:
+  - name: e_noitso_budget_eskatdatacollected
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: userid
+
+      - name: referenceid
+
+      - name: derivedeskat_annualcalculatedtax
+
+      - name: derivedeskat_assets
+
+      - name: derivedeskat_coincidingsalaryslipregistrationscount
+
+      - name: derivedeskat_debt
+
+      - name: derivedeskat_debtfactor
+
+      - name: derivedeskat_employers
+
+      - name: derivedeskat_errorwarntax
+
+      - name: derivedeskat_fortune
+
+      - name: derivedeskat_grosspaysalaryslip
+
+      - name: derivedeskat_hascoincidingsalaryslipregistrations
+
+      - name: derivedeskat_hascoincidingsalaryslipregistrationsexceedingthreshold
+
+      - name: derivedeskat_hasnotaxreport
+
+      - name: derivedeskat_haspermanentjob
+
+      - name: derivedeskat_haspropertyownership
+
+      - name: derivedeskat_hasimprobersalaryslipregistrationdate
+
+      - name: derivedeskat_hasnosalaryslips
+
+      - name: derivedeskat_isonsocialwellfare
+
+      - name: derivedeskat_lastyearincome
+
+      - name: derivedeskat_personalincome
+
+      - name: derivedeskat_projectedgrossmonthlyincome
+
+      - name: derivedeskat_projectedsalarychangepct
+
+      - name: derivedeskat_projectedsalaryincreasepct
+
+      - name: derivedeskat_unsettledtax
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day

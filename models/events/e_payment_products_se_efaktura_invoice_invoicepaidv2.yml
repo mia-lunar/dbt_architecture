@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: e_payment_products_se_efaktura_invoice_invoicepaidv2
+    columns:
+      - name: id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+
+      - name: _entitytype
+
+      - name: _eventname
+
+      - name: invoice_receiver_id
+
+      - name: receiver_type
+
+      - name: invoice_id
+
+      - name: approved_by_actor_id
+
+      - name: approved_by_actor_type
+
+      - name: transfer_id
+
+      - name: currency
+
+      - name: invoice_payment_amount
+
+      - name: account_id
+
+      - name: invoice_original_amount
+
+      - name: ocr
+
+      - name: receiver_bg_number
+
+      - name: giro_number
+
+      - name: _sequence
+
+      - name: _timestamp
+
+      - name: most_recent_sequence
+
+      - name: row_number
+
+      - name: happened_at
+
+      - name: event_day
