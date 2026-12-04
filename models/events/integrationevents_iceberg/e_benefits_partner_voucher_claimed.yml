@@ -37,9 +37,9 @@ models:
       - name: _eventname
         description: |
           {{ doc('_eventname') }}
-      - name: relation_id
+      - name: user_relation_id
         description: |
-          {{ doc('relation_id') }}
+          {{ doc('user_relation_id') }}
       - name: voucher_id
       - name: type
       - name: code

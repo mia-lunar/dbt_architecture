@@ -153,10 +153,6 @@ ID of the posting. In the events of that entity this is the primary key, the sam
 ID of the private party. In the events of that entity this is the primary key, the same value as _entityid. This is also a user_relation_id. An identity can have one or more private_party_ids. This id indicates that the identity has a private relation with Lunar.
 {% enddocs %}
 
-{% docs relation_id %}
-ID of the relation. In the events of that entity this is the primary key, the same value as _entityid.
-{% enddocs %}
-
 {% docs subscription_id %}
 ID of the subscription. In the events of that entity this is the primary key, the same value as _entityid.
 {% enddocs %}

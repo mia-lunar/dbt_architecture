@@ -18,10 +18,10 @@ select
     -- {{ clean_string('taskid') }} as task_id,  -- hashed out: derived from _entityid (see task_id above)
     {{ clean_string('label') }} as label,
     {{ clean_string('tasktype') }} as task_type,
-    {{ clean_string('relationtype') }} as relation_type,
+    {{ clean_string('relationtype') }} as subject_relation_type,
     {{ clean_string('sortingkey') }} as sorting_key,
     {{ clean_string('countrycode') }} as country_code,
-    {{ clean_string('relationid') }} as relation_id,
+    {{ clean_string('relationid') }} as subject_relation_id,
     tags as tags,  -- array
     _sequence,
     _timestamp,

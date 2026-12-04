@@ -22,8 +22,7 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: relation_id
-        description: |
-          {{ doc('relation_id') }}
+        description: "ID of the relation. Same value as _entityid."
         data_tests:
           - not_null
           - unique:

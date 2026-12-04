@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('relation_id') }} as relation_id,
+    {{ clean_string('relation_id') }} as user_relation_id,
     {{ clean_string('voucher_id') }} as voucher_id,
     {{ clean_string('"type"') }} as "type",
     {{ clean_string('code') }} as code,

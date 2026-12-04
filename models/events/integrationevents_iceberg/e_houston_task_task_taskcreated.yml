@@ -39,12 +39,12 @@ models:
           {{ doc('_eventname') }}
       - name: label
       - name: task_type
-      - name: relation_type
+      - name: subject_relation_type
+        description: "Relation type of the task (other, privateparty, unknown, organisationparty, private, organisation)."
       - name: sorting_key
       - name: country_code
-      - name: relation_id
-        description: |
-          {{ doc('relation_id') }}
+      - name: subject_relation_id
+        description: "ID of the relation the type"
       - name: tags
       - name: _sequence
         description: |
