@@ -5,7 +5,10 @@ sources:
     schema: integrationevents_iceberg
     database: awsdatacatalog
     tables:
+      - name: account_management_accountv2_accessadded
       - name: account_management_accountv2_accessremoved
+      - name: account_management_accountv2_accountclosed
+      - name: account_management_accountv2_accountcreated
       - name: account_management_accountv2_accountownershipupdated
       - name: account_payments_front_domestic_credit_transfer_openbankingpaymentapproved
       - name: account_payments_front_payment_openbankingpaymentapproved
@@ -117,6 +120,8 @@ sources:
       - name: case_management_case_putonholdv1
       - name: case_management_case_resumedv1
       - name: case_management_case_startedv1
+      - name: company_company_companyaddressupdated
+      - name: company_company_companycreated
       - name: company_company_companynameupdated
       - name: company_company_companyowneradded
       - name: company_company_companyownerremoved

@@ -38,6 +38,13 @@ models:
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('e_company_company_companycreated')
+                field: company_id
+              config:
+                where: row_number = 1 and most_recent_sequence
+                severity: warn
 
       - name: _domain
         description: |
