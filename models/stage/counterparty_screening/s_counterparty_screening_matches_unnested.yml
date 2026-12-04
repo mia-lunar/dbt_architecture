@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: s_counterparty_screening_matches_unnested
+    description: |
+      Matches registered on a counterparty screening, one row per screening and match (grain id = screening_id and match_id). Built from the latest MatchesRegisteredV2 event of each screening (row_number = 1 and most_recent_sequence), with its matches array unnested into rows. A screening whose latest event has an empty matches list has no rows. Join to s_counterparty_screening on screening_id.
+
+    columns:
+      - name: id
+        description: "Surrogate key of screening_id and match_id. Grain of the model: one row per match of one screening."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: screening_id
+        description: "ID of the screening. Same value as _entityid."
+        data_tests:
+          - not_null
+
+      - name: match_id
+        description: "ID of the match on the screening."
+        data_tests:
+          - not_null
+
+      - name: list_profile_key
+        description: "Key of the list profile the match was found on."
+
+      - name: list_profile_id
+        description: "ID of the list profile the match was found on."
+
+      - name: list_id
+        description: "ID of the list the match was found on."
+
+      - name: client_id
+        description: "Client ID of the match."
+
+      - name: matches_registered_at
+        description: "Time the matches were last registered on the screening, in Europe/Copenhagen time. From the latest MatchesRegisteredV2. Same for all matches of a screening."
