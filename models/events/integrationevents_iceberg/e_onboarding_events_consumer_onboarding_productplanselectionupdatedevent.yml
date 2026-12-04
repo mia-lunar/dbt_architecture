@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: e_onboarding_events_consumer_onboarding_productplanselectionupdatedevent
+    description: |
+      One row per product plan selection update on a consumer onboarding (ProductPlanSelectionUpdated). Deprecated by the producer, since Horizon now handles this; kept for history.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the consumer onboarding). Same value as consumer_onboarding_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: consumer_onboarding_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+        description: "ID of the consumer onboarding. Same value as _entityid."
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+
+      - name: country_code
+        description: "Country of the onboarding: DK, SE or NO."
+
+      - name: selected_product_plan_identifier
+        description: "Product plan the user selected."
+
+      - name: default_selected_product_plan_identifier
+        description: "Default product plan for the user before the selection."
+
+      - name: promo_code
+        description: "Promo code entered with the product plan selection."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

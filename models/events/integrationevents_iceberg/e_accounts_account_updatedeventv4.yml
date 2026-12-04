@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: e_accounts_account_updatedeventv4
+    description: |
+      Account snapshot, published on each account update (UpdatedEventV4): owners, currency, state, ledger system and ledger system account type. Fields can be empty if they were not set when the snapshot was published. Account views need events from both accounts-service and account-management-service.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-nimbus @lunarway/squad-hyperion"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the account). Same value as account_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: owners
+        description: "Owners of the account, as a list. Each owner has an owner id and an owner type: private party, organisation or legacy user. Owner ids are internal IDs."
+
+      - name: currency
+        description: "Currency of the account, ISO 4217 (e.g. DKK, SEK or NOK)."
+
+      - name: state
+        description: "State of the account: pending activation, active, pending closure or closed."
+
+      - name: ledger_system
+        description: "Ledger system that holds the account: BEC or Vault."
+
+      - name: ledger_system_account_type
+        description: "Account type in the ledger system (LedgerSystemAccountType), e.g. payment account, savings account or system account."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

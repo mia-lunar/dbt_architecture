@@ -1,0 +1,88 @@
+version: 2
+
+models:
+  - name: e_identity_identity_identityaddressesupdated
+    description: |
+      Emitted when the addresses of an identity are updated (IdentityAddressesUpdated). The event carries the addresses as a list.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the identity). Same value as identity_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('s_identity_registry')
+                field: identity_id
+              config:
+                severity: warn
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: addresses
+        description: "List of addresses (array, not unnested). Each address has address_id, address_type (residential or mailing), address_state, co_address (optional), street_name, street_number (optional), floor (optional), place_name (optional), postal_code, city and country_code (ISO 3166-1 alpha-2)."
+        config:
+          meta:
+            pii: true
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

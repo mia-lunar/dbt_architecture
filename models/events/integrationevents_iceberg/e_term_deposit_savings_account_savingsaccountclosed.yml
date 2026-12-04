@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: e_term_deposit_savings_account_savingsaccountclosed
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: savings_account_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+      - name: payload_id
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+      - name: bank_account_id
+      - name: early_exit_fee
+      - name: close_reason
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+      - name: event_day

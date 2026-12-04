@@ -1,0 +1,80 @@
+version: 2
+
+models:
+  - name: e_credit_engine_credit_worthiness_loanapplicationrejected
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: credit_worthiness_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+      - name: application_id
+        description: |
+          {{ doc('application_id') }}
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+      - name: cause
+      - name: is_elevated
+      - name: credit_score
+      - name: no_go_address
+      - name: no_go_age
+      - name: no_go_bankrupt
+      - name: no_go_death
+      - name: no_go_debt_factor
+      - name: no_go_disposable
+      - name: no_go_in_rki
+      - name: no_go_previous_loss_or_provision
+      - name: no_go_public_debt
+      - name: no_go_risk_class
+      - name: no_go_unauthorized_or_under_guardianship
+      - name: no_go_credit_override
+      - name: no_go_eos_citizenship
+      - name: no_go_warning_rejection
+      - name: no_go_fortune
+      - name: timestamp
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+      - name: event_day

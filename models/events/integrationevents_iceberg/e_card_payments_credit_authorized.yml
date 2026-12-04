@@ -1,0 +1,85 @@
+version: 2
+
+models:
+  - name: e_card_payments_credit_authorized
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: credit_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+      - name: card_id
+        description: |
+          {{ doc('card_id') }}
+      - name: card_scheme
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+      - name: issuer_processor
+      - name: merchant_id
+      - name: merchant_name
+      - name: merchant_city
+      - name: merchant_country
+      - name: merchant_categorycode
+      - name: acquirer_bin
+      - name: business_application_identifier
+      - name: posting_id
+        description: |
+          {{ doc('posting_id') }}
+      - name: credit_type
+      - name: authorization_time
+      - name: authorizedamount_value
+      - name: authorizedamount_currency
+      - name: transactionamount_value
+      - name: transactionamount_currency
+      - name: conversion_rate
+      - name: estimatedfees_value
+      - name: estimatedfees_currency
+      - name: scheme_reference
+      - name: entrymode_panmode
+      - name: entrymode_pinmode
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+      - name: event_day

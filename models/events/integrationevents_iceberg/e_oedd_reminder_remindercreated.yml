@@ -1,0 +1,89 @@
+version: 2
+
+models:
+  - name: e_oedd_reminder_remindercreated
+    description: |
+      One row per reminder created (ReminderCreated), linked to its information retriever. The type is the reminder step, e.g. First reminder or Day 14 reminder.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the reminder). Same value as reminder_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: reminder_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+        description: "ID of the reminder. Same value as _entityid."
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: payload_id
+        description: "ID of the reminder, as sent in the payload. Same value as _entityid."
+
+      - name: type
+        description: "Reminder step, e.g. First reminder, Day 14 reminder, Day 28 reminder, Day 42 reminder or Day 56 reminder."
+
+      - name: information_retriever_id
+        description: "ID of the information retriever (the information request) the audit belongs to."
+
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+          ID of the user the review is about. Internal ID, not personal data.
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

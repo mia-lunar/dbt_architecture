@@ -1,0 +1,95 @@
+version: 2
+
+models:
+  - name: e_subscription_invoice_invoicepaid
+    description: |
+      One row per paid invoice (InvoicePaid), with the invoice lines, total, currency and the payment transaction. The producer also publishes InvoicePaidV3, which adds account_id.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-horizon"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the invoice). Same value as invoice_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: invoice_id
+        description: |
+          {{ doc('invoice_id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: subscription_id
+        description: |
+          {{ doc('subscription_id') }}
+          ID of the subscription the invoice belongs to.
+
+      - name: transaction_id
+        description: |
+          {{ doc('transaction_id') }}
+          ID of the payment transaction that paid the invoice.
+
+      - name: invoice_lines
+        description: "Invoice lines as a list: product id, price, discount percentage and amount, and charge category (empty for standard charges)."
+
+      - name: total_price
+        description: "Total amount of the invoice, as a decimal string."
+
+      - name: currency
+        description: "Currency of the invoice, e.g. DKK, NOK or SEK."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

@@ -1,0 +1,116 @@
+version: 2
+
+models:
+  - name: e_onboarding_journey_application_rejectedv2
+    description: |
+      The application was rejected, either before or after submission. Use the submission history and the structured fields to classify the outcome.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about. Same value as application_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: application_id
+        description: |
+          {{ doc('application_id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: application_subject_id
+        description: "ID of the subject the application is for (an organisation, identity or user relation)."
+
+      - name: application_subject_type
+        description: "Type of the subject: organisation, identity or user relation."
+
+      - name: application_application_type_type
+        description: "Kind of application, for example business, private or bank certificate. Filter to business for Business Onboarding V3 reporting."
+
+      - name: application_application_type_country_code
+        description: "Country code of the application type."
+
+      - name: application_case_id
+        description: "FCP due-diligence case ID from the current application state. May be empty on early events."
+
+      - name: application_entry_channel
+        description: "Client platform recorded from X-Os when the application started: web, ios or android. Missing or unrecognised values are unspecified."
+
+      - name: actor_id
+        description: "ID of the actor who made the decision or triggered the event."
+
+      - name: actor_type
+        description: "Type of the actor: employee, system or user relation."
+
+      - name: reason
+        description: "Legacy reason identifier. The current producer sets it to the code."
+
+      - name: message
+        description: "Free-text explanation of the rejection, marked for PII redaction. Do not use it as a grouping key."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: code
+        description: "Specific lowercase snake_case cause from an OJS check or FCP cancellation."
+
+      - name: category
+        description: "Broader lowercase snake_case outcome group, such as auto_rejected or abandoned."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

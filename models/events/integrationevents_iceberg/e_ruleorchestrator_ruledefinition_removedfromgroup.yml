@@ -1,0 +1,88 @@
+version: 2
+
+models:
+  - name: e_ruleorchestrator_ruledefinition_removedfromgroup
+    description: |
+      One row per rule definition removed from a rule definition group (RemovedFromGroup), with the Houston user, the reason and the group.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the rule definition). Same value as ruledefinition_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: ruledefinition_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+        description: "ID of the rule definition. Same value as _entityid."
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+      - name: group_id
+        description: |
+          {{ doc('group_id') }}
+          ID of the rule definition group the rule definition was added to or removed from.
+
+      - name: reason
+        description: "Free-text reason for the change, written by the user who made it."
+
+      - name: actor
+        description: "Email of the Houston user who added or removed the rule definition from the group."
+        config:
+          meta:
+            pii: true
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

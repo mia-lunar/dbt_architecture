@@ -1,0 +1,153 @@
+version: 2
+
+models:
+  - name: e_customer_screening_list_match_detailsadded
+    description: |
+      Profile details from the screening list were added to a list match.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about. Same value as the entity id column.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: list_match_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+        description: "ID of the list match. Same value as _entityid."
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: list_category
+        description: "Category of the screening list."
+
+      - name: rank_score
+        description: "Rank score of the match (string)."
+
+      - name: rank_string
+        description: "Rank of the match as a string."
+
+      - name: category
+        description: "Category of the matched profile."
+
+      - name: category_description
+        description: "Description of the matched profile's category."
+
+      - name: source_lists
+        description: "Array of source lists the profile appears on."
+
+      - name: names_first_name
+        description: "First name on the matched list profile."
+        config:
+          meta:
+            pii: true
+
+      - name: names_last_name
+        description: "Last name on the matched list profile."
+        config:
+          meta:
+            pii: true
+
+      - name: names_aliases
+        description: "Array of aliases on the matched profile; each has type and name."
+        config:
+          meta:
+            pii: true
+
+      - name: date_of_births
+        description: "Array of dates of birth on the matched profile."
+        config:
+          meta:
+            pii: true
+
+      - name: generated_date_of_birth
+        description: "Generated date of birth on the matched profile."
+        config:
+          meta:
+            pii: true
+
+      - name: place_of_birth
+        description: "Place of birth on the matched profile."
+        config:
+          meta:
+            pii: true
+
+      - name: further_information
+        description: "Further information on the matched profile."
+
+      - name: locations
+        description: "Array of locations on the matched profile; each has country, city, state."
+
+      - name: citizenships
+        description: "Array of citizenships on the matched profile."
+        config:
+          meta:
+            pii: true
+
+      - name: companies
+        description: "Array of related companies; each has list_profile_key, name, category."
+
+      - name: links
+        description: "Array of linked profiles; each has uid, list_profile_key, name, category."
+
+      - name: external_sources
+        description: "Array of external sources for the matched profile."
+
+      - name: identifications
+        description: "Array of identifications; each has number, location, type."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

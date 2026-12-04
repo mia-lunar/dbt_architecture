@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: e_onboarding_events_organisation_onboarding_onboardingfilestouploadevent
+    description: |
+      One row per set of files an applicant has to upload during organisation onboarding (OnboardingFilesToUpload).
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the organisation onboarding). Same value as organisation_onboarding_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: organisation_onboarding_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+        description: "ID of the organisation onboarding. Same value as _entityid."
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+
+      - name: country_code
+        description: "Country of the onboarding: DK, SE or NO."
+
+      - name: flow_id
+        description: "ID of the onboarding flow."
+
+      - name: flow_type
+        description: "Type of the onboarding flow."
+
+      - name: files_to_upload
+        description: "Files the applicant has to upload, as a list: internal filename, category, skippable, optional and minimum required count."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}
