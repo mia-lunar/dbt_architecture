@@ -55,11 +55,15 @@ models:
           {{ doc('user_relation_id') }}
           ID of the user relation of the consumer. Internal ID, not personal data.
 
-      - name: privateparty_privatepartyid
-        description: "ID of the private party. Empty for DKLB users, who are of the type personal."
+      - name: private_party_id
+        description: |
+          {{ doc('private_party_id') }}
+          Empty for DKLB users, who are of the type personal.
 
-      - name: privateparty_identityid
-        description: "ID of the identity of the private party. Internal ID, not personal data."
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Identity of the private party. Internal ID, not personal data.
 
       - name: country_code
         description: "Country of the onboarding: DK, SE or NO."

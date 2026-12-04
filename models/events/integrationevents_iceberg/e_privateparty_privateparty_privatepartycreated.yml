@@ -30,13 +30,21 @@ models:
               config:
                 where: row_number = 1 and most_recent_sequence
 
-      - name: privateparty_id
+      - name: private_party_id
+        description: |
+          {{ doc('private_party_id') }}
         data_tests:
           - not_null
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
-        description: "ID of the privateparty. Same value as _entityid."
+          - relationships:
+              arguments:
+                to: ref('e_userrelation_userrelation_userrelationcreatedv3')
+                field: user_relation_id
+              config:
+                severity: warn
+        
 
       - name: _domain
         description: |
@@ -49,9 +57,6 @@ models:
       - name: _eventname
         description: |
           {{ doc('_eventname') }}
-
-      - name: private_party_id
-        description: "ID of the private party."
 
       - name: identity_id
         description: |

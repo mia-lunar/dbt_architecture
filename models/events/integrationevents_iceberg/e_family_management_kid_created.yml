@@ -38,6 +38,8 @@ models:
         description: |
           {{ doc('_eventname') }}
       - name: private_party_id
+        description: |
+          {{ doc('private_party_id') }}
       - name: identity_id
         description: |
           {{ doc('identity_id') }}

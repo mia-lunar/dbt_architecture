@@ -16,8 +16,8 @@ select
     _entitytype,
     _eventname,
     {{ clean_string('userrelationid') }} as user_relation_id,
-    {{ clean_string('privateparty.PrivatePartyId') }} as privateparty_privatepartyid,
-    {{ clean_string('privateparty.IdentityId') }} as privateparty_identityid,
+    {{ clean_string('privateparty.PrivatePartyId') }} as private_party_id,
+    {{ clean_string('privateparty.IdentityId') }} as identity_id,
     {{ clean_string('countrycode') }} as country_code,
     screens as screens,  -- array
     {{ clean_string('initiationtype') }} as initiation_type,

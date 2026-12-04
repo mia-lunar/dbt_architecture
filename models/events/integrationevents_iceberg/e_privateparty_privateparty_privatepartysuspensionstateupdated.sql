@@ -11,11 +11,11 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
-    _entityid as privateparty_id,
+    _entityid as private_party_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('privatepartyid') }} as private_party_id,
+    -- {{ clean_string('privatepartyid') }} as private_party_id,  -- hashed out: derived from _entityid (see private_party_id above)
     suspensions as suspensions,  -- array
     issuspended as is_suspended,
     _sequence,

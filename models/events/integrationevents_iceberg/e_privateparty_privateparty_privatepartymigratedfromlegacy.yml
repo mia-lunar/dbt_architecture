@@ -30,13 +30,14 @@ models:
               config:
                 where: row_number = 1 and most_recent_sequence
 
-      - name: privateparty_id
+      - name: private_party_id
         data_tests:
           - not_null
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
-        description: "ID of the privateparty. Same value as _entityid."
+        description: |
+          {{ doc('private_party_id') }}
 
       - name: _domain
         description: |
@@ -49,9 +50,6 @@ models:
       - name: _eventname
         description: |
           {{ doc('_eventname') }}
-
-      - name: private_party_id
-        description: "ID of the private party."
 
       - name: _sequence
         description: |

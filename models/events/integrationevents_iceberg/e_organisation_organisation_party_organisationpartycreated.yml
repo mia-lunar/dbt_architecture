@@ -38,6 +38,12 @@ models:
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('e_userrelation_userrelation_userrelationcreatedv3')
+                field: user_relation_id
+              config:
+                severity: warn
 
       - name: _domain
         description: |

@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userrelationid') }} as user_relation_id,
+    -- {{ clean_string('userrelationid') }} as user_relation_id,
     {{ clean_string('identityid') }} as identity_id,
     {{ clean_string('userrelationtype."Type"') }} as userrelationtype_type,
     {{ clean_string('userrelationtype.CountryCode') }} as userrelationtype_countrycode,
