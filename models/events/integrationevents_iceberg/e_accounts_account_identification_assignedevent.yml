@@ -33,6 +33,13 @@ models:
       - name: account_id
         description: |
           {{ doc('account_id') }}
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('e_accounts_account_createdevent')
+                field: account_id
+              config:
+                severity: warn
       - name: account_identification_id
         description: |
           {{ doc('account_identification_id') }}

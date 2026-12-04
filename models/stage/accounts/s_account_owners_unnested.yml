@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: s_account_owners_unnested
+    description: |
+      Current owners of an account, one row per account and owner. Built from the latest UpdatedEventV4 event of each account (row_number = 1 and most_recent_sequence), with its owners array unnested into rows. An account whose latest event has an empty list of owners has no rows. Accounts with no update event are not listed. Join to s_account on account_id.
+
+    columns:
+      - name: id
+        description: "Surrogate key of account_id and owner_id. Grain of the model: one row per owner of one account."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+        data_tests:
+          - not_null
+          - unique:
+             config:
+                severity: warn
+
+      - name: owner_id
+        description: "ID of the owner of the account. An internal ID of a private party, an organisation or a legacy user, depending on owner_type."
+        data_tests:
+          - not_null
+
+      - name: owner_type
+        description: "Type of the owner: private party, organisation or legacy user (e.g. OWNER_TYPE_ORGANISATION)."
+
+      - name: owners_updated_at
+        description: "Time the account's owners were last updated, in Europe/Copenhagen time. From the latest UpdatedEventV4. Same for all owners of an account."

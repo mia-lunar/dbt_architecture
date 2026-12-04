@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: s_account
+    description: |
+      Current state of an account, one row per account (grain account_id). The accounts are taken from CreatedEvent, so this model assumes CreatedEvent holds every account_id. A relationship test from UpdatedEventV4 to CreatedEvent checks the assumption. A created account is not necessarily in the ledger system yet; it is pending activation until the ledger system has processed it. Currency, state and ledger system are the latest values from UpdatedEventV4 (row_number = 1 and most_recent_sequence). Accounts with no UpdatedEventV4 get null for them. Owners are a list and belong in s_account_owners_unnested.
+
+    columns:
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: origin_country_code
+        description: "Country the account belongs to, ISO 3166-1 alpha-2 (DK, SE or NO). The account is subject to this country's jurisdiction."
+
+      - name: created_at
+        description: "Time the account was created, in Europe/Copenhagen time. From CreatedEvent."
+        data_tests:
+          - not_null
+
+      - name: currency
+        description: "Currency of the account, ISO 4217 (e.g. DKK, SEK or NOK)."
+
+      - name: state
+        description: "State of the account: pending activation, active, pending closure or closed."
+
+      - name: ledger_system
+        description: "Ledger system that holds the account: BEC or Vault."
+
+      - name: ledger_system_account_type
+        description: "Account type in the ledger system (LedgerSystemAccountType), e.g. payment account, savings account or system account."
+
+      - name: updated_at
+        description: "Time the account was last updated, in Europe/Copenhagen time. From the latest UpdatedEventV4. Null when the account has no update event."

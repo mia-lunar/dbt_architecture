@@ -50,6 +50,12 @@ models:
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('e_accounts_account_createdevent')
+                field: account_id
+              config:
+                severity: warn
 
       - name: owners
         description: "Owners of the account, as a list. Each owner has an owner id and an owner type: private party, organisation or legacy user. Owner ids are internal IDs."

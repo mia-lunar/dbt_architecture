@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: s_account_identification
+    description: |
+      Current state of an account identification, one row per account identification (grain account_identification_id). Built from the latest Identification AssignedEvent of each identification (row_number = 1 and most_recent_sequence). An account can have more than one identification. Join to s_account on account_id.
+
+    columns:
+      - name: account_identification_id
+        description: |
+          {{ doc('account_identification_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+        data_tests:
+          - not_null
+
+      - name: account_identification_domestic_account_number
+        description: "Domestic account number of the account identification."
+
+      - name: account_identification_bban
+        description: "BBAN (basic bank account number) of the account identification."
+
+      - name: account_identification_iban
+        description: "IBAN of the account identification."
+
+      - name: account_identification_clearing_country
+        description: "Clearing country of the account identification."
+
+      - name: assigned_at
+        description: "Time the account identification was last assigned, in Europe/Copenhagen time. From the latest Identification AssignedEvent."
+        data_tests:
+          - not_null
