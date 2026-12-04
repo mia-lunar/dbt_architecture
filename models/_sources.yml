@@ -269,7 +269,9 @@ sources:
       - name: houston_task_task_taskrejected
       - name: identity_identity_identityaddressesupdated
       - name: identity_identity_identitybirthdateupdated
+      - name: identity_identity_identitycreated
       - name: identity_identity_identitycreatedv2
+      - name: identity_identity_identitydeleted
       - name: identity_identity_identitydomesticidentifiersupdated
       - name: identity_identity_identitygenderupdated
       - name: identity_identity_identitystatusupdated
@@ -378,6 +380,8 @@ sources:
       - name: open_banking_account_accountconnectiondeletedv2
       - name: open_banking_openbanking_user_activity_openbankingnewconnectionv1
       - name: open_banking_openbanking_user_activity_openbankinguseractivityupdatedv1
+      - name: organisation_organisation_organisationcreated
+      - name: organisation_organisation_organisationcreatedv2
       - name: organisation_organisation_organisationestablisheddateset
       - name: organisation_organisation_organisationmigrated
       - name: organisation_organisation_organisationpartyadded
