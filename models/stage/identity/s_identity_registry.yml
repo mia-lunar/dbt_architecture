@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: s_identity_registry
+    description: |
+      Registry of every identity known to the identity service, one row per identity. Unions the identity ids from IdentityCreatedV2 and IdentityDeleted. IdentityCreated (v1) is deliberately excluded, so identities that exist only in v1 are not listed; this makes the gap in IdentityCreatedV2 visible. Use this as the entity list for stage models about identities.
+
+    columns:
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
