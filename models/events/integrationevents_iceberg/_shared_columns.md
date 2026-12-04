@@ -94,7 +94,7 @@ ID of the coin. In the events of that entity this is the primary key, the same v
 {% enddocs %}
 
 {% docs company_id %}
-ID of the company. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the company. In the events of that entity this is the primary key, the same value as _entityid. Maps to organisation_id
 {% enddocs %}
 
 {% docs enrollment_id %}
@@ -114,7 +114,7 @@ ID of the group. In the events of that entity this is the primary key, the same 
 {% enddocs %}
 
 {% docs identity_id %}
-ID of the identity in the identity service. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the identity in the identity service. In the events of that entity this is the primary key, the same value as _entityid. This id identifies a single person/individual. 
 {% enddocs %}
 
 {% docs invitation_id %}
@@ -134,11 +134,11 @@ ID of the onboarding. In the events of that entity this is the primary key, the 
 {% enddocs %}
 
 {% docs organisation_id %}
-ID of the organisation. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the organisation. In the events of that entity this is the primary key, the same value as _entityid. This identifies a single organisation.
 {% enddocs %}
 
 {% docs organisation_party_id %}
-ID of the organisation party. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the organisation party. In the events of that entity this is the primary key, the same value as _entityid. This is also a user_relation_id. An identity can have one or more organisation_party_ids. This id indicates that the identity has a business relation with Lunar.
 {% enddocs %}
 
 {% docs payment_id %}
@@ -147,6 +147,10 @@ ID of the payment. In the events of that entity this is the primary key, the sam
 
 {% docs posting_id %}
 ID of the posting. In the events of that entity this is the primary key, the same value as _entityid.
+{% enddocs %}
+
+{% docs private_party_id %}
+ID of the private party. In the events of that entity this is the primary key, the same value as _entityid. This is also a user_relation_id. An identity can have one or more private_party_ids. This id indicates that the identity has a private relation with Lunar.
 {% enddocs %}
 
 {% docs relation_id %}
@@ -166,10 +170,10 @@ ID of the transfer. In the events of that entity this is the primary key, the sa
 {% enddocs %}
 
 {% docs user_id %}
-ID of the user. Internal ID, not personal data. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the user. Internal ID, not personal data. In the events of that entity this is the primary key, the same value as _entityid. This maps to either the organisation_id or the user_relation_id
 {% enddocs %}
 
 {% docs user_relation_id %}
-ID of the user relation. In the events of that entity this is the primary key, the same value as _entityid.
+ID of the user relation. In the events of that entity this is the primary key, the same value as _entityid. This is an umbrella which holds all private_party_id and organisation_party_id. This id indicates that the identity has or has attempted to create a private or business relation with Lunar.
 {% enddocs %}
 
