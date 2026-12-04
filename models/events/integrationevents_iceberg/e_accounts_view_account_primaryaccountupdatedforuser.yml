@@ -38,6 +38,12 @@ models:
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('s_account_registry')
+                field: account_id
+              config:
+                severity: warn
 
       - name: _domain
         description: |

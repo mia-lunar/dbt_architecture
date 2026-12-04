@@ -36,7 +36,7 @@ models:
         data_tests:
           - relationships:
               arguments:
-                to: ref('e_accounts_account_createdevent')
+                to: ref('s_account_registry')
                 field: account_id
               config:
                 severity: warn
