@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
-    {{ clean_string('groupid') }} as groupid,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
+    {{ clean_string('groupid') }} as group_id,
     {{ clean_string('reason') }} as reason,
     {{ clean_string('actor') }} as actor,
     _sequence,

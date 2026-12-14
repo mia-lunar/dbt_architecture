@@ -1,0 +1,72 @@
+version: 2
+
+models:
+  - name: s_identity_addresses_unnested
+    description: |
+      Current addresses of an identity, one row per identity and address. Built from the latest IdentityAddressesUpdated event of each identity (row_number = 1 and most_recent_sequence), with its addresses array unnested into rows. An identity whose latest event has an empty list of addresses has no rows. Identities with no address event are not listed. Join to s_identity on identity_id.
+
+    columns:
+      - name: id
+        description: "Surrogate key of address_id and address_type. Grain of the model: one row per address of one type."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+        data_tests:
+          - not_null
+
+      - name: address_id
+        description: "ID of the address, unique per address. The producer intends it to be used when removing or updating the address."
+        data_tests:
+          - not_null
+
+      - name: address_type
+        description: "Type of the address: residential or mailing."
+
+      - name: address_state
+        description: "State of the address, as sent by the producer."
+
+      - name: co_address
+        description: "c/o address line. Optional, so it can be empty."
+        config:
+          meta:
+            pii: true
+
+      - name: street_number
+        description: "Street number of the address. Optional, so it can be empty."
+        config:
+          meta:
+            pii: true
+
+      - name: floor
+        description: "Floor of the address. Optional, so it can be empty."
+        config:
+          meta:
+            pii: true
+
+      - name: place_name
+        description: "Place name of the address. Optional, so it can be empty."
+        config:
+          meta:
+            pii: true
+
+      - name: postal_code
+        description: "Postal code of the address."
+        config:
+          meta:
+            pii: true
+
+      - name: city
+        description: "City of the address."
+        config:
+          meta:
+            pii: true
+
+      - name: country_code
+        description: "Country of the address, as an ISO 3166-1 alpha-2 country code."
+
+      - name: address_updated_at
+        description: "Time the identity's addresses were last updated, in Europe/Copenhagen time. Same for all addresses of an identity."

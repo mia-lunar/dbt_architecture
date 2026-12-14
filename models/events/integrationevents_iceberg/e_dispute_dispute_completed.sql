@@ -15,15 +15,15 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userid') }} as userid,
-    {{ clean_string('amlreportid') }} as amlreportid,
+    {{ clean_string('userid') }} as user_id,
+    {{ clean_string('amlreportid') }} as aml_report_id,
     types as types,  -- array
     modus as modus,  -- array
     {{ clean_string('counterpart') }} as counterpart,
-    transactionids as transactionids,  -- array
+    transactionids as transaction_ids, -- array
     {{ clean_string('assignee') }} as assignee,
-    {{ clean_string('fundssecuredinternally') }} as fundssecuredinternally,
-    {{ clean_string('fundssecuredexternally') }} as fundssecuredexternally,
+    {{ clean_string('fundssecuredinternally') }} as funds_secured_internally,
+    {{ clean_string('fundssecuredexternally') }} as funds_secured_externally,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

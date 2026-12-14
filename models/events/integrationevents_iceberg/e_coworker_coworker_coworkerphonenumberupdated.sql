@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('coworkerid') }} as coworkerid,
-    {{ clean_string('countrycallingcode') }} as countrycallingcode,
+    -- {{ clean_string('coworkerid') }} as coworker_id,  -- hashed out: derived from _entityid (see coworker_id above)
+    {{ clean_string('countrycallingcode') }} as country_calling_code,
     {{ clean_string('number') }} as number,
     _sequence,
     _timestamp,

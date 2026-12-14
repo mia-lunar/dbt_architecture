@@ -11,37 +11,51 @@ models:
 
     columns:
       - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
         data_tests:
           - not_null
           - unique:
               config:
                 where: row_number = 1
-        description: "Surrogate key of the entity id and sequence. One row per change to one entity."
 
       - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the account). Same value as account_id.
         data_tests:
           - not_null
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
-        description: "ID of the entity the event is about (the account). Same value as account_id."
 
       - name: _domain
-        description: "Domain of the producing service, as sent in the event."
+        description: |
+          {{ doc('_domain') }}
 
       - name: _entitytype
-        description: "Entity type of the event, as sent in the event."
+        description: |
+          {{ doc('_entitytype') }}
 
       - name: _eventname
-        description: "Name of the event, as sent by the producer."
+        description: |
+          {{ doc('_eventname') }}
 
       - name: account_id
+        description: |
+          {{ doc('account_id') }}
         data_tests:
           - not_null
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
-        description: "ID of the account. Same value as _entityid."
+          - relationships:
+              arguments:
+                to: ref('s_account_registry')
+                field: account_id
+              config:
+                severity: warn
 
       - name: owners
         description: "Owners of the account, as a list. Each owner has an owner id and an owner type: private party, organisation or legacy user. Owner ids are internal IDs."
@@ -59,19 +73,25 @@ models:
         description: "Account type in the ledger system (LedgerSystemAccountType), e.g. payment account, savings account or system account."
 
       - name: _sequence
-        description: "Sequence number of the change for the entity. Higher means newer."
+        description: |
+          {{ doc('_sequence') }}
 
       - name: _timestamp
-        description: "Time the change was emitted, as sent by the producer (UTC)."
+        description: |
+          {{ doc('_timestamp') }}
 
       - name: most_recent_sequence
-        description: "True only for the newest sequence of the entity."
+        description: |
+          {{ doc('most_recent_sequence') }}
 
       - name: row_number
-        description: "Row number per id. Duplicates are kept on purpose; use row_number = 1 to pick one row."
+        description: |
+          {{ doc('row_number') }}
 
       - name: happened_at
-        description: "_timestamp converted to Europe/Copenhagen time."
+        description: |
+          {{ doc('happened_at') }}
 
       - name: event_day
-        description: "Event date (partition column) used to load the table incrementally."
+        description: |
+          {{ doc('event_day') }}

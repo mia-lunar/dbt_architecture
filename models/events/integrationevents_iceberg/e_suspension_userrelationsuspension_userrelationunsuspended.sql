@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userrelationid') }} as userrelationid,
-    suspensioncodesunsuspended as suspensioncodesunsuspended,  -- array
-    {{ clean_string('unsuspendedby') }} as unsuspendedby,
+    {{ clean_string('userrelationid') }} as user_relation_id,
+    suspensioncodesunsuspended as suspension_codes_unsuspended, -- array
+    {{ clean_string('unsuspendedby') }} as unsuspended_by,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

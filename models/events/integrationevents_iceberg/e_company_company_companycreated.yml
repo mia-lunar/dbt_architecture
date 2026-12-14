@@ -1,0 +1,88 @@
+version: 2
+
+models:
+  - name: e_company_company_companycreated
+    description: |
+      One row per company created (CompanyCreated), with the company number, country and the owner at creation. The created event of the company entity; the other company events are tested against it.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the company). Same value as company_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: company_id
+        description: |
+          {{ doc('company_id') }}
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: company_number
+        description: "Company number of the company in its country. Unique within the country."
+        config:
+          meta:
+            pii: true
+
+      - name: country_code
+        description: "Country code of the company: DK, NO or SE."
+
+      - name: owner_id
+        description: "ID of the owner of the company when it was created."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

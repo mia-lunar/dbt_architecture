@@ -4,6 +4,8 @@ models:
   - name: e_credit_engine_credit_worthiness_level2applicationapproved
     columns:
       - name: id
+        description: |
+          {{ doc('id') }}
         data_tests:
           - not_null
           - unique:
@@ -11,6 +13,8 @@ models:
                 where: row_number = 1
 
       - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
         data_tests:
           - not_null
           - unique:
@@ -25,31 +29,37 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: _domain
-
+        description: |
+          {{ doc('_domain') }}
       - name: _entitytype
-
+        description: |
+          {{ doc('_entitytype') }}
       - name: _eventname
-
+        description: |
+          {{ doc('_eventname') }}
       - name: application_id
-
+        description: |
+          {{ doc('application_id') }}
       - name: user_id
-
+        description: |
+          {{ doc('user_id') }}
       - name: amount_currency
-
       - name: amount_amount
-
       - name: approved_at
-
       - name: event_timestamp
-
       - name: _sequence
-
+        description: |
+          {{ doc('_sequence') }}
       - name: _timestamp
-
+        description: |
+          {{ doc('_timestamp') }}
       - name: most_recent_sequence
-
+        description: |
+          {{ doc('most_recent_sequence') }}
       - name: row_number
-
+        description: |
+          {{ doc('row_number') }}
       - name: happened_at
-
+        description: |
+          {{ doc('happened_at') }}
       - name: event_day

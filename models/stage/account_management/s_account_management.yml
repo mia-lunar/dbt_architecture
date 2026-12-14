@@ -1,0 +1,80 @@
+version: 2
+
+models:
+  - name: s_account_management
+    description: |
+      Current state of an accountv2 account in account-management-service, one row per account (grain account_id). The accounts are taken from AccountCreated, so this model assumes AccountCreated holds every account_id. Relationship tests from AccountClosed, AccountOwnershipUpdated, AccessAdded and AccessRemoved to AccountCreated check the assumption. closed_at is the time of the AccountClosed event. Owner at creation, account identifications, account system, currency, country and category come from AccountCreated. The new and former owner are the latest AccountOwnershipUpdated. The access columns are the latest AccessAdded and AccessRemoved of the account: the last user relation that gained or lost access, not the full list of who has access now. Accounts with no event of an attribute get null for it.
+
+    columns:
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: owner_id
+        description: "ID of the owner of the account when it was created."
+
+      - name: owner_type
+        description: "Type of the owner of the account when it was created: organisation, private_party or legacy_user."
+
+      - name: account_identifications_bic
+        description: "BIC of the account."
+
+      - name: account_identifications_bban
+        description: "BBAN (basic bank account number) of the account."
+
+      - name: account_identifications_iban
+        description: "IBAN of the account."
+
+      - name: account_identifications_domestic_account_number
+        description: "Domestic account number of the account."
+
+      - name: account_system
+        description: "System that holds the account."
+
+      - name: currency_code
+        description: "Currency of the account, ISO 4217 (e.g. DKK, SEK or NOK)."
+
+      - name: country_code
+        description: "Country of the account, ISO 3166-1 alpha-2 (DK, SE or NO)."
+
+      - name: account_category
+        description: "Category of the account."
+
+      - name: created_at
+        description: "Time the account was created, in Europe/Copenhagen time. From AccountCreated."
+        data_tests:
+          - not_null
+
+      - name: closed_at
+        description: "Time the account was closed, in Europe/Copenhagen time. From AccountClosed. Null when the account has not been closed."
+
+      - name: new_account_owner_id
+        description: "ID of the new account owner."
+
+      - name: new_account_owner_type
+        description: "Type of the new account owner: organisation, private_party or legacy_user."
+
+      - name: former_account_owner_id
+        description: "ID of the former account owner."
+
+      - name: former_account_owner_type
+        description: "Type of the former account owner: organisation, private_party or legacy_user."
+
+      - name: ownership_updated_at
+        description: "Time the account's owner last changed, in Europe/Copenhagen time. From the latest AccountOwnershipUpdated. Null when the owner has not changed."
+
+      - name: access_added_user_relation_id
+        description: "ID of the user relation that most recently gained access to the account. From the latest AccessAdded. Not the full list of who has access."
+
+      - name: access_added_at
+        description: "Time a user relation most recently gained access to the account, in Europe/Copenhagen time. From the latest AccessAdded."
+
+      - name: access_removed_user_relation_id
+        description: "ID of the user relation that most recently lost access to the account. From the latest AccessRemoved."
+
+      - name: access_removed_at
+        description: "Time a user relation most recently lost access to the account, in Europe/Copenhagen time. From the latest AccessRemoved."

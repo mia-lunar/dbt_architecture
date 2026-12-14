@@ -1,0 +1,86 @@
+version: 2
+
+models:
+  - name: s_application
+    description: |
+      Current state of an onboarding journey application, one row per application (grain application_id). The applications are taken from StartedV1, so this model assumes the started event holds every application_id. Relationship tests from the other application events to StartedV1 check the assumption. Each other attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null. The started metadata is a list and belongs in a separate unnested model.
+
+    columns:
+      - name: application_id
+        description: |
+          {{ doc('application_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: subject_id
+        description: "ID of the subject the application is for (an organisation, identity or user relation)."
+
+      - name: subject_type
+        description: "Type of the subject: organisation, identity or user relation."
+
+      - name: application_type
+        description: "Kind of application, for example business, private or bank certificate. Filter to business for Business Onboarding V3 reporting."
+
+      - name: country_code
+        description: "Country code of the application type."
+
+      - name: case_id
+        description: "FCP due-diligence case ID. From SubmittedV1, or from StartedV1 when the application has not been submitted. May be empty."
+
+      - name: entry_channel
+        description: "Client platform recorded from X-Os when the application started: web, ios or android. Missing or unrecognised values are unspecified."
+
+      - name: started_at
+        description: "Time the application was started, in Europe/Copenhagen time. From StartedV1."
+        data_tests:
+          - not_null
+
+      - name: submitted_at
+        description: "Time the application was submitted, in Europe/Copenhagen time. From the latest SubmittedV1."
+
+      - name: approved_at
+        description: "Time the application was approved, in Europe/Copenhagen time. From the latest ApprovedV1."
+
+      - name: approval_actor_id
+        description: "ID of the actor who approved the application."
+
+      - name: approval_actor_type
+        description: "Type of the actor who approved the application: employee, system or user relation."
+
+      - name: rejected_at
+        description: "Time the application was rejected, in Europe/Copenhagen time. From the latest RejectedV2."
+
+      - name: rejection_actor_id
+        description: "ID of the actor who rejected the application."
+
+      - name: rejection_actor_type
+        description: "Type of the actor who rejected the application: employee, system or user relation."
+
+      - name: rejection_code
+        description: "Specific lowercase snake_case cause of the rejection, from an OJS check or FCP cancellation."
+
+      - name: rejection_category
+        description: "Broader lowercase snake_case outcome group of the rejection, such as auto_rejected or abandoned."
+
+      - name: rejection_reason
+        description: "Legacy reason identifier of the rejection. The current producer sets it to the code."
+
+      - name: rejection_message
+        description: "Free-text explanation of the rejection, marked for PII redaction. Do not use it as a grouping key."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: cancelled_at
+        description: "Time the application was cancelled, in Europe/Copenhagen time. From the latest CancelledV1."
+
+      - name: cancellation_actor_id
+        description: "ID of the actor who cancelled the application."
+
+      - name: cancellation_actor_type
+        description: "Type of the actor who cancelled the application: employee, system or user relation."
+
+      - name: cancellation_reason
+        description: "Reason the application was cancelled."

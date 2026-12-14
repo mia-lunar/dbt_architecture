@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    onlinepresences as onlinepresences,  -- array
+    onlinepresences as online_presences, -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

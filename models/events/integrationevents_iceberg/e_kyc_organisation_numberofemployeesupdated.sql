@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    numberofemployees as numberofemployees,
+    numberofemployees as number_of_employees,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('otheroutletsdescription') }} as otheroutletsdescription,
-    salesoutlets as salesoutlets,  -- array
+    {{ clean_string('otheroutletsdescription') }} as other_outlets_description,
+    salesoutlets as sales_outlets, -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

@@ -17,7 +17,7 @@ select
     _eventname,
     expectedpaymentcost.amount as expectedpaymentcost_amount,
     {{ clean_string('expectedpaymentcost.currency') }} as expectedpaymentcost_currency,
-    {{ clean_string('expectedpaymentdate') }} as expectedpaymentdate,
+    {{ clean_string('expectedpaymentdate') }} as expected_payment_date,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

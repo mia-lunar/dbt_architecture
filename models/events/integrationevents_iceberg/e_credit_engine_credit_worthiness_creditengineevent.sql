@@ -16,7 +16,7 @@ select
     _entitytype,
     _eventname,
     {{ clean_string('application_id') }} as application_id,
-    created as created,
+    created as created_at,
     {{ clean_string('user_id') }} as user_id,
     {{ clean_string('event_type') }} as event_type,
     {{ clean_string('elevation') }} as elevation,

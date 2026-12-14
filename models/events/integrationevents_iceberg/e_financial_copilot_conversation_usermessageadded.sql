@@ -16,8 +16,8 @@ select
     _entitytype,
     _eventname,
     {{ clean_string('id') }} as payload_id,
-    {{ clean_string('conversationid') }} as conversationid,
-    {{ clean_string('userid') }} as userid,
+    -- {{ clean_string('conversationid') }} as conversation_id,  -- hashed out: derived from _entityid (see conversation_id above)
+    {{ clean_string('userid') }} as user_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

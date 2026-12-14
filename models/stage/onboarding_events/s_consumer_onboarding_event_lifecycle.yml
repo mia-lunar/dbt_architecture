@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: s_consumer_onboarding_event_lifecycle
+    description: |
+      Event lifecycle of a consumer onboarding for analysts studying how onboardings move through their steps, including flows that are not linear (for example redone, or approved after rejection). One row per occurrence of one event (grain: id). It is the union of all six events of the consumer onboarding entity, and every occurrence is kept, so an onboarding redone twice has two redo rows. Only duplicate deliveries are removed (row_number = 1). It has only the columns most events share; flow_id is only set for the started event, and initiation_type is null for events without one. Details of one event are in its event model, and the current state of the onboarding is in s_consumer_onboarding. This model is not a spine: it does not fix gaps in s_consumer_onboarding.
+
+    columns:
+      - name: id
+        description: "Surrogate key of event_name and the id of the event model row. One row per occurrence of one event."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: consumer_onboarding_id
+        description: "ID of the consumer onboarding. Same value as _entityid."
+        data_tests:
+          - not_null
+
+      - name: event_name
+        description: "Which event the row is: started, submitted, approved, rejected, redo or product_plan_selection_updated."
+        data_tests:
+          - not_null
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: flow_id
+        description: "ID of the onboarding flow. Only set for the started event."
+
+      - name: initiation_type
+        description: "How the step was initiated: automatic or manual. Null for events with no initiation type: started, submitted and product_plan_selection_updated."

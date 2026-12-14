@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('identityid') }} as identityid,
+    -- {{ clean_string('identityid') }} as identity_id,  -- hashed out: derived from _entityid (see identity_id above)
     statuses as statuses,  -- array
     _sequence,
     _timestamp,

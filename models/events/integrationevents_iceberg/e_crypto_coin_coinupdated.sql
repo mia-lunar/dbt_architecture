@@ -15,10 +15,10 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
-    {{ clean_string('coinid') }} as coinid,
-    {{ clean_string('cointicker') }} as cointicker,
-    {{ clean_string('coinname') }} as coinname,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
+    -- {{ clean_string('coinid') }} as coin_id,  -- hashed out: derived from _entityid (see coin_id above)
+    {{ clean_string('cointicker') }} as coin_ticker,
+    {{ clean_string('coinname') }} as coin_name,
     limited as limited,
     _sequence,
     _timestamp,

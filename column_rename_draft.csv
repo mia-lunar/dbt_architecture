@@ -1,0 +1,258 @@
+current_name,proposed_name,status
+accountid,account_id,auto - check
+accountstatuses,account_statuses,reviewed
+acquirerbin,acquirer_bin,reviewed
+activefrom,active_from,reviewed
+activityregisteredat,activity_registered_at,reviewed
+activitytype,activity_type,auto - check
+actortype,actor_type,reviewed
+addedbyuserid,added_by_user_id,reviewed
+agreementid,agreement_id,auto - check
+agreementpartyid,agreement_party_id,auto - check
+agreementpartytype,agreement_party_type,auto - check
+amlreportid,aml_report_id,auto - check
+amountperyear,amount_per_year,auto - check
+answers,answers,manual - check
+applicationid,application_id,auto - check
+approvedby,approved_by,reviewed
+approvedpaymentamount,approved_payment_amount,auto - check
+approvedpaymentdate,approved_payment_date,auto - check
+authorizationtime,authorization_time,reviewed
+averagecoinprice,average_coin_price,reviewed
+bankaccountid,bank_account_id,auto - check
+beneficialowners,beneficial_owners,reviewed
+birthdate,birth_date,auto - check
+businessapplicationidentifier,business_application_identifier,reviewed
+businessdescription,business_description,auto - check
+campaigncode,campaign_code,reviewed
+captureid,capture_id,reviewed
+cardexpirydate,card_expiry_date,auto - check
+cardid,card_id,auto - check
+cardpaymentid,card_payment_id,auto - check
+cardscheme,card_scheme,auto - check
+cardwasrenewed,card_was_renewed,reviewed
+cashpercentage,cash_percentage,auto - check
+cashusagedescription,cash_usage_description,reviewed
+catlevel,cat_level,reviewed
+challengeid,challenge_id,auto - check
+citizenships,citizenships,manual - check
+clientid,client_id,auto - check
+closereason,close_reason,reviewed
+coapplicantid,co_applicant_id,auto - check
+coapplicantphonenumber,co_applicant_phone_number,auto - check
+coinamount,coin_amount,auto - check
+coinid,coin_id,auto - check
+coinname,coin_name,auto - check
+coinprice,coin_price,auto - check
+cointicker,coin_ticker,reviewed
+companyid,company_id,auto - check
+companyname,company_name,auto - check
+consenteeid,consentee_id,reviewed
+conversationid,conversation_id,auto - check
+conversionrate,conversion_rate,auto - check
+countrycallingcode,country_calling_code,reviewed
+countrycode,country_code,reviewed
+couriergoodsweight,courier_goods_weight,reviewed
+coworkerid,coworker_id,auto - check
+created,created_at,manual - check
+createdat,created_at,reviewed
+creditid,credit_id,auto - check
+creditlineid,credit_line_id,auto - check
+credittype,credit_type,auto - check
+customerid,customer_id,auto - check
+customernumber,customer_number,auto - check
+debtcollectionaccountid,debt_collection_account_id,reviewed
+debtcollectionaccountnumber,debt_collection_account_number,reviewed
+debtorgroupnumber,debtor_group_number,auto - check
+defaultselectedproductplanidentifier,default_selected_product_plan_identifier,reviewed
+deletedbyuserid,deleted_by_user_id,reviewed
+earlyexitfee,early_exit_fee,reviewed
+elwoodorderid,elwood_order_id,reviewed
+establisheddate,established_date,reviewed
+exchangerate,exchange_rate,auto - check
+existingefakturauser,existing_efaktura_user,reviewed
+expectedpaymentdate,expected_payment_date,reviewed
+expenseid,expense_id,auto - check
+expiresat,expires_at,reviewed
+externalid,external_id,auto - check
+externaluserid,external_user_id,auto - check
+failurereason,failure_reason,auto - check
+fatcacrsstatus,fatca_crs_status,reviewed
+feeaccountid,fee_account_id,auto - check
+feepercentage,fee_percentage,auto - check
+feetransactionid,fee_transaction_id,auto - check
+feetransferid,fee_transfer_id,auto - check
+fiatwithfees,fiat_with_fees,reviewed
+fiatwithoutfees,fiat_without_fees,reviewed
+filestoupload,files_to_upload,reviewed
+firstchargeat,first_charge_at,auto - check
+flowid,flow_id,auto - check
+flowtype,flow_type,auto - check
+friendaccountnumber,friend_account_number,auto - check
+frienduserid,friend_user_id,auto - check
+fromaccountid,from_account_id,auto - check
+fromuserid,from_user_id,auto - check
+fundingbankaccountid,funding_bank_account_id,reviewed
+fundssecuredexternally,funds_secured_externally,reviewed
+fundssecuredinternally,funds_secured_internally,reviewed
+gatekeeperid,gatekeeper_id,auto - check
+groupid,group_id,auto - check
+happenedat,happened_at,reviewed
+hasgiven,has_given,reviewed
+iconurl,icon_url,auto - check
+identifications,identifications,manual - check
+identityid,identity_id,reviewed
+informationretrieverid,information_retriever_id,reviewed
+initialfundedamount,initial_funded_amount,reviewed
+initiatedat,initiated_at,reviewed
+initiationtype,initiation_type,reviewed
+insertiontime,insertion_time,reviewed
+intendedengagement,intended_engagement,reviewed
+interestrate,interest_rate,auto - check
+internalmessage,internal_message,auto - check
+internalreason,internal_reason,auto - check
+invitationid,invitation_id,auto - check
+invitedbyuserid,invited_by_user_id,reviewed
+inviteid,invite_id,reviewed
+invoiceid,invoice_id,auto - check
+isbuyorder,is_buy_order,auto - check
+iscompleted,is_completed,auto - check
+iscredit,is_credit,auto - check
+issuerid,issuer_id,reviewed
+issuerprocessor,issuer_processor,reviewed
+issuspended,is_suspended,reviewed
+kycprocessid,kyc_process_id,auto - check
+legacyid,legacy_id,reviewed
+legacyorganisationid,legacy_organisation_id,reviewed
+legacyuserid,legacy_user_id,reviewed
+lifecycleid,lifecycle_id,reviewed
+liquiditycertificatepartner,liquidity_certificate_partner,reviewed
+loanid,loan_id,auto - check
+localizabletitle,localizable_title,auto - check
+lockedat,locked_at,reviewed
+locksat,locks_at,reviewed
+locktermmonths,lock_term_months,reviewed
+longdescription,long_description,auto - check
+lunaruserid,lunar_user_id,auto - check
+mandateid,mandate_id,auto - check
+membertype,member_type,auto - check
+merchantid,merchant_id,auto - check
+newexpirydate,new_expiry_date,auto - check
+nextoeddtime,next_oedd_time,reviewed
+numberofemployees,number_of_employees,reviewed
+offerid,offer_id,reviewed
+oldexpirydate,old_expiry_date,reviewed
+onboardingtype,onboarding_type,auto - check
+onlinepresences,online_presences,reviewed
+orderid,order_id,auto - check
+organisationid,organisation_id,auto - check
+organisationpartyid,organisation_party_id,reviewed
+organisationstatuses,organisation_statuses,reviewed
+originalaccountid,original_account_id,auto - check
+originalaccounttype,original_account_type,auto - check
+originalpaymentamount,original_payment_amount,auto - check
+originalpostingtime,original_posting_time,reviewed
+originaltransferid,original_transfer_id,reviewed
+origintransactionid,origin_transaction_id,reviewed
+otherincomedescription,other_income_description,auto - check
+otherincomesources,other_income_sources,auto - check
+otheroutletsdescription,other_outlets_description,reviewed
+otheruserid,other_user_id,auto - check
+ownerid,owner_id,auto - check
+ownertype,owner_type,auto - check
+owneruserid,owner_user_id,auto - check
+paidbyuserid,paid_by_user_id,auto - check
+paymentamount,payment_amount,auto - check
+paymentdate,payment_date,auto - check
+paymentid,payment_id,auto - check
+paymentoption,payment_option,reviewed
+paymentoptions,payment_options,reviewed
+paymentorigin,payment_origin,reviewed
+paymentoriginid,payment_origin_id,reviewed
+pbsnumber,pbs_number,reviewed
+percentage,percentage,manual - check
+personalized,personalized,manual - check
+phonenumber,phone_number,auto - check
+planid,plan_id,auto - check
+plantype,plan_type,auto - check
+postedtime,posted_time,reviewed
+postingdate,posting_date,auto - check
+postingid,posting_id,auto - check
+postingtime,posting_time,auto - check
+privatepartyid,private_party_id,reviewed
+promocode,promo_code,reviewed
+receiveraccountid,receiver_account_id,reviewed
+receiveraccountownerid,receiver_account_owner_id,reviewed
+receiverbban,receiver_bban,auto - check
+receiverlunaraccountid,receiver_lunar_account_id,auto - check
+receivertitle,receiver_title,auto - check
+receivertransactionid,receiver_transaction_id,reviewed
+redeemerid,redeemer_id,reviewed
+redoby,redo_by,reviewed
+redoneby,redone_by,reviewed
+referenceid,reference_id,auto - check
+referrerid,referrer_id,reviewed
+registrationdate,registration_date,auto - check
+rejectedby,rejected_by,reviewed
+relationid,relation_id,reviewed
+relationtype,relation_type,auto - check
+removedorganisationpartyid,removed_organisation_party_id,reviewed
+removedownerid,removed_owner_id,reviewed
+reservationid,reservation_id,auto - check
+resolution,resolution,manual - check
+retrievertype,retriever_type,reviewed
+riskscore,risk_score,auto - check
+risksegment,risk_segment,auto - check
+salesoutlets,sales_outlets,reviewed
+schemereference,scheme_reference,auto - check
+scoringreasons,scoring_reasons,reviewed
+secondaryindustrycodes,secondary_industry_codes,reviewed
+sectionname,section_name,reviewed
+selectedproductplanidentifier,selected_product_plan_identifier,reviewed
+senderaccount,sender_account,reviewed
+senderaccountcountrycode,sender_account_country_code,reviewed
+senderaccountid,sender_account_id,reviewed
+senderaccountowneruserid,sender_account_owner_user_id,reviewed
+senderreservationid,sender_reservation_id,auto - check
+sendertitle,sender_title,auto - check
+sendertransactionid,sender_transaction_id,reviewed
+skippedfilecategories,skipped_file_categories,reviewed
+sortingkey,sorting_key,reviewed
+subgroup,sub_group,auto - check
+subscriptionid,subscription_id,auto - check
+subsidiary,subsidiary,manual - check
+suspendedby,suspended_by,reviewed
+suspensioncodes,suspension_codes,reviewed
+suspensioncodesunsuspended,suspension_codes_unsuspended,reviewed
+suspensions,suspensions,manual - check
+taskid,task_id,auto - check
+tasktype,task_type,auto - check
+taxresidencies,tax_residencies,reviewed
+timestamp,timestamp,manual - check
+tokenprovider,token_provider,reviewed
+topupid,topup_id,auto - check
+topupsourceid,topup_source_id,auto - check
+topuptype,topup_type,auto - check
+touserid,to_user_id,auto - check
+transactionamount,transaction_amount,reviewed
+transactioncurrency,transaction_currency,auto - check
+transactiondate,transaction_date,auto - check
+transactionid,transaction_id,auto - check
+transactionids,transaction_ids,reviewed
+transactionlifecycleid,transaction_lifecycle_id,reviewed
+transactiontime,transaction_time,auto - check
+transferid,transfer_id,auto - check
+transfersperyear,transfers_per_year,reviewed
+transfertype,transfer_type,auto - check
+unlocksat,unlocks_at,reviewed
+unsuspendedby,unsuspended_by,reviewed
+updated,updated_at,manual - check
+updatereasons,update_reasons,reviewed
+userid,user_id,auto - check
+userrelationid,user_relation_id,reviewed
+usertype,user_type,auto - check
+valuetime,value_time,reviewed
+vaultid,vault_id,reviewed
+verifiedat,verified_at,reviewed
+whyswitchingbankotherreason,why_switching_bank_other_reason,reviewed
+whyswitchingbankreasons,why_switching_bank_reasons,reviewed

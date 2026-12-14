@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: s_userrelation
+    description: |
+      Current state of a user relation, one row per user relation (grain user_relation_id). The user relations are taken from UserRelationCreatedV3, so this model assumes the created event holds every user_relation_id. Relationship tests from the other user relation events to the created event check the assumption. Each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null.
+
+    columns:
+      - name: user_relation_id
+        description: |
+          {{ doc('user_relation_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Identity the user relation belongs to. Internal ID, not personal data.
+
+      - name: user_relation_type
+        description: "Type of the user relation as created, from UserRelationCreatedV3."
+
+      - name: country_code
+        description: "Country code of the user relation as created, from UserRelationCreatedV3."
+
+      - name: created_at
+        description: "Time the user relation was created, in Europe/Copenhagen time. From UserRelationCreatedV3."
+        data_tests:
+          - not_null
+
+      - name: signed_up_at
+        description: "Time the user relation signed up, in Europe/Copenhagen time. From UserRelationSignedUpV3."
+
+      - name: activated_at
+        description: "Time the user relation was activated, in Europe/Copenhagen time. From UserRelationActivatedV3."
+
+      - name: inactivated_at
+        description: "Time the user relation was inactivated, in Europe/Copenhagen time. From UserRelationInactivated."
+
+      - name: closed_at
+        description: "Time the user relation was closed, in Europe/Copenhagen time. From UserRelationClosedV3."
+
+      - name: deleted_at
+        description: "Time the user relation was deleted, in Europe/Copenhagen time. From UserRelationDeleted."
+
+      - name: type_updated_at
+        description: "Time of the latest type update of the user relation, in Europe/Copenhagen time. From UserRelationTypeUpdated."
+
+      - name: updated_user_relation_type
+        description: "Type of the user relation after the latest type update. From UserRelationTypeUpdated; null when the type was never updated."
+
+      - name: updated_country_code
+        description: "Country code of the user relation after the latest type update. From UserRelationTypeUpdated; null when the type was never updated."

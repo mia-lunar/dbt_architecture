@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationpartyid') }} as organisationpartyid,
+    {{ clean_string('organisationpartyid') }} as organisation_party_id,
     timestamp as timestamp,
     _sequence,
     _timestamp,

@@ -15,11 +15,11 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userid') }} as userid,
-    {{ clean_string('countrycode') }} as countrycode,
-    {{ clean_string('flowid') }} as flowid,
-    {{ clean_string('flowtype') }} as flowtype,
-    filestoupload as filestoupload,  -- array
+    {{ clean_string('userid') }} as user_id,
+    {{ clean_string('countrycode') }} as country_code,
+    {{ clean_string('flowid') }} as flow_id,
+    {{ clean_string('flowtype') }} as flow_type,
+    filestoupload as files_to_upload, -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

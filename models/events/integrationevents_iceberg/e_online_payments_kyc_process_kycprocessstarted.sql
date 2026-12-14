@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
-    {{ clean_string('kycprocessid') }} as kycprocessid,
-    {{ clean_string('userid') }} as userid,
+    {{ clean_string('organisationid') }} as organisation_id,
+    -- {{ clean_string('kycprocessid') }} as kyc_process_id,  -- hashed out: derived from _entityid (see kyc_process_id above)
+    {{ clean_string('userid') }} as user_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

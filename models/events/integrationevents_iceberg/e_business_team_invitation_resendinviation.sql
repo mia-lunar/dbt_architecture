@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
+    {{ clean_string('organisationid') }} as organisation_id,
     {{ clean_string('invitedby.ID') }} as invitedby_id,
     {{ clean_string('invitedby."Type"') }} as invitedby_type,
     {{ clean_string('invitedby.Email') }} as invitedby_email,

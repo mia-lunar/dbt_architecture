@@ -15,12 +15,12 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
     {{ clean_string('reason') }} as reason,
-    {{ clean_string('userid') }} as userid,
-    {{ clean_string('coinid') }} as coinid,
-    coinprice as coinprice,
-    coinamount as coinamount,
+    -- {{ clean_string('userid') }} as user_id,  -- hashed out: derived from _entityid (see user_id above)
+    {{ clean_string('coinid') }} as coin_id,
+    coinprice as coin_price,
+    coinamount as coin_amount,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

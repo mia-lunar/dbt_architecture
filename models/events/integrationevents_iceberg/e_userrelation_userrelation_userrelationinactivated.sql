@@ -11,12 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
-    _entityid as userrelation_id,
+    _entityid as user_relation_id,
     _domain,
     _entitytype,
     _eventname,
     {{ clean_string('id') }} as payload_id,
-    {{ clean_string('identityid') }} as identityid,
+    {{ clean_string('identityid') }} as identity_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

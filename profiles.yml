@@ -57,3 +57,53 @@ dbt_architecture:
       threads: 8
       sslmode: prefer
       keepalives_idle: 240
+
+
+# Profile for the Elementary CLI (edr), which reads the tables the Elementary dbt package
+# writes and builds the observability report and alerts from them. edr looks for a profile
+# named "elementary" in the profiles directory, so run it with DBT_PROFILES_DIR set as above.
+# The schema must be the one the Elementary tables were built in:
+#   - iceberg: the one schema from the profile (generate_schema_name keeps everything there)
+#   - dev:     <dev schema>_elementary
+#   - prod:    <prod schema>_elementary
+# Pick the output with `edr report --profile-target iceberg`.
+elementary:
+  target: iceberg
+  outputs:
+
+    iceberg:
+      type: redshift
+      method: iam_role
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      cluster_id: "{{ env_var('DBT_REDSHIFT_CLUSTER_ID') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}"
+      threads: 4
+      sslmode: prefer
+      keepalives_idle: 240
+
+    dev:
+      type: redshift
+      method: iam
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      cluster_id: "{{ env_var('DBT_REDSHIFT_CLUSTER_ID') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      user: "{{ env_var('DBT_REDSHIFT_USER') }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      schema: "{{ env_var('DBT_REDSHIFT_DEV_SCHEMA', 'dbt_dev') }}_elementary"
+      threads: 4
+      sslmode: prefer
+      keepalives_idle: 240
+
+    prod:
+      type: redshift
+      host: "{{ env_var('DBT_REDSHIFT_HOST') }}"
+      port: "{{ env_var('DBT_REDSHIFT_PORT', '5439') | as_number }}"
+      user: "{{ env_var('DBT_REDSHIFT_PROD_USER') }}"
+      password: "{{ env_var('DBT_REDSHIFT_PROD_PASSWORD') }}"
+      dbname: "{{ env_var('DBT_REDSHIFT_DBNAME') }}"
+      schema: "{{ env_var('DBT_REDSHIFT_PROD_SCHEMA', 'analytics') }}_elementary"
+      threads: 4
+      sslmode: prefer
+      keepalives_idle: 240

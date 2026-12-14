@@ -1,0 +1,52 @@
+version: 2
+
+models:
+  - name: s_riskprofile
+    description: |
+      Current state of a risk profile, one row per risk profile (grain riskprofile_id). There is no created event, so the risk profiles are taken from RiskScoreUpdated (riskprofilev2) and this model assumes RiskScoreUpdated holds every riskprofile_id. Relationship tests from ProfileAddedToRiskSegment and ProfileRemovedFromRiskSegment (riskprofilev2) to RiskScoreUpdated check the assumption; a profile that was only put in a segment and never scored is missing here. classification and risk_score are the latest values from RiskScoreUpdated. The risk_segment_added_* and risk_segment_removed_* columns are the latest add and remove events of the profile: the last segment added and the last segment removed, not the full list of segments the profile is in now. Only the riskprofilev2 entity type is used; the legacy riskprofile entity type holds historic events only. The scoring and update reasons are arrays and are in s_riskprofile_scoring_reasons_unnested and s_riskprofile_update_reasons_unnested.
+
+    columns:
+      - name: riskprofile_id
+        description: "ID of the risk profile. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: classification
+        description: "Temenos-friendly risk classification, from 1 to 4."
+
+      - name: risk_score
+        description: "Normalised risk score, between 0 and 100."
+
+      - name: risk_score_updated_at
+        description: "Time the risk score was last updated, in Europe/Copenhagen time. From the latest RiskScoreUpdated."
+
+      - name: risk_segment_added
+        description: "Risk segment the profile was last added to: ukrainian, politically_exposed or dispensation. From the latest ProfileAddedToRiskSegment. Null if the profile was never added to a segment."
+
+      - name: risk_segment_added_actor
+        description: "Email of the Houston user who last added the profile to a risk segment. From the latest ProfileAddedToRiskSegment."
+        config:
+          meta:
+            pii: true
+
+      - name: risk_segment_added_reason
+        description: "Free-text reason for the last add to a risk segment, written by the user who made it. From the latest ProfileAddedToRiskSegment."
+
+      - name: risk_segment_added_at
+        description: "Time the profile was last added to a risk segment, in Europe/Copenhagen time. From the latest ProfileAddedToRiskSegment."
+
+      - name: risk_segment_removed
+        description: "Risk segment the profile was last removed from: ukrainian, politically_exposed or dispensation. From the latest ProfileRemovedFromRiskSegment. Null if the profile was never removed from a segment."
+
+      - name: risk_segment_removed_actor
+        description: "Email of the Houston user who last removed the profile from a risk segment. From the latest ProfileRemovedFromRiskSegment."
+        config:
+          meta:
+            pii: true
+
+      - name: risk_segment_removed_reason
+        description: "Free-text reason for the last removal from a risk segment, written by the user who made it. From the latest ProfileRemovedFromRiskSegment."
+
+      - name: risk_segment_removed_at
+        description: "Time the profile was last removed from a risk segment, in Europe/Copenhagen time. From the latest ProfileRemovedFromRiskSegment."

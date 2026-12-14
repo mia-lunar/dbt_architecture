@@ -4,6 +4,8 @@ models:
   - name: e_business_accounting_integrations_economic_activity_unregistered
     columns:
       - name: id
+        description: |
+          {{ doc('id') }}
         data_tests:
           - not_null
           - unique:
@@ -11,6 +13,8 @@ models:
                 where: row_number = 1
 
       - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
         data_tests:
           - not_null
           - unique:
@@ -25,23 +29,29 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: _domain
-
+        description: |
+          {{ doc('_domain') }}
       - name: _entitytype
-
+        description: |
+          {{ doc('_entitytype') }}
       - name: _eventname
-
+        description: |
+          {{ doc('_eventname') }}
       - name: owner_id
-
       - name: timestamp
-
       - name: _sequence
-
+        description: |
+          {{ doc('_sequence') }}
       - name: _timestamp
-
+        description: |
+          {{ doc('_timestamp') }}
       - name: most_recent_sequence
-
+        description: |
+          {{ doc('most_recent_sequence') }}
       - name: row_number
-
+        description: |
+          {{ doc('row_number') }}
       - name: happened_at
-
+        description: |
+          {{ doc('happened_at') }}
       - name: event_day

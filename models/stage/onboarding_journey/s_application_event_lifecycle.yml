@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: s_application_event_lifecycle
+    description: |
+      Event lifecycle of an onboarding journey application for analysts studying how applications move through their steps, including flows that are not linear (for example cancelled after approval). One row per occurrence of one event (grain: id). It is the union of all five events of the application entity (started, submitted, approved, rejected, cancelled), and every occurrence is kept. Only duplicate deliveries are removed (row_number = 1). actor_id and actor_type are null for started and submitted, which have no actor. Details of one event are in its event model, and the current state of the application is in s_application. This model is not a spine: it does not fix gaps in s_application.
+
+    columns:
+      - name: id
+        description: "Surrogate key of event_name and the id of the event model row. One row per occurrence of one event."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: application_id
+        description: |
+          {{ doc('application_id') }}
+
+      - name: event_name
+        description: "Which event the row is: started, submitted, approved, rejected or cancelled."
+        data_tests:
+          - not_null
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: actor_id
+        description: "ID of the actor who made the decision or triggered the event. Null for started and submitted."
+
+      - name: actor_type
+        description: "Type of the actor: employee, system or user relation. Null for started and submitted."

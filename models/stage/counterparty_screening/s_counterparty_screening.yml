@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: s_counterparty_screening
+    description: |
+      Current state of a counterparty screening, one row per screening (grain screening_id). The screenings are taken from CreatedV2, so this model assumes CreatedV2 holds every screening_id. Relationship tests from the other screening events to CreatedV2 check the assumption. The screening attributes come from CreatedV2. Handling, confirmation, rejection and cancellation are each the latest value from their own event, folded in as single values; the model does not check that a screening has only one of confirmed, rejected or cancelled, so check that in the data. The list of matches is an array and is in s_counterparty_screening_matches_unnested. Statuses and assessments that have not happened are null.
+
+    columns:
+      - name: screening_id
+        description: "ID of the screening. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: screening_account_owner_id
+        description: "ID of the account owner whose transfer is screened. Internal ID, not personal data."
+
+      - name: screening_transfer_id
+        description: "ID of the transfer being screened."
+
+      - name: screening_screening_type
+        description: "Type of screening, as sent by the producer."
+
+      - name: screening_origin_domain
+        description: "Domain that owns the entity that caused the screening."
+
+      - name: screening_origin_entity_type
+        description: "Entity type of the originating entity, within its domain."
+
+      - name: screening_origin_entity_id
+        description: "ID of the originating entity."
+
+      - name: created_at
+        description: "Time the screening was created, in Europe/Copenhagen time. From CreatedV2."
+        data_tests:
+          - not_null
+
+      - name: handling_user_email
+        description: "Email of the user who started handling the screening. From HandlingStartedV1. Null if handling has not started."
+        config:
+          meta:
+            pii: true
+
+      - name: handling_started_at
+        description: "Time handling of the screening started, in Europe/Copenhagen time. From HandlingStartedV1. Null if handling has not started."
+
+      - name: confirmed_at
+        description: "Time the screening was confirmed, in Europe/Copenhagen time. From ConfirmedV2. Null if the screening was not confirmed."
+
+      - name: confirmation_reason
+        description: "Reason given for the confirmation assessment. From ConfirmationAssessmentAddedV2."
+
+      - name: confirmation_user_email
+        description: "Email of the user who added the confirmation assessment. From ConfirmationAssessmentAddedV2."
+        config:
+          meta:
+            pii: true
+
+      - name: confirmation_assessment_at
+        description: "Time the confirmation assessment was added, in Europe/Copenhagen time. From ConfirmationAssessmentAddedV2."
+
+      - name: rejected_at
+        description: "Time the screening was rejected, in Europe/Copenhagen time. From RejectedV2. Null if the screening was not rejected."
+
+      - name: rejection_reason
+        description: "Reason given for the rejection assessment. From RejectionAssessmentAddedV2."
+
+      - name: rejection_user_email
+        description: "Email of the user who added the rejection assessment. From RejectionAssessmentAddedV2."
+        config:
+          meta:
+            pii: true
+
+      - name: rejection_assessment_at
+        description: "Time the rejection assessment was added, in Europe/Copenhagen time. From RejectionAssessmentAddedV2."
+
+      - name: cancelled_at
+        description: "Time the screening was cancelled, in Europe/Copenhagen time. From CancelledV2. Null if the screening was not cancelled."

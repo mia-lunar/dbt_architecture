@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('consenteeid') }} as consenteeid,
+    {{ clean_string('consenteeid') }} as consentee_id,
     {{ clean_string('consent') }} as consent,
     _sequence,
     _timestamp,

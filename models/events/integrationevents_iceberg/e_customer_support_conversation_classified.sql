@@ -17,7 +17,7 @@ select
     _eventname,
     {{ clean_string('classification_id') }} as classification_id,
     {{ clean_string('"group"') }} as "group",
-    {{ clean_string('subgroup') }} as subgroup,
+    {{ clean_string('subgroup') }} as sub_group,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

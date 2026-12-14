@@ -15,12 +15,12 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
-    {{ clean_string('userid') }} as userid,
-    {{ clean_string('topupid') }} as topupid,
-    {{ clean_string('topuptype') }} as topuptype,
-    {{ clean_string('topupsourceid') }} as topupsourceid,
-    {{ clean_string('bankaccountid') }} as bankaccountid,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
+    {{ clean_string('userid') }} as user_id,
+    -- {{ clean_string('topupid') }} as topup_id,  -- hashed out: derived from _entityid (see topup_id above)
+    {{ clean_string('topuptype') }} as topup_type,
+    {{ clean_string('topupsourceid') }} as topup_source_id,
+    {{ clean_string('bankaccountid') }} as bank_account_id,
     topupamount.amount as topupamount_amount,
     {{ clean_string('topupamount.currency') }} as topupamount_currency,
     feeamount.amount as feeamount_amount,

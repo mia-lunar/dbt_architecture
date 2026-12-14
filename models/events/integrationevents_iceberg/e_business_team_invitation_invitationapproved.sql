@@ -18,7 +18,7 @@ select
     {{ clean_string('approvedby.ID') }} as approvedby_id,
     {{ clean_string('approvedby."Type"') }} as approvedby_type,
     {{ clean_string('approvedby.Email') }} as approvedby_email,
-    {{ clean_string('organisationpartyid') }} as organisationpartyid,
+    {{ clean_string('organisationpartyid') }} as organisation_party_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

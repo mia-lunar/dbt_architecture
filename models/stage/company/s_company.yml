@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: s_company
+    description: |
+      Current state of a company, one row per company (grain company_id). The companies are taken from CompanyCreated, so this model assumes CompanyCreated holds every company_id. Relationship tests from CompanyNameUpdated and CompanyAddressUpdated to CompanyCreated check the assumption. Company number, country and owner at creation come from CompanyCreated. The name and the address are the latest value from their own events. Owners change over time and are not in this model. Companies with no name or address event get null for them.
+
+    columns:
+      - name: company_id
+        description: |
+          {{ doc('company_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: company_number
+        description: "Company number of the company in its country. Unique within the country."
+        config:
+          meta:
+            pii: true
+
+      - name: country_code
+        description: "Country code of the company: DK, NO or SE."
+
+      - name: owner_id
+        description: "ID of the owner of the company when it was created."
+
+      - name: created_at
+        description: "Time the company was created, in Europe/Copenhagen time. From CompanyCreated."
+        data_tests:
+          - not_null
+
+      - name: company_name
+        description: "New name of the company."
+
+      - name: name_updated_at
+        description: "Time the company's name was last updated, in Europe/Copenhagen time. From the latest CompanyNameUpdated. Null if the company has no name event."
+
+      - name: co_address
+        description: "c/o address of the company, if any."
+
+      - name: street_name
+        description: "Street name of the company's address."
+
+      - name: street_number
+        description: "Street number of the company's address."
+
+      - name: floor
+        description: "Floor of the company's address."
+
+      - name: place_name
+        description: "Place name of the company's address."
+
+      - name: postal_code
+        description: "Postal code of the company's address."
+
+      - name: city
+        description: "City of the company's address."
+
+      - name: country
+        description: "Country of the company's address."
+
+      - name: address_updated_at
+        description: "Time the company's address was last updated, in Europe/Copenhagen time. From the latest CompanyAddressUpdated. Null if the company has no address event."

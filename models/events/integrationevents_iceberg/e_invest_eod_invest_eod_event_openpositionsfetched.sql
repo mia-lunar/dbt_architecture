@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('clientid') }} as clientid,
+    {{ clean_string('clientid') }} as client_id,
     {{ clean_string('"date"') }} as "date",
     positions as positions,  -- array
     _sequence,

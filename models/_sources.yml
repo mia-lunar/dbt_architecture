@@ -4,8 +4,19 @@ sources:
   - name: integrationevents_iceberg
     schema: integrationevents_iceberg
     database: awsdatacatalog
+    # Freshness is checked on the partition day (event_date), not on the producer's
+    # _timestamp, so a quiet event type does not look stale. Inherited by every table
+    # below. Warn only: run with `dbt source freshness --target iceberg`.
+    config:
+      # dbt needs a timestamp here; event_date is a date, so cast it (midnight of the day).
+      loaded_at_field: "cast(event_date as timestamp)"
+      freshness:
+        warn_after: {count: 1, period: day}
     tables:
+      - name: account_management_accountv2_accessadded
       - name: account_management_accountv2_accessremoved
+      - name: account_management_accountv2_accountclosed
+      - name: account_management_accountv2_accountcreated
       - name: account_management_accountv2_accountownershipupdated
       - name: account_payments_front_domestic_credit_transfer_openbankingpaymentapproved
       - name: account_payments_front_payment_openbankingpaymentapproved
@@ -117,6 +128,8 @@ sources:
       - name: case_management_case_putonholdv1
       - name: case_management_case_resumedv1
       - name: case_management_case_startedv1
+      - name: company_company_companyaddressupdated
+      - name: company_company_companycreated
       - name: company_company_companynameupdated
       - name: company_company_companyowneradded
       - name: company_company_companyownerremoved
@@ -269,7 +282,9 @@ sources:
       - name: houston_task_task_taskrejected
       - name: identity_identity_identityaddressesupdated
       - name: identity_identity_identitybirthdateupdated
+      - name: identity_identity_identitycreated
       - name: identity_identity_identitycreatedv2
+      - name: identity_identity_identitydeleted
       - name: identity_identity_identitydomesticidentifiersupdated
       - name: identity_identity_identitygenderupdated
       - name: identity_identity_identitystatusupdated
@@ -350,6 +365,8 @@ sources:
       - name: oedd_reminder_reminderstopped
       - name: onboarding_events_consumer_onboarding_consumeronboardingapprovedevent
       - name: onboarding_events_consumer_onboarding_consumeronboardingredoevent
+      - name: onboarding_events_consumer_onboarding_consumeronboardingrejectevent
+      - name: onboarding_events_consumer_onboarding_consumeronboardingstartedevent
       - name: onboarding_events_consumer_onboarding_consumeronboardingsubmittedevent
       - name: onboarding_events_consumer_onboarding_productplanselectionupdatedevent
       - name: onboarding_events_organisation_onboarding_bankcertificateonboardingdepositapprovedevent
@@ -361,12 +378,15 @@ sources:
       - name: onboarding_events_organisation_onboarding_organisationonboardingapprovedevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingredoevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingrejectevent
+      - name: onboarding_events_organisation_onboarding_organisationonboardingstartedevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingsubmittedevent
       - name: onboarding_journey_application_approvedv1
+      - name: onboarding_journey_application_cancelledv1
       - name: onboarding_journey_application_rejectedv2
       - name: onboarding_journey_application_startedv1
       - name: onboarding_journey_application_submittedv1
       - name: onboarding_journey_businessapplication_approvedv1
+      - name: onboarding_journey_businessapplication_cancelledv1
       - name: onboarding_journey_businessapplication_rejectedv1
       - name: onboarding_journey_businessapplication_startedv1
       - name: onboarding_journey_businessapplication_submittedv1
@@ -378,6 +398,8 @@ sources:
       - name: open_banking_account_accountconnectiondeletedv2
       - name: open_banking_openbanking_user_activity_openbankingnewconnectionv1
       - name: open_banking_openbanking_user_activity_openbankinguseractivityupdatedv1
+      - name: organisation_organisation_organisationcreated
+      - name: organisation_organisation_organisationcreatedv2
       - name: organisation_organisation_organisationestablisheddateset
       - name: organisation_organisation_organisationmigrated
       - name: organisation_organisation_organisationpartyadded

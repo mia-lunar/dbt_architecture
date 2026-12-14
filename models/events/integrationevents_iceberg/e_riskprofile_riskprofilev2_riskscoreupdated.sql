@@ -15,12 +15,12 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
     {{ clean_string('id') }} as payload_id,
     classification as classification,
-    riskscore as riskscore,
-    scoringreasons as scoringreasons,  -- array
-    updatereasons as updatereasons,  -- array
+    riskscore as risk_score,
+    scoringreasons as scoring_reasons, -- array
+    updatereasons as update_reasons, -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

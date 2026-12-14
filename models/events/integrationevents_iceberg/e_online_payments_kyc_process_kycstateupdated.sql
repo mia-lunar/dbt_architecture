@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('kycprocessid') }} as kycprocessid,
+    -- {{ clean_string('kycprocessid') }} as kyc_process_id,  -- hashed out: derived from _entityid (see kyc_process_id above)
     {{ clean_string('state.ProcessStartedTime') }} as state_processstartedtime,
     {{ clean_string('state.SubmittedTime') }} as state_submittedtime,
     {{ clean_string('state.PaylikeApplicationCreatedTime') }} as state_paylikeapplicationcreatedtime,

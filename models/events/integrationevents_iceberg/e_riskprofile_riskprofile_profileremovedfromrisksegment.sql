@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
     {{ clean_string('id') }} as payload_id,
-    {{ clean_string('risksegment') }} as risksegment,
+    {{ clean_string('risksegment') }} as risk_segment,
     {{ clean_string('actor') }} as actor,
     {{ clean_string('reason') }} as reason,
     _sequence,
