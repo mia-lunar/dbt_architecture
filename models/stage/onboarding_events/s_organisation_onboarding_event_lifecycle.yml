@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: s_organisation_onboarding_event_lifecycle
+    description: |
+      Event lifecycle of an organisation onboarding for analysts studying how onboardings move through their steps, including flows that are not linear (for example redone, approved after rejection, or several certificate approvals). One row per occurrence of one event (grain: id). It is the union of all eleven events of the organisation onboarding entity, and every occurrence is kept, so an onboarding redone twice has two redo rows. Only duplicate deliveries are removed (row_number = 1). It has only the columns most events share; flow_id and initiation_type are null for the events that do not have them. Details of one event are in its event model, and the current state of the onboarding is in s_organisation_onboarding. This model is not a spine: it does not fix gaps in s_organisation_onboarding.
+
+    columns:
+      - name: id
+        description: "Surrogate key of event_name and the id of the event model row. One row per occurrence of one event."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: organisation_onboarding_id
+        description: "ID of the organisation onboarding. Same value as _entityid."
+        data_tests:
+          - not_null
+
+      - name: event_name
+        description: "Which event the row is: started, submitted, approved, rejected, redo, files_to_upload, liquidity_certificate_partner_selected, bank_certificate_deposit_approved, bank_certificate_idd_approved, liquidity_certificate_deposit_approved or liquidity_certificate_idd_approved."
+        data_tests:
+          - not_null
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: flow_id
+        description: "ID of the onboarding flow. Null for liquidity_certificate_partner_selected, which has no flow."
+
+      - name: initiation_type
+        description: "How the step was initiated: automatic or manual. Null for events with no initiation type: started, submitted, files_to_upload and liquidity_certificate_partner_selected."

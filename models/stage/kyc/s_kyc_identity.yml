@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: s_kyc_identity
+    description: |
+      KYC state of an identity, one row per identity (grain identity_id). The identities come from s_identity_registry, which is used as the entity list without any union. Identities with no KYC event have nulls. Only single-value KYC attributes are included: citizenships, KYC files and tax residencies are lists and belong in separate unnested models, which are not built yet. Each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event.
+
+    columns:
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: birth_country_code
+        description: "Country the identity was born in, from KycIdentityBirthCountryUpdated."
+
+      - name: birth_country_updated_at
+        description: "Time the birth country was last updated, in Europe/Copenhagen time. From KycIdentityBirthCountryUpdated."

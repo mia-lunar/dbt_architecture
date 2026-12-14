@@ -4,6 +4,14 @@ sources:
   - name: integrationevents_iceberg
     schema: integrationevents_iceberg
     database: awsdatacatalog
+    # Freshness is checked on the partition day (event_date), not on the producer's
+    # _timestamp, so a quiet event type does not look stale. Inherited by every table
+    # below. Warn only: run with `dbt source freshness --target iceberg`.
+    config:
+      # dbt needs a timestamp here; event_date is a date, so cast it (midnight of the day).
+      loaded_at_field: "cast(event_date as timestamp)"
+      freshness:
+        warn_after: {count: 1, period: day}
     tables:
       - name: account_management_accountv2_accessadded
       - name: account_management_accountv2_accessremoved
@@ -357,6 +365,8 @@ sources:
       - name: oedd_reminder_reminderstopped
       - name: onboarding_events_consumer_onboarding_consumeronboardingapprovedevent
       - name: onboarding_events_consumer_onboarding_consumeronboardingredoevent
+      - name: onboarding_events_consumer_onboarding_consumeronboardingrejectevent
+      - name: onboarding_events_consumer_onboarding_consumeronboardingstartedevent
       - name: onboarding_events_consumer_onboarding_consumeronboardingsubmittedevent
       - name: onboarding_events_consumer_onboarding_productplanselectionupdatedevent
       - name: onboarding_events_organisation_onboarding_bankcertificateonboardingdepositapprovedevent
@@ -368,12 +378,15 @@ sources:
       - name: onboarding_events_organisation_onboarding_organisationonboardingapprovedevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingredoevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingrejectevent
+      - name: onboarding_events_organisation_onboarding_organisationonboardingstartedevent
       - name: onboarding_events_organisation_onboarding_organisationonboardingsubmittedevent
       - name: onboarding_journey_application_approvedv1
+      - name: onboarding_journey_application_cancelledv1
       - name: onboarding_journey_application_rejectedv2
       - name: onboarding_journey_application_startedv1
       - name: onboarding_journey_application_submittedv1
       - name: onboarding_journey_businessapplication_approvedv1
+      - name: onboarding_journey_businessapplication_cancelledv1
       - name: onboarding_journey_businessapplication_rejectedv1
       - name: onboarding_journey_businessapplication_startedv1
       - name: onboarding_journey_businessapplication_submittedv1

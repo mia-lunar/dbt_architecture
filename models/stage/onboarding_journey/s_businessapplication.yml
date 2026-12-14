@@ -1,0 +1,90 @@
+version: 2
+
+models:
+  - name: s_businessapplication
+    description: |
+      Current state of an onboarding journey business application, one row per business application (grain businessapplication_id). The business applications are taken from StartedV1, so this model assumes the started event holds every businessapplication_id. Relationship tests from the other business application events to StartedV1 check the assumption. The organisation subject comes from SubmittedV1, because StartedV1 has none. Each other attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null.
+
+    columns:
+      - name: businessapplication_id
+        description: "ID of the business application. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: application_id
+        description: |
+          {{ doc('application_id') }}
+          The OJS application this business application belongs to (application.flow_id in the business application events).
+
+      - name: subject_id
+        description: "ID of the subject the application is for (an organisation, identity or user relation)."
+
+      - name: subject_type
+        description: "Type of the subject: organisation, identity or user relation."
+
+      - name: subject_country_code
+        description: "Country code of the subject."
+
+      - name: organisation_subject_id
+        description: "ID of the organisation the application is for."
+
+      - name: organisation_subject_country_code
+        description: "Country code of the organisation."
+
+      - name: application_type
+        description: "Kind of application, for example business, private or bank certificate. Filter to business for Business Onboarding V3 reporting."
+
+      - name: country_code
+        description: "Country code of the application type."
+
+      - name: case_id
+        description: "FCP due-diligence case ID. From SubmittedV1, or from StartedV1 when the application has not been submitted. May be empty."
+
+      - name: started_at
+        description: "Time the business application was started, in Europe/Copenhagen time. From StartedV1."
+        data_tests:
+          - not_null
+
+      - name: submitted_at
+        description: "Time the business application was submitted, in Europe/Copenhagen time. From the latest SubmittedV1."
+
+      - name: approved_at
+        description: "Time the business application was approved, in Europe/Copenhagen time. From the latest ApprovedV1."
+
+      - name: approval_actor_id
+        description: "ID of the actor who approved the application."
+
+      - name: approval_actor_type
+        description: "Type of the actor who approved the application: employee, system or user relation."
+
+      - name: rejected_at
+        description: "Time the business application was rejected, in Europe/Copenhagen time. From the latest RejectedV1."
+
+      - name: rejection_actor_id
+        description: "ID of the actor who rejected the application."
+
+      - name: rejection_actor_type
+        description: "Type of the actor who rejected the application: employee, system or user relation."
+
+      - name: rejection_reason
+        description: "Legacy reason for the rejection. It does not contain a structured code."
+
+      - name: rejection_message
+        description: "Free-text explanation of the rejection, marked for PII redaction. Do not use it as a grouping key."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: cancelled_at
+        description: "Time the business application was cancelled, in Europe/Copenhagen time. From the latest CancelledV1."
+
+      - name: cancellation_actor_id
+        description: "ID of the actor who cancelled the application."
+
+      - name: cancellation_actor_type
+        description: "Type of the actor who cancelled the application: employee, system or user relation."
+
+      - name: cancellation_reason
+        description: "Reason the application was cancelled."

@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: s_kyc_organisation_party_skipped_file_categories_unnested
+    description: |
+      One row per element of the skipped file categories list of each organisation party, from the latest KycOrganisationPartySkippedFileCategoriesUpdated event (grain id). Built from the latest event of each organisation party with its list unnested. A organisation party whose latest event has an empty list has no rows.
+
+    columns:
+      - name: id
+        description: "Surrogate key of organisation_party_id and the element columns. Grain of the model: one element of one organisation party."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: organisation_party_id
+        description: |
+          {{ doc('organisation_party_id') }}
+        data_tests:
+          - not_null
+
+      - name: file_category
+        description: "Category of the file the entity skipped uploading."
+
+      - name: message
+        description: "Message shown for the skipped file category."
+
+      - name: skipped_file_categories_updated_at
+        description: "Time the skipped file categories list was last updated, in Europe/Copenhagen time. Same for all elements of one organisation party."

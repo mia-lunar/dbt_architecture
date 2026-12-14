@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: s_kyc_identity_tax_residencies_unnested
+    description: |
+      One row per element of the tax residencies list of each identity, from the latest KycIdentityTaxResidenciesUpdated event (grain id). Built from the latest event of each identity with its list unnested. A identity whose latest event has an empty list has no rows.
+
+    columns:
+      - name: id
+        description: "Surrogate key of identity_id and the element columns. Grain of the model: one element of one identity."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+        data_tests:
+          - not_null
+
+      - name: country_code
+        description: "Country code of one tax residency."
+
+      - name: tin
+        description: "Tax identification number in that country. Personal data."
+        config:
+          meta:
+            pii: true
+
+      - name: tax_residencies_updated_at
+        description: "Time the tax residencies list was last updated, in Europe/Copenhagen time. Same for all elements of one identity."

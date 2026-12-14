@@ -1,0 +1,133 @@
+version: 2
+
+models:
+  - name: e_onboarding_events_consumer_onboarding_consumeronboardingrejectevent
+    description: |
+      One row per consumer onboarding rejected (ConsumerOnboardingReject). The message is shown to the applicant; the internal reason and message are for Back Office and FCP and are not shown to the end user.
+
+    config:
+      meta:
+        producer: "@lunarway/squad-northstar"
+
+    columns:
+      - name: id
+        description: |
+          {{ doc('id') }}
+          Surrogate key of the entity id and sequence. One row per change to one entity.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1
+
+      - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
+          ID of the entity the event is about (the consumer onboarding). Same value as consumer_onboarding_id.
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+
+      - name: consumer_onboarding_id
+        description: "ID of the consumer onboarding. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('e_onboarding_events_consumer_onboarding_consumeronboardingstartedevent')
+                field: consumer_onboarding_id
+              config:
+                where: row_number = 1 and most_recent_sequence
+                severity: warn
+
+      - name: _domain
+        description: |
+          {{ doc('_domain') }}
+
+      - name: _entitytype
+        description: |
+          {{ doc('_entitytype') }}
+
+      - name: _eventname
+        description: |
+          {{ doc('_eventname') }}
+
+      - name: user_relation_id
+        description: |
+          {{ doc('user_relation_id') }}
+          ID of the user relation of the consumer. Internal ID, not personal data.
+
+      - name: private_party_id
+        description: |
+          {{ doc('private_party_id') }}
+          Empty for DKLB users, who are of the type personal.
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Identity of the private party. Internal ID, not personal data.
+
+      - name: country_code
+        description: "Country of the onboarding: DK, SE or NO."
+
+      - name: initiation_type
+        description: "How the step was initiated: automatic or manual."
+
+      - name: rejected_by
+        description: "Who rejected the onboarding, as sent by the producer. For manual rejections this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: message
+        description: "Message shown to the applicant explaining why they were rejected."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: reason
+        description: "Reason the system or a person rejected the applicant. Not shown to the end user."
+
+      - name: internal_reason
+        description: "Fixed text selected by Back Office or FCP for the rejection. Used by Data. Not shown to the end user."
+
+      - name: internal_message
+        description: "Free text from Back Office or FCP that elaborates on the rejection. Not shown to the end user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: flow_type
+        description: "Type of the onboarding flow."
+
+      - name: _sequence
+        description: |
+          {{ doc('_sequence') }}
+
+      - name: _timestamp
+        description: |
+          {{ doc('_timestamp') }}
+
+      - name: most_recent_sequence
+        description: |
+          {{ doc('most_recent_sequence') }}
+
+      - name: row_number
+        description: |
+          {{ doc('row_number') }}
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: event_day
+        description: |
+          {{ doc('event_day') }}

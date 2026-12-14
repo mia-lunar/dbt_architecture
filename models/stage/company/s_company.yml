@@ -9,14 +9,13 @@ models:
       - name: company_id
         description: |
           {{ doc('company_id') }}
-          {{ doc('organisation_id') }}
           Grain of the model.
         data_tests:
           - not_null
           - unique
 
       - name: company_number
-        description: "Company number of the company in its country. Unique within the country. Same as the cvr_number"
+        description: "Company number of the company in its country. Unique within the country."
         config:
           meta:
             pii: true
@@ -25,9 +24,7 @@ models:
         description: "Country code of the company: DK, NO or SE."
 
       - name: owner_id
-        description: |
-          {{ doc('user_relation_id') }}
-          ID of the owner of the company when it was created. Maps to user_relation_id
+        description: "ID of the owner of the company when it was created."
 
       - name: created_at
         description: "Time the company was created, in Europe/Copenhagen time. From CompanyCreated."

@@ -52,6 +52,48 @@ The tests check the grain of each model and the links between them.
 
 Tests run as part of a normal build. A failing test (an error) stops the models downstream of it. A warning is reported but does not stop the build.
 
+## Data catalogue
+
+The catalogue is dbt's docs site: lineage, model and column descriptions, and meta, built from
+the yml files. It runs on your machine only.
+
+```
+scripts/docs_site.sh          # generates the site and serves it at http://localhost:8080
+scripts/docs_site.sh 8081     # another port
+```
+
+Build the models first (the catalog reads column types from the iceberg schema). Stop the
+server with Ctrl+C. Nothing is published.
+
+## Data quality monitoring
+
+[Elementary](https://www.elementary-data.com/) (open source) watches the project. Its dbt
+package, listed in `packages.yml`, stores every run, every test result and the project
+metadata in tables next to the models. The `edr` command line tool reads those tables and
+builds an HTML report and alerts.
+
+Where the tables end up: on the `iceberg` target everything lives in the one schema from the
+profile (see `generate_schema_name`), so the Elementary tables sit next to the models. On the
+other targets they go to `<schema>_elementary`.
+
+Set up once per schema:
+
+1. `dbt deps`
+2. `dbt run --select elementary --target iceberg` creates the (mostly empty) Elementary tables.
+3. Run tests as usual. Results are collected by the `elementary_materialization.sql` macro
+   and the package's on-run-end hooks, so no extra step is needed after the first run.
+
+Use the report:
+
+```
+pip install 'elementary-data[dbt1-redshift]'    # in a separate environment from dbt
+edr report --profile-target iceberg --project-dir . --profiles-dir .
+```
+
+`edr` uses the `elementary` profile in `profiles.yml`, which mirrors the dbt targets. Anomaly
+tests (for example `elementary.volume_anomalies`, `elementary.freshness_anomalies`) can be
+added to a model's yml when wanted. They are not added yet.
+
 ## Getting started
 
 You need access to the AWS account and the Redshift cluster, and a schema of your own to write
@@ -71,7 +113,7 @@ to. Ask the data team for the details.
 dbt_architecture/
 ├── dbt_project.yml           Project settings: layer schemas and materialisations
 ├── profiles.yml              Connection targets: dev, iceberg and prod
-├── packages.yml              dbt packages used by the project
+├── packages.yml              dbt packages used by the project (dbt_utils, elementary)
 ├── .env.example              Template for the environment variables
 ├── macros/                   Reusable SQL, mostly copied from the Hubble repository
 ├── models/

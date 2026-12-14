@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: s_kyc_organisation_payment_options_unnested
+    description: |
+      One row per element of the payment options list of each organisation, from the latest KycOrganisationPaymentOptionsUpdated event (grain id). Built from the latest event of each organisation with its list unnested. A organisation whose latest event has an empty list has no rows.
+
+    columns:
+      - name: id
+        description: "Surrogate key of organisation_id and the element columns. Grain of the model: one element of one organisation."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: organisation_id
+        description: |
+          {{ doc('organisation_id') }}
+        data_tests:
+          - not_null
+
+      - name: payment_option
+        description: "One payment option the organisation accepts."
+
+      - name: payment_options_updated_at
+        description: "Time the payment options list was last updated, in Europe/Copenhagen time. Same for all elements of one organisation."

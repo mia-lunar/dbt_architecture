@@ -38,6 +38,13 @@ models:
           - unique:
               config:
                 where: row_number = 1 and most_recent_sequence
+          - relationships:
+              arguments:
+                to: ref('e_userrelation_userrelation_userrelationcreatedv3')
+                field: user_relation_id
+              config:
+                where: row_number = 1 and most_recent_sequence
+                severity: warn
 
       - name: _domain
         description: |
@@ -50,11 +57,6 @@ models:
       - name: _eventname
         description: |
           {{ doc('_eventname') }}
-
-      - name: user_relation_id
-        description: |
-          {{ doc('user_relation_id') }}
-          ID of the user relation, as sent in the payload.
 
       - name: identity_id
         description: |

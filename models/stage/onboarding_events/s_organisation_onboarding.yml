@@ -1,0 +1,146 @@
+version: 2
+
+models:
+  - name: s_organisation_onboarding
+    description: |
+      Current state of an organisation onboarding, one row per organisation onboarding (grain organisation_onboarding_id). The onboardings are taken from OrganisationOnboardingStarted, the first event of the entity, so this model assumes the started event holds every organisation_onboarding_id. Relationship tests from the other organisation onboarding events to the started event check the assumption. The organisation and party come from OrganisationOnboardingSubmitted and are null until the onboarding is submitted. Each other attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null. The redo screens and the files to upload are lists and belong in separate unnested models.
+
+    columns:
+      - name: organisation_onboarding_id
+        description: "ID of the organisation onboarding. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: user_id
+        description: |
+          {{ doc('user_id') }}
+          ID of the user who started the onboarding.
+
+      - name: country_code
+        description: "Country of the onboarding: DK, SE or NO."
+
+      - name: device_id
+        description: "ID of the device the onboarding was started on."
+
+      - name: device_os
+        description: "Operating system of the device the onboarding was started on."
+
+      - name: flow_id
+        description: "ID of the onboarding flow."
+
+      - name: flow_subtype
+        description: "Subtype of the onboarding flow."
+
+      - name: started_at
+        description: "Time the onboarding was started, in Europe/Copenhagen time. From OrganisationOnboardingStarted."
+        data_tests:
+          - not_null
+
+      - name: organisation_id
+        description: |
+          {{ doc('organisation_id') }}
+          From OrganisationOnboardingSubmitted. Null until the onboarding is submitted.
+
+      - name: organisation_party_id
+        description: |
+          {{ doc('organisation_party_id') }}
+          The organisation party of the applicant. From OrganisationOnboardingSubmitted.
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Identity of the organisation party. Internal ID, not personal data.
+
+      - name: organisation_party_role
+        description: "Role of the organisation party in the organisation, e.g. owner."
+
+      - name: submitted_at
+        description: "Time the onboarding was submitted, in Europe/Copenhagen time. From the latest OrganisationOnboardingSubmitted."
+
+      - name: approved_at
+        description: "Time the onboarding was approved, in Europe/Copenhagen time. From the latest OrganisationOnboardingApproved."
+
+      - name: approved_by
+        description: "Who approved the onboarding, as sent by the producer. For manual approvals this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: approval_initiation_type
+        description: "How the approval was initiated: automatic or manual."
+
+      - name: rejected_at
+        description: "Time the onboarding was rejected, in Europe/Copenhagen time. From the latest OrganisationOnboardingReject."
+
+      - name: rejected_by
+        description: "Who rejected the onboarding, as sent by the producer. For manual rejections this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: rejection_initiation_type
+        description: "How the rejection was initiated: automatic or manual."
+
+      - name: rejection_reason
+        description: "Reason the system or a person rejected the applicant. Not shown to the end user."
+
+      - name: rejection_message
+        description: "Message shown to the applicant explaining why they were rejected."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: rejection_internal_reason
+        description: "Fixed text selected by Back Office or FCP for the rejection. Used by Data. Not shown to the end user."
+
+      - name: rejection_internal_message
+        description: "Free text from Back Office or FCP that elaborates on the rejection. Not shown to the end user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: redo_at
+        description: "Time of the latest redo request, in Europe/Copenhagen time. From the latest OrganisationOnboardingRedo."
+
+      - name: redo_by
+        description: "Who requested the redo, as sent by the producer. For manual redos this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: redo_initiation_type
+        description: "How the redo was initiated: automatic or manual."
+
+      - name: redo_reason
+        description: "Reason for the redo. Not shown to the end user."
+
+      - name: redo_message
+        description: "Message shown to the applicant explaining the redo."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: liquidity_certificate_partner
+        description: "Partner selected for the liquidity certificate."
+
+      - name: liquidity_certificate_partner_selected_at
+        description: "Time the liquidity certificate partner was selected, in Europe/Copenhagen time. From the latest LiquidityCertificatePartnerSelected."
+
+      - name: bank_certificate_deposit_approved_at
+        description: "Time the bank certificate deposit was approved, in Europe/Copenhagen time. From the latest BankCertificateOnboardingDepositApproved."
+
+      - name: bank_certificate_idd_approved_at
+        description: "Time the bank certificate IDD was approved, in Europe/Copenhagen time. From the latest BankCertificateOnboardingIddApproved."
+
+      - name: liquidity_certificate_deposit_approved_at
+        description: "Time the liquidity certificate deposit was approved, in Europe/Copenhagen time. From the latest LiquidityCertificateOnboardingDepositApproved."
+
+      - name: liquidity_certificate_idd_approved_at
+        description: "Time the liquidity certificate IDD was approved, in Europe/Copenhagen time. From the latest LiquidityCertificateOnboardingIddApproved."
