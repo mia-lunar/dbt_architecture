@@ -26,6 +26,10 @@ dbt_architecture:
       threads: 4
       sslmode: prefer
       keepalives_idle: 240
+      # Lets dbt query across databases (dbt_defer models, awsdatacatalog sources).
+      # Without it `dbt docs generate` fails with "Cross-db references allowed only
+      # in redshift RA3.* node".
+      ra3_node: true
 
     # Native Iceberg tables in awsdatacatalog (e.g. the integrationevents_iceberg
     # sources). Uses iam_role, which maps the session to a Redshift IAM role user
@@ -45,6 +49,7 @@ dbt_architecture:
       threads: 4
       sslmode: prefer
       keepalives_idle: 240
+      ra3_node: true
 
     prod:
       type: redshift
