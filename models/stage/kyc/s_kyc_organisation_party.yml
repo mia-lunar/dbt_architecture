@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: s_kyc_organisation_party
+    description: |
+      KYC state of an organisation party, one row per organisation party (grain organisation_party_id). The organisation parties come from OrganisationPartyCreated, so this model assumes that event holds every organisation_party_id. Relationship tests from the KYC organisation party events check the assumption. Only single-value KYC attributes are included: KYC files, other income sources and skipped file categories are lists and belong in separate unnested models, which are not built yet. Each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event.
+
+    columns:
+      - name: organisation_party_id
+        description: |
+          {{ doc('organisation_party_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: other_income_description
+        description: "Description of the other income."
+
+      - name: other_income_updated_at
+        description: "Time the other income was last updated, in Europe/Copenhagen time."

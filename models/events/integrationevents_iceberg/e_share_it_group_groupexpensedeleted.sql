@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('expenseid') }} as expenseid,
-    {{ clean_string('groupid') }} as groupid,
-    {{ clean_string('deletedbyuserid') }} as deletedbyuserid,
+    {{ clean_string('expenseid') }} as expense_id,
+    -- {{ clean_string('groupid') }} as group_id,  -- hashed out: derived from _entityid (see group_id above)
+    {{ clean_string('deletedbyuserid') }} as deleted_by_user_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

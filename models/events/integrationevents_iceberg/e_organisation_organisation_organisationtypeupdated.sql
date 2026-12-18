@@ -15,10 +15,10 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
+    -- {{ clean_string('organisationid') }} as organisation_id,  -- hashed out: derived from _entityid (see organisation_id above)
     {{ clean_string('"type"') }} as "type",
     {{ clean_string('category') }} as category,
-    {{ clean_string('countrycode') }} as countrycode,
+    {{ clean_string('countrycode') }} as country_code,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

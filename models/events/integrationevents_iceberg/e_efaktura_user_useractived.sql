@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    happenedat as happenedat,
-    {{ clean_string('userid') }} as userid,
-    existingefakturauser as existingefakturauser,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
+    -- {{ clean_string('userid') }} as user_id,  -- hashed out: derived from _entityid (see user_id above)
+    existingefakturauser as existing_efaktura_user,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

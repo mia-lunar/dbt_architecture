@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: s_riskprofile_scoring_reasons_unnested
+    description: |
+      Scoring reasons of a risk profile, one row per risk profile and scoring reason (grain id = riskprofile_id and scoring_reason). Built from the latest RiskScoreUpdated (riskprofilev2) event of each profile (row_number = 1 and most_recent_sequence), with its scoring_reasons array unnested into rows. A reason repeated in the list gives one row. A profile whose latest event has an empty list has no rows. Join to s_riskprofile on riskprofile_id.
+
+    columns:
+      - name: id
+        description: "Surrogate key of riskprofile_id and scoring_reason. Grain of the model: one row per scoring reason of one risk profile."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: riskprofile_id
+        description: "ID of the risk profile. Same value as _entityid."
+        data_tests:
+          - not_null
+
+      - name: scoring_reason
+        description: "Human-readable reason for the score, one element of the scoring_reasons list."
+        data_tests:
+          - not_null
+
+      - name: risk_score_updated_at
+        description: "Time the risk score was last updated, in Europe/Copenhagen time. From the latest RiskScoreUpdated. Same for all reasons of a profile."

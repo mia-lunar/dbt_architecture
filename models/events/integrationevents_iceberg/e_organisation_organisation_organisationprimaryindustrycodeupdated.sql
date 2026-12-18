@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
+    -- {{ clean_string('organisationid') }} as organisation_id,  -- hashed out: derived from _entityid (see organisation_id above)
     {{ clean_string('primaryindustrycode."Value"') }} as primaryindustrycode_value,
     {{ clean_string('primaryindustrycode.Description') }} as primaryindustrycode_description,
     _sequence,

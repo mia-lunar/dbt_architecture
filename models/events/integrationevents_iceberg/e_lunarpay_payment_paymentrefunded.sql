@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('transactionlifecycleid') }} as transactionlifecycleid,
+    {{ clean_string('transactionlifecycleid') }} as transaction_lifecycle_id,
     amount as amount,
     {{ clean_string('currency') }} as currency,
     {{ clean_string('reason') }} as reason,

@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: s_account_registry
+    description: |
+      Registry of every account known to the accounts service, one row per account. Unions the account ids from AccountCreatedEvent (e_accounts_account_createdevent), AdditionalAccountCreatedV2 (e_accounts_view_accounts_view_additionalaccountcreatedv2) and PrimaryAccountUpdatedForUser (e_accounts_view_account_primaryaccountupdatedforuser). Use this as the entity list for stage models about accounts. s_account uses this model as its main table.
+
+    columns:
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique

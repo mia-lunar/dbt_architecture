@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('taskid') }} as taskid,
-    {{ clean_string('approvedby') }} as approvedby,
+    -- {{ clean_string('taskid') }} as task_id,  -- hashed out: derived from _entityid (see task_id above)
+    {{ clean_string('approvedby') }} as approved_by,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

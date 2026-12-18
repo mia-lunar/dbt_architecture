@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('clientid') }} as clientid,
+    {{ clean_string('clientid') }} as client_id,
     {{ clean_string('"date"') }} as "date",
-    accountstatuses as accountstatuses,  -- array
+    accountstatuses as account_statuses, -- array
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userid') }} as userid,
-    happenedat as happenedat,
+    {{ clean_string('userid') }} as user_id,
+    -- happenedat as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

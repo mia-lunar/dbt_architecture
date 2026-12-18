@@ -4,6 +4,8 @@ models:
   - name: e_international_payments_incomingtransfer_reconciledv3
     columns:
       - name: id
+        description: |
+          {{ doc('id') }}
         data_tests:
           - not_null
           - unique:
@@ -11,6 +13,8 @@ models:
                 where: row_number = 1
 
       - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
         data_tests:
           - not_null
           - unique:
@@ -25,61 +29,50 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: _domain
-
+        description: |
+          {{ doc('_domain') }}
       - name: _entitytype
-
+        description: |
+          {{ doc('_entitytype') }}
       - name: _eventname
-
+        description: |
+          {{ doc('_eventname') }}
       - name: transfer_id
-
+        description: |
+          {{ doc('transfer_id') }}
       - name: transfer_tracking_references_end_to_end_id
-
       - name: transfer_tracking_references_sender_reference_id
-
       - name: transfer_tracking_references_instruction_id
-
       - name: transfer_tracking_references_uetr
-
       - name: transfer_sender_name
-
       - name: transfer_sender_address
-
       - name: transfer_sender_account_number
-
       - name: transfer_sender_bic
-
       - name: transfer_sender_message
-
       - name: transfer_type
-
       - name: transfer_receiver_name
-
       - name: transfer_receiver_address
-
       - name: transfer_receiver_account_number
-
       - name: transfer_receiver_bic
-
       - name: transfer_transfer_amount_value
-
       - name: transfer_transfer_amount_currency
-
       - name: transfer_cost_type
-
       - name: transfer_payload_file_reference
-
       - name: correspondent_reference_id
-
       - name: booking_time
-
       - name: _sequence
-
+        description: |
+          {{ doc('_sequence') }}
       - name: _timestamp
-
+        description: |
+          {{ doc('_timestamp') }}
       - name: most_recent_sequence
-
+        description: |
+          {{ doc('most_recent_sequence') }}
       - name: row_number
-
+        description: |
+          {{ doc('row_number') }}
       - name: happened_at
-
+        description: |
+          {{ doc('happened_at') }}
       - name: event_day

@@ -11,12 +11,12 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
-    _entityid as userrelation_id,
+    _entityid as user_relation_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userrelationid') }} as userrelationid,
-    {{ clean_string('identityid') }} as identityid,
+    -- {{ clean_string('userrelationid') }} as user_relation_id,  -- hashed out: derived from _entityid (see user_relation_id above)
+    {{ clean_string('identityid') }} as identity_id,
     {{ clean_string('userrelationtype."Type"') }} as userrelationtype_type,
     {{ clean_string('userrelationtype.CountryCode') }} as userrelationtype_countrycode,
     _sequence,

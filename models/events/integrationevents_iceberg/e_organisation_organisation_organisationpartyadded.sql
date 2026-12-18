@@ -15,10 +15,10 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
-    {{ clean_string('organisationpartyid') }} as organisationpartyid,
-    {{ clean_string('identityid') }} as identityid,
-    {{ clean_string('countrycode') }} as countrycode,
+    -- {{ clean_string('organisationid') }} as organisation_id,  -- hashed out: derived from _entityid (see organisation_id above)
+    {{ clean_string('organisationpartyid') }} as organisation_party_id,
+    {{ clean_string('identityid') }} as identity_id,
+    {{ clean_string('countrycode') }} as country_code,
     roles as roles,  -- array
     _sequence,
     _timestamp,

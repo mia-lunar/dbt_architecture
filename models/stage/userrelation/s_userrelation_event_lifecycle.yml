@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: s_userrelation_event_lifecycle
+    description: |
+      Event lifecycle of a user relation for analysts studying how user relations move through their steps, including flows that are not linear (for example a type updated after activation, or a user relation closed and then deleted). One row per occurrence of one event (grain: id). It is the union of all seven events of the user relation entity (created, signed up, activated, inactivated, closed, deleted, type updated), and every occurrence is kept. Only duplicate deliveries are removed (row_number = 1). user_relation_type and country_code are the values carried by that event, so for type_updated they are the type after the update; they are null for inactivated, which carries neither. Details of one event are in its event model, and the current state of the user relation is in s_userrelation. This model is not a spine: it does not fix gaps in s_userrelation.
+
+    columns:
+      - name: id
+        description: "Surrogate key of event_name and the id of the event model row. One row per occurrence of one event."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: user_relation_id
+        description: |
+          {{ doc('user_relation_id') }}
+
+      - name: event_name
+        description: "Which event the row is: created, signed_up, activated, inactivated, closed, deleted or type_updated."
+        data_tests:
+          - not_null
+
+      - name: happened_at
+        description: |
+          {{ doc('happened_at') }}
+
+      - name: user_relation_type
+        description: "Type of the user relation carried by the event. For type_updated, the type after the update. Null for inactivated."
+
+      - name: country_code
+        description: "Country code carried by the event. For type_updated, the country code after the update. Null for inactivated."

@@ -15,9 +15,9 @@ select
     _domain,
     _entitytype,
     _eventname,
-    paymentoptions as paymentoptions,  -- array
-    {{ clean_string('cashpercentage') }} as cashpercentage,
-    {{ clean_string('cashusagedescription') }} as cashusagedescription,
+    paymentoptions as payment_options, -- array
+    {{ clean_string('cashpercentage') }} as cash_percentage,
+    {{ clean_string('cashusagedescription') }} as cash_usage_description,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

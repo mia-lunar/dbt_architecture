@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('organisationid') }} as organisationid,
-    {{ clean_string('legacyorganisationid') }} as legacyorganisationid,
+    -- {{ clean_string('organisationid') }} as organisation_id,  -- hashed out: derived from _entityid (see organisation_id above)
+    {{ clean_string('legacyorganisationid') }} as legacy_organisation_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

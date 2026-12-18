@@ -15,8 +15,8 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('companyid') }} as companyid,
-    {{ clean_string('companyname') }} as companyname,
+    -- {{ clean_string('companyid') }} as company_id,  -- hashed out: derived from _entityid (see company_id above)
+    {{ clean_string('companyname') }} as company_name,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

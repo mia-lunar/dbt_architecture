@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: s_organisation
+    description: |
+      Current state of an organisation, one row per organisation (grain organisation_id). The organisations are taken from OrganisationCreatedV2, so this model assumes V2 holds every organisation_id. A relationship test from OrganisationCreated to OrganisationCreatedV2 checks the assumption. Each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), except created_at, which is the first OrganisationCreated event. Attributes with no event of their own are null. Statuses and secondary industry codes are lists and belong in separate unnested models.
+
+    columns:
+      - name: organisation_id
+        description: |
+          {{ doc('organisation_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: organisation_number
+        description: "Organisation number of the organisation in its country. Unique within the country."
+        config:
+          meta:
+            pii: true
+
+      - name: country_code
+        description: "Country code of the organisation or party: DK, NO or SE."
+
+      - name: created_at
+        description: "Time the organisation was created, in Europe/Copenhagen time. From the first OrganisationCreated event of the organisation."
+        data_tests:
+          - not_null
+
+      - name: type
+        description: "Type of the organisation, named in the local language of its country."
+
+      - name: category
+        description: "Category of the organisation, for example SoleProprietorShip."
+
+      - name: primary_industry_code_value
+        description: "Value of the primary industry code."
+
+      - name: primary_industry_code_description
+        description: "Description of the primary industry code."
+
+      - name: registration_date
+        description: "Registration date of the organisation, in RFC 3339 format."
+      - name: established_date
+        description: "Date the organisation was established, in RFC 3339 format."

@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('couriergoodsweight') }} as couriergoodsweight,
+    {{ clean_string('couriergoodsweight') }} as courier_goods_weight,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

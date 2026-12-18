@@ -4,6 +4,8 @@ models:
   - name: e_legacy_loan_management_loan_deferrejected
     columns:
       - name: id
+        description: |
+          {{ doc('id') }}
         data_tests:
           - not_null
           - unique:
@@ -11,6 +13,8 @@ models:
                 where: row_number = 1
 
       - name: _entityid
+        description: |
+          {{ doc('_entityid') }}
         data_tests:
           - not_null
           - unique:
@@ -18,20 +22,25 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: _domain
-
+        description: |
+          {{ doc('_domain') }}
       - name: _entitytype
-
+        description: |
+          {{ doc('_entitytype') }}
       - name: _eventname
-
+        description: |
+          {{ doc('_eventname') }}
       - name: user_id
-
+        description: |
+          {{ doc('user_id') }}
       - name: payload_id
-
       - name: application_id
-
+        description: |
+          {{ doc('application_id') }}
       - name: pay_later_id
-
       - name: loan_id
+        description: |
+          {{ doc('loan_id') }}
         data_tests:
           - not_null
           - unique:
@@ -39,17 +48,22 @@ models:
                 where: row_number = 1 and most_recent_sequence
 
       - name: transaction_id
-
+        description: |
+          {{ doc('transaction_id') }}
       - name: rejected_at
-
       - name: _sequence
-
+        description: |
+          {{ doc('_sequence') }}
       - name: _timestamp
-
+        description: |
+          {{ doc('_timestamp') }}
       - name: most_recent_sequence
-
+        description: |
+          {{ doc('most_recent_sequence') }}
       - name: row_number
-
+        description: |
+          {{ doc('row_number') }}
       - name: happened_at
-
+        description: |
+          {{ doc('happened_at') }}
       - name: event_day

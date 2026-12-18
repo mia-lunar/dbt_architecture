@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: s_account
+    description: |
+      Current state of an account, one row per account (grain account_id). The accounts are taken from s_account_registry, which unions CreatedEvent and AdditionalAccountCreatedV2. Attributes from CreatedEvent (origin_country_code, created_at) are null for accounts with no CreatedEvent, which is an additional account. A relationship test from UpdatedEventV4 to CreatedEvent checks the update events. A created account is not necessarily in the ledger system yet; it is pending activation until the ledger system has processed it. Currency, state and ledger system are the latest values from UpdatedEventV4 (row_number = 1 and most_recent_sequence). Accounts with no UpdatedEventV4 get null for them. Owners are a list and belong in s_account_owners_unnested.
+
+    columns:
+      - name: account_id
+        description: |
+          {{ doc('account_id') }}
+          Grain of the model.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: origin_country_code
+        description: "Country the account belongs to, ISO 3166-1 alpha-2 (DK, SE or NO). The account is subject to this country's jurisdiction."
+
+      - name: created_at
+        description: "Time the account was created, in Europe/Copenhagen time. From CreatedEvent. For accounts with no CreatedEvent (additional accounts only), the time of their AdditionalAccountCreatedV2 event. Null when the account has neither."
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+
+      - name: currency
+        description: "Currency of the account, ISO 4217 (e.g. DKK, SEK or NOK)."
+
+      - name: state
+        description: "State of the account: pending activation, active, pending closure or closed."
+
+      - name: ledger_system
+        description: "Ledger system that holds the account: BEC or Vault."
+
+      - name: ledger_system_account_type
+        description: "Account type in the ledger system (LedgerSystemAccountType), e.g. payment account, savings account or system account."
+
+      - name: updated_at
+        description: "Time the account was last updated, in Europe/Copenhagen time. From the latest UpdatedEventV4. Null when the account has no update event."
+
+      - name: primary_user_id
+        description: "ID of the user for whom this account is the primary account. From the latest PrimaryAccountUpdatedForUser. Internal ID, not personal data. Null when the account has no such event."
+
+      - name: primary_account_updated_at
+        description: "Time the account's primary-account status was last updated, in Europe/Copenhagen time. From the latest PrimaryAccountUpdatedForUser. Null when the account has no such event."
+
+      - name: additional_account_user_id
+        description: "ID of the user who created the account as an additional account. From AdditionalAccountCreatedV2. Internal ID, not personal data. Null for accounts that are not additional accounts."
+
+      - name: payment_type
+        description: "How the user pays for the additional account: subscription or included in the user's plan."
+
+      - name: account_type
+        description: "Type of the account created, e.g. DKNB, DKNBB, a DKLB variant or external. Empty when the producer does not set it."
+
+      - name: additional_account_created_at
+        description: "Time the account was created as an additional account, in Europe/Copenhagen time. From AdditionalAccountCreatedV2. Null for accounts that are not additional accounts."

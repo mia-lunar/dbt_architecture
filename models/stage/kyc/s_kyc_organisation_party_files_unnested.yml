@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: s_kyc_organisation_party_files_unnested
+    description: |
+      One row per element of the files list of each organisation party, from the latest KycOrganisationPartyKycFilesUpdated event (grain id). Built from the latest event of each organisation party with its list unnested. A organisation party whose latest event has an empty list has no rows.
+
+    columns:
+      - name: id
+        description: "Surrogate key of organisation_party_id and the element columns. Grain of the model: one element of one organisation party."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: organisation_party_id
+        description: |
+          {{ doc('organisation_party_id') }}
+        data_tests:
+          - not_null
+
+      - name: file_id
+        description: "ID of the KYC file."
+
+      - name: category
+        description: "Category of the KYC file."
+
+      - name: internal_file_name
+        description: "Internal name of the KYC file. Treated as personal data."
+        config:
+          meta:
+            pii: true
+
+      - name: upload_source
+        description: "Where the KYC file was uploaded from."
+
+      - name: content_type
+        description: "Content type of the KYC file."
+
+      - name: files_updated_at
+        description: "Time the files list was last updated, in Europe/Copenhagen time. Same for all elements of one organisation party."

@@ -1,0 +1,126 @@
+version: 2
+
+models:
+  - name: s_consumer_onboarding
+    description: |
+      Current state of a consumer onboarding, one row per consumer onboarding (grain consumer_onboarding_id). The onboardings are taken from ConsumerOnboardingStarted, so this model assumes the started event holds every consumer_onboarding_id. Relationship tests from the other consumer onboarding events to the started event check the assumption. The party ids come from ConsumerOnboardingSubmitted. Each other attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null. The redo screens are a list and belong in a separate unnested model.
+
+    columns:
+      - name: consumer_onboarding_id
+        description: "ID of the consumer onboarding. Same value as _entityid."
+        data_tests:
+          - not_null
+          - unique
+
+      - name: user_relation_id
+        description: |
+          {{ doc('user_relation_id') }}
+          ID of the user relation of the consumer. Internal ID, not personal data.
+
+      - name: private_party_id
+        description: |
+          {{ doc('private_party_id') }}
+          Empty for DKLB users, who are of the type personal.
+
+      - name: identity_id
+        description: |
+          {{ doc('identity_id') }}
+          Identity of the private party. Internal ID, not personal data.
+
+      - name: country_code
+        description: "Country of the onboarding: DK, SE or NO."
+
+      - name: device_id
+        description: "ID of the device the onboarding was started on."
+
+      - name: flow_id
+        description: "ID of the onboarding flow."
+
+      - name: started_at
+        description: "Time the onboarding was started, in Europe/Copenhagen time. From ConsumerOnboardingStarted."
+        data_tests:
+          - not_null
+
+      - name: submitted_at
+        description: "Time the onboarding was submitted, in Europe/Copenhagen time. From the latest ConsumerOnboardingSubmitted."
+
+      - name: approved_at
+        description: "Time the onboarding was approved, in Europe/Copenhagen time. From the latest ConsumerOnboardingApproved."
+
+      - name: approved_by
+        description: "Who approved the onboarding, as sent by the producer. For manual approvals this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: approval_initiation_type
+        description: "How the approval was initiated: automatic or manual."
+
+      - name: rejected_at
+        description: "Time the onboarding was rejected, in Europe/Copenhagen time. From the latest ConsumerOnboardingReject."
+
+      - name: rejected_by
+        description: "Who rejected the onboarding, as sent by the producer. For manual rejections this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: rejection_initiation_type
+        description: "How the rejection was initiated: automatic or manual."
+
+      - name: rejection_reason
+        description: "Reason the system or a person rejected the applicant. Not shown to the end user."
+
+      - name: rejection_message
+        description: "Message shown to the applicant explaining why they were rejected."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: rejection_internal_reason
+        description: "Fixed text selected by Back Office or FCP for the rejection. Used by Data. Not shown to the end user."
+
+      - name: rejection_internal_message
+        description: "Free text from Back Office or FCP that elaborates on the rejection. Not shown to the end user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: redo_at
+        description: "Time of the latest redo request, in Europe/Copenhagen time. From the latest ConsumerOnboardingRedo."
+
+      - name: redo_by
+        description: "Who requested the redo, as sent by the producer. For manual redos this is the email of the Houston user."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: redo_initiation_type
+        description: "How the redo was initiated: automatic or manual."
+
+      - name: redo_reason
+        description: "Reason for the redo. Not shown to the end user."
+
+      - name: redo_message
+        description: "Message shown to the applicant explaining the redo."
+        config:
+          meta:
+            redact: true
+            pii: true
+
+      - name: selected_product_plan_identifier
+        description: "Product plan the user selected."
+
+      - name: default_selected_product_plan_identifier
+        description: "Default product plan for the user before the selection."
+
+      - name: promo_code
+        description: "Promo code entered with the product plan selection."
+
+      - name: product_plan_selection_updated_at
+        description: "Time of the latest product plan selection, in Europe/Copenhagen time. From the latest ProductPlanSelectionUpdated."

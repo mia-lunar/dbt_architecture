@@ -15,7 +15,7 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('userid') }} as userid,
+    {{ clean_string('userid') }} as user_id,
     {{ clean_string('relation') }} as relation,
     {{ clean_string('"time"') }} as "time",
     _sequence,

@@ -20,3 +20,10 @@ models:
     +persist_docs:
       relation: true
       columns: true
+
+  # Elementary data observability. Its result tables are built in the <target schema>_elementary
+  # schema, except on the iceberg target, where generate_schema_name keeps everything in the one
+  # schema from the profile. Keep global materialisation settings under dbt_architecture above:
+  # Elementary needs some of its models to be incremental tables.
+  elementary:
+    +schema: "elementary"

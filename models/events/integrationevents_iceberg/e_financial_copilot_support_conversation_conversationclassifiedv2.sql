@@ -18,7 +18,7 @@ select
     {{ clean_string('id') }} as payload_id,
     {{ clean_string('"key"') }} as "key",
     {{ clean_string('"group"') }} as "group",
-    {{ clean_string('subgroup') }} as subgroup,
+    {{ clean_string('subgroup') }} as sub_group,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

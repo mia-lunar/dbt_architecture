@@ -11,13 +11,13 @@
 select
     {{ generate_surrogate_key(["_entityid", "_sequence"]) }} as id,  -- grain: one change to one entity
     _entityid,  -- required by unflagSupersededSequences()
-    _entityid as privateparty_id,
+    _entityid as private_party_id,
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('privatepartyid') }} as privatepartyid,
-    {{ clean_string('identityid') }} as identityid,
-    {{ clean_string('countrycode') }} as countrycode,
+    -- {{ clean_string('privatepartyid') }} as private_party_id,  -- hashed out: derived from _entityid (see private_party_id above)
+    {{ clean_string('identityid') }} as identity_id,
+    {{ clean_string('countrycode') }} as country_code,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,

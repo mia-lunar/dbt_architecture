@@ -1,0 +1,80 @@
+version: 2
+
+models:
+  - name: s_kyc_organisation
+    description: |
+      KYC state of an organisation, one row per organisation (grain organisation_id). The organisations come from OrganisationCreatedV2, the same spine as s_organisation, so this model assumes that event holds every organisation_id. Relationship tests from the KYC organisation events check the assumption. Only single-value KYC attributes are included. Beneficial owners, industries, KYC files, online presences, skipped file categories and tax residencies are lists, and so are the list parts of payment options, sales outlets and switching-bank reasons. Those belong in separate unnested models, which are not built yet. Each attribute is the latest value from its own event (row_number = 1 and most_recent_sequence), with the time of that event. Attributes with no event of their own are null.
+
+    columns:
+      - name: organisation_id
+        description: |
+          {{ doc('organisation_id') }}
+        data_tests:
+          - not_null
+          - unique
+
+      - name: business_description
+        description: "Business description of the organisation."
+
+      - name: business_description_updated_at
+        description: "Time the business description was last updated, in Europe/Copenhagen time."
+
+      - name: courier_goods_weight
+        description: "Courier goods weight of the organisation, as provided."
+
+      - name: courier_goods_weight_updated_at
+        description: "Time the courier goods weight was last updated, in Europe/Copenhagen time."
+
+      - name: fatca_crs_status
+        description: "FATCA/CRS status of the organisation."
+
+      - name: fatca_crs_status_updated_at
+        description: "Time the FATCA and CRS status was last updated, in Europe/Copenhagen time."
+
+      - name: incoming_transfers_expected
+        description: "Whether incoming international transfers are expected, from KycOrganisationIncomingInternationalTransfersUpdated."
+
+      - name: incoming_transfers_reason
+        description: "Reason for the expected incoming international transfers."
+
+      - name: incoming_transfers_amount_per_year
+        description: "Amount of incoming international transfers per year, as sent by the producer."
+
+      - name: incoming_transfers_per_year
+        description: "Number of incoming international transfers per year."
+
+      - name: incoming_transfers_updated_at
+        description: "Time the incoming international transfers were last updated, in Europe/Copenhagen time."
+
+      - name: intended_engagement
+        description: "Intended engagement of the organisation with the bank."
+
+      - name: intended_engagement_updated_at
+        description: "Time the intended engagement was last updated, in Europe/Copenhagen time."
+
+      - name: number_of_employees
+        description: "Number of employees of the organisation."
+
+      - name: number_of_employees_updated_at
+        description: "Time the number of employees was last updated, in Europe/Copenhagen time."
+
+      - name: payment_options_cash_percentage
+        description: "Share of cash in the payment options of the organisation, from KycOrganisationPaymentOptionsUpdated."
+
+      - name: payment_options_cash_usage_description
+        description: "Description of how cash is used, from KycOrganisationPaymentOptionsUpdated."
+
+      - name: payment_options_updated_at
+        description: "Time the payment options were last updated, in Europe/Copenhagen time."
+
+      - name: sales_outlets_other_description
+        description: "Description of other sales outlets of the organisation, from KycOrganisationSalesOutletsUpdated."
+
+      - name: sales_outlets_updated_at
+        description: "Time the sales outlets were last updated, in Europe/Copenhagen time."
+
+      - name: why_switching_bank_other_reason
+        description: "Other reason for switching bank, free text."
+
+      - name: why_switching_bank_updated_at
+        description: "Time the reasons for switching bank were last updated, in Europe/Copenhagen time."

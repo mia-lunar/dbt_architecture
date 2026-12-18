@@ -15,10 +15,10 @@ select
     _domain,
     _entitytype,
     _eventname,
-    {{ clean_string('happenedat') }} as happenedat,
-    {{ clean_string('agreementid') }} as agreementid,
-    {{ clean_string('paymentid') }} as paymentid,
-    {{ clean_string('transactionid') }} as transactionid,
+    -- {{ clean_string('happenedat') }} as happenedat,  -- commented out: hashed out because happened_at is derived from _timestamp
+    -- {{ clean_string('agreementid') }} as agreement_id,  -- hashed out: derived from _entityid (see agreement_id above)
+    {{ clean_string('paymentid') }} as payment_id,
+    {{ clean_string('transactionid') }} as transaction_id,
     _sequence,
     _timestamp,
     _sequence = max(_sequence) over (partition by _entityid) as most_recent_sequence,
